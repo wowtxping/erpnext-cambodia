@@ -47,7 +47,7 @@ LINKING_FINISHING_EXTRA_ROWS = (
 	("JH", "LF", "GL", "GT", "YF"),
 )
 LINKING_FINISHING_GROUP_ROWS = BASE_GROUP_ROWS + LINKING_FINISHING_EXTRA_ROWS
-# 后整多一个组别 5（Ping 2026-12-07），缝盘没有；放在第 4 行最前
+# 后整多一个组别 5（需求方 2026-12-07），缝盘没有；放在第 4 行最前
 FINISHING_GROUP_ROWS = BASE_GROUP_ROWS[:3] + (("5",) + BASE_GROUP_ROWS[3],) + LINKING_FINISHING_EXTRA_ROWS
 
 STATUS_OUT = "未收回"
@@ -84,12 +84,12 @@ def period_range(period, today):
 	return None, None
 
 # Seed 工序 so the dropdown is not empty on day one; users add the rest.
-# 后整工序（Ping 2026-12-05 给的完整清单 12 个，按这个顺序显示）
+# 后整工序（需求方 2026-12-05 给的完整清单 12 个，按这个顺序显示）
 FINISHING_PROCESSES = (
 	"单烫", "查补烫", "车唛查补烫", "车唛查补烫包装", "查补照灯", "洗水",
 	"洗水车唛查补烫", "洗水车唛查补烫包装", "包装", "查补烫包装", "烫包装", "挑拉链",
 )
-# 缝盘工序：原有「缝盘」「上领」+ Ping 2026-12-06 发的发出工序清单（去掉 Excel 里的字母编号，
+# 缝盘工序：原有「缝盘」「上领」+ 需求方 2026-12-06 发的发出工序清单（去掉 Excel 里的字母编号，
 # 如「D2.上领」=「上领」），按清单顺序显示。
 LINKING_PROCESSES = (
 	"缝盘", "上袖埋夹", "埋夹", "上领", "挑撞", "挑嘴", "补衣", "缝挑", "织缝挑", "织片连吓栏",

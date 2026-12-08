@@ -140,7 +140,7 @@
 		".erp-sig-pad canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;display:block}" +
 		".erp-sig-ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#cbd5e1;" +
 		"font-size:20px;pointer-events:none;user-select:none}" +
-		/* 清除 / 确认 两个按钮一样大（Ping 2026-12-07） */
+		/* 清除 / 确认 两个按钮一样大（需求方 2026-12-07） */
 		".erp-sig-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}" +
 		".erp-sig-actions .btn{width:100%;min-width:0;min-height:56px;padding:6px 8px;font-size:16px;font-weight:700;" +
 		"white-space:normal;line-height:1.2;display:flex;flex-direction:column;align-items:center;justify-content:center}" +
@@ -162,7 +162,7 @@
 		});
 	}
 
-	/* 中英双语，英文另起一行（Ping 2026-12-07）。
+	/* 中英双语，英文另起一行（需求方 2026-12-07）。
 	 * 调用方传的「中文 English」混合文字按最后一个中文字拆开；纯中文补上默认英文。 */
 	var SPLIT_RE = /^(.*[\u3000-\u303f\u3400-\u9fff\uf900-\ufaff\uff00-\uffef][^A-Za-z]*?)\s*\/?\s*([A-Za-z].*)$/;
 

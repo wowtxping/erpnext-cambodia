@@ -135,7 +135,7 @@ def check_items():
 	return list(dict.fromkeys(items))
 
 
-# 柬文用户：先柬文、后中文（2026-12-05 Ping：方便主管用中文教员工）
+# 柬文用户：先柬文、后中文（2026-12-05 需求方：方便主管用中文教员工）
 SEP = " / "
 
 

@@ -1,6 +1,6 @@
 """Khmer（km）用户：通用界面走英文，只有 QC 单据显示柬文。
 
-Frappe / ERPNext 官方自带 km 翻译（ERPNext 约 86%），Ping 要求柬文用户的通用界面
+Frappe / ERPNext 官方自带 km 翻译（ERPNext 约 86%），需求方 要求柬文用户的通用界面
 保持英文，所以 km 语言只加载本仓库 app 自己的 translations/km.csv（QC 检查类单据：
 质检单 + 18 类巡检报告），官方 km 翻译、国家/币种的柬文名都不加载。
 
