@@ -1,0 +1,81 @@
+{
+ "doctype": "DocType",
+ "name": "Garment Measurement Reading",
+ "module": "Garment Measurement",
+ "engine": "InnoDB",
+ "field_order": [
+  "sample_number",
+  "size_code",
+  "unit",
+  "point_name",
+  "target_value",
+  "actual_value",
+  "signed_deviation",
+  "tolerance_excess"
+ ],
+ "fields": [
+  {
+   "fieldname": "sample_number",
+   "fieldtype": "Int",
+   "label": "Sample Number",
+   "reqd": 1,
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "size_code",
+   "fieldtype": "Data",
+   "label": "Size",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Data",
+   "label": "Measurement Unit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "point_name",
+   "fieldtype": "Data",
+   "label": "Measurement Point",
+   "reqd": 1,
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "target_value",
+   "fieldtype": "Float",
+   "label": "Standard Value",
+   "reqd": 1,
+   "precision": "4",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "actual_value",
+   "fieldtype": "Float",
+   "label": "Measured Value",
+   "precision": "4",
+   "reqd": 1,
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "signed_deviation",
+   "fieldtype": "Data",
+   "label": "Major Defect Deviation",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "tolerance_excess",
+   "fieldtype": "Data",
+   "label": "Amount Beyond Tolerance",
+   "read_only": 1
+  }
+ ],
+ "permissions": [],
+ "istable": 1,
+ "editable_grid": 1
+}

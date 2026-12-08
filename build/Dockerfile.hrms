@@ -1,0 +1,12 @@
+# Custom ERPNext image with Frappe HR (hrms) added on top of the pinned app image.
+# Base image already contains frappe + erpnext at the versions in production, so only
+# the new app needs cloning, dependency install and asset build.
+FROM frappe/erpnext:v16.54.0
+
+USER frappe
+WORKDIR /home/frappe/frappe-bench
+
+RUN bench get-app --branch v16.53.1 https://github.com/frappe/hrms \
+ && bench build --app hrms
+
+USER frappe

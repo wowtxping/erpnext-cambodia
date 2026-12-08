@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+local/.env
+local/backups/*
+!local/backups/.gitkeep
+local/tmp/
+dump.rdb

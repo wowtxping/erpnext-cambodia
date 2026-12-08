@@ -1,0 +1,59 @@
+{
+ "doctype": "DocType",
+ "name": "Garment Size Point",
+ "module": "Garment Measurement",
+ "engine": "InnoDB",
+ "field_order": [
+  "point_name",
+  "target_value",
+  "tolerance_minus",
+  "tolerance_plus",
+  "is_key_point"
+ ],
+ "fields": [
+  {
+   "fieldname": "point_name",
+   "fieldtype": "Data",
+   "label": "Measurement Point",
+   "reqd": 1,
+   "in_list_view": 1,
+   "columns": 3
+  },
+  {
+   "fieldname": "target_value",
+   "fieldtype": "Float",
+   "label": "Standard Value",
+   "reqd": 1,
+   "precision": "4",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "tolerance_minus",
+   "fieldtype": "Data",
+   "label": "Lower Tolerance",
+   "in_list_view": 1,
+   "columns": 2,
+   "description": "Enter the allowed decrease as a positive number or zero."
+  },
+  {
+   "fieldname": "tolerance_plus",
+   "fieldtype": "Data",
+   "label": "Upper Tolerance",
+   "in_list_view": 1,
+   "columns": 2,
+   "description": "Enter the allowed increase as a positive number or zero."
+  },
+  {
+   "fieldname": "is_key_point",
+   "fieldtype": "Check",
+   "label": "Key Measurement",
+   "default": "1",
+   "in_list_view": 1,
+   "columns": 1
+  }
+ ],
+ "permissions": [],
+ "istable": 1,
+ "editable_grid": 1
+}

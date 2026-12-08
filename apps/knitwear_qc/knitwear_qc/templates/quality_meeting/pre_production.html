@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+  body { color: #172939; font: 11pt/1.48 "Noto Sans CJK SC", "WenQuanYi Micro Hei", sans-serif; }
+  .heading { border-top: 5px solid #165a67; padding: 12px 0 11px; }
+  h1 { font-size: 22pt; margin: 0 0 3px; color: #124a57; }
+  h2 { margin: 10px 0 4px; font-size: 12pt; color: #124a57; page-break-after: avoid; }
+  .date { color: #394f5d; }
+  .order { float: right; color: #394f5d; font-size: 9pt; }
+  table { width: 100%; border-spacing: 0; table-layout: fixed; }
+  .facts { border-left: 1px solid #d6e2e4; border-top: 1px solid #d6e2e4; page-break-inside: avoid; }
+  .facts td { padding: 6px 8px; border-right: 1px solid #d6e2e4; border-bottom: 1px solid #d6e2e4;
+    vertical-align: top; word-wrap: break-word; white-space: pre-wrap; }
+  .label { display: block; color: #42616a; font-size: 9pt; font-weight: bold; }
+  .note { min-height: 19px; border-left: 3px solid #accdd0; background: #f6f9fa; padding: 5px 9px;
+    white-space: pre-wrap; word-wrap: break-word; }
+  .special { border: 2px solid #f59e0b; border-left-width: 6px; background: #fde68a; color: #7c2d12;
+    font-weight: bold; padding: 6px 10px; white-space: pre-wrap; word-wrap: break-word; }
+  h2.special-title { color: #b45309; }
+  .signatures { border-spacing: 5px; margin: 0 -5px; }
+  .signatures tr { page-break-inside: avoid; }
+  .signatures td { width: 25%; padding: 0; vertical-align: top; }
+  .signature { border: 1px solid #d6e2e4; padding: 5px 7px; text-align: center; word-wrap: break-word; }
+  .signature img { display: block; width: 96px; max-width: 100%; height: auto; margin: 0 auto; }
+  .signature .name { border-top: 1px solid #e1e9eb; padding-top: 2px; }
+</style>
+</head>
+<body>
+  <header class="heading">
+    <div class="order">{{ doc.name | e }}<br>生产单 {{ doc.production_order | e }}</div>
+    <h1>产前会议记录</h1>
+    <div class="date">开会日期时间　{{ meeting_datetime | e }}</div>
+  </header>
+  <table class="facts">
+    <tr>
+      {% for label, value, width in [("客户", doc.customer, 1), ("款号", doc.style_no, 1), ("款式描述", doc.style_description, 3)] %}
+      <td colspan="{{ width }}"><span class="label">{{ label }}</span>{{ (value or "—") | e }}</td>
+      {% endfor %}
+    </tr>
+    <tr>
+      {% for label, value in [("颜色", doc.colours), ("原料", doc.material), ("针型", doc.gauge), ("码数", doc.sizes), ("数量", doc.order_qty)] %}
+      <td><span class="label">{{ label }}</span>{{ ("—" if value is none or value == "" else value) | e }}</td>
+      {% endfor %}
+    </tr>
+  </table>
+  {% if doc.special_requirements and doc.special_requirements.strip() %}
+  <h2 class="special-title">特殊要求</h2>
+  <div class="special">{{ doc.special_requirements | e }}</div>
+  {% endif %}
+  {% for label, value in [("织片（毛料）", doc.knitting_notes), ("缝盘/挑撞", doc.linking_notes), ("后整", doc.finishing_notes), ("包装", doc.packing_notes), ("备注", doc.remarks)] %}
+  <h2>{{ label }}</h2>
+  <div class="note">{{ (value or "—") | e }}</div>
+  {% endfor %}
+  <h2>参会人员及签名</h2>
+  <table class="signatures">
+    {% for row in doc.attendees | batch(4, false) %}
+    <tr>
+      {% for attendee in row %}
+      <td>{% if attendee %}<div class="signature">
+        <span class="label">{{ attendee.position | e }}</span>
+        <img src="{{ attendee.signature_image | e }}" alt="">
+        {% if attendee.attendee_name %}<div class="name">{{ attendee.attendee_name | e }}</div>{% endif %}
+      </div>{% endif %}</td>
+      {% endfor %}
+    </tr>
+    {% endfor %}
+  </table>
+</body>
+</html>

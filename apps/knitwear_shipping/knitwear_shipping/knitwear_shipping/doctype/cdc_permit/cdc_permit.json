@@ -1,0 +1,205 @@
+{
+  "doctype": "DocType",
+  "name": "CDC Permit",
+  "module": "Knitwear Shipping",
+  "engine": "InnoDB",
+  "field_order": [
+    "company",
+    "brand",
+    "customer",
+    "document_id",
+    "document_date",
+    "source_reference",
+    "source_attachment",
+    "evidence",
+    "raw_ocr_draft",
+    "review_status",
+    "reviewed_by",
+    "reviewed_on",
+    "review_notes",
+    "permit_number",
+    "original_issue_date",
+    "original_expiry_date",
+    "cdc_endorsement",
+    "cdc_original_opinion",
+    "cdc_endorsement_date",
+    "cdc_endorsement_reference",
+    "gdce_endorsement",
+    "gdce_original_opinion",
+    "gdce_endorsement_date",
+    "gdce_endorsement_reference",
+    "original_remarks",
+    "lines"
+  ],
+  "fields": [
+    {
+      "fieldname": "company",
+      "fieldtype": "Link",
+      "label": "Company",
+      "options": "Company"
+    },
+    {
+      "fieldname": "brand",
+      "fieldtype": "Link",
+      "label": "Source Brand (not a quota)",
+      "options": "Shipping Brand"
+    },
+    {
+      "fieldname": "customer",
+      "fieldtype": "Link",
+      "label": "Customer",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "document_id",
+      "fieldtype": "Data",
+      "label": "Document Id"
+    },
+    {
+      "fieldname": "document_date",
+      "fieldtype": "Date",
+      "label": "Document Date"
+    },
+    {
+      "fieldname": "source_reference",
+      "fieldtype": "Data",
+      "label": "Source Reference"
+    },
+    {
+      "fieldname": "source_attachment",
+      "fieldtype": "Attach",
+      "label": "Source Attachment"
+    },
+    {
+      "fieldname": "evidence",
+      "fieldtype": "Attach",
+      "label": "Evidence"
+    },
+    {
+      "fieldname": "raw_ocr_draft",
+      "fieldtype": "Long Text",
+      "label": "Raw Ocr Draft"
+    },
+    {
+      "fieldname": "review_status",
+      "fieldtype": "Select",
+      "label": "Review Status",
+      "options": "\nPending Review\nReviewed\nNeeds Clarification"
+    },
+    {
+      "fieldname": "reviewed_by",
+      "fieldtype": "Link",
+      "label": "Reviewed By",
+      "options": "User"
+    },
+    {
+      "fieldname": "reviewed_on",
+      "fieldtype": "Datetime",
+      "label": "Reviewed On"
+    },
+    {
+      "fieldname": "review_notes",
+      "fieldtype": "Small Text",
+      "label": "Review Notes"
+    },
+    {
+      "fieldname": "permit_number",
+      "fieldtype": "Data",
+      "label": "Permit Number"
+    },
+    {
+      "fieldname": "original_issue_date",
+      "fieldtype": "Date",
+      "label": "Original Issue Date"
+    },
+    {
+      "fieldname": "original_expiry_date",
+      "fieldtype": "Date",
+      "label": "Original Expiry Date"
+    },
+    {
+      "fieldname": "cdc_endorsement",
+      "fieldtype": "Select",
+      "label": "Cdc Endorsement",
+      "options": "\nPending\nEndorsed\nRejected\nOther"
+    },
+    {
+      "fieldname": "cdc_original_opinion",
+      "fieldtype": "Long Text",
+      "label": "Cdc Original Opinion"
+    },
+    {
+      "fieldname": "cdc_endorsement_date",
+      "fieldtype": "Date",
+      "label": "Cdc Endorsement Date"
+    },
+    {
+      "fieldname": "cdc_endorsement_reference",
+      "fieldtype": "Data",
+      "label": "Cdc Endorsement Reference"
+    },
+    {
+      "fieldname": "gdce_endorsement",
+      "fieldtype": "Select",
+      "label": "Gdce Endorsement",
+      "options": "\nPending\nEndorsed\nRejected\nOther"
+    },
+    {
+      "fieldname": "gdce_original_opinion",
+      "fieldtype": "Long Text",
+      "label": "Gdce Original Opinion"
+    },
+    {
+      "fieldname": "gdce_endorsement_date",
+      "fieldtype": "Date",
+      "label": "Gdce Endorsement Date"
+    },
+    {
+      "fieldname": "gdce_endorsement_reference",
+      "fieldtype": "Data",
+      "label": "Gdce Endorsement Reference"
+    },
+    {
+      "fieldname": "original_remarks",
+      "fieldtype": "Long Text",
+      "label": "Original Remarks"
+    },
+    {
+      "fieldname": "lines",
+      "fieldtype": "Table",
+      "label": "Lines",
+      "options": "CDC Permit Line"
+    }
+  ],
+  "istable": 0,
+  "is_submittable": 1,
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "Shipping User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    },
+    {
+      "role": "Shipping Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "autoname": "hash",
+  "naming_rule": "Random"
+}

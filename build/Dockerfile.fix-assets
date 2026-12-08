@@ -1,0 +1,5 @@
+FROM erpnext-hrms:v16.54.0-final
+USER root
+COPY assets.json /home/frappe/frappe-bench/assets/assets.json
+RUN python3 -c "import json;print('assets entries:', len(json.load(open('/home/frappe/frappe-bench/assets/assets.json'))))"
+USER frappe

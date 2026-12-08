@@ -1,0 +1,31 @@
+<resources>
+    <string name="retry">សាកល្បងម្តងទៀត</string>
+    <string name="connection_error">មិនអាចបើក Knitwear ERP បានទេ។ សូមពិនិត្យការតភ្ជាប់បណ្ដាញ ហើយសាកល្បងម្តងទៀត។</string>
+    <string name="webview_error">មិនអាចប្រើ Android System WebView បានទេ។ សូមធ្វើបច្ចុប្បន្នភាព រួចបើក Knitwear ERP ម្ដងទៀត។</string>
+    <string name="unsafe_link">មិនអាចបើកតំណនេះក្នុង Knitwear ERP បានទេ។</string>
+    <string name="external_link_title">បើកក្នុងកម្មវិធីរុករក?</string>
+    <string name="external_link_message">តំណនេះនឹងបើក %1$s។</string>
+    <string name="open_browser">បើកកម្មវិធីរុករក</string>
+    <string name="cancel">បោះបង់</string>
+    <string name="no_file_picker">រកមិនឃើញកម្មវិធីជ្រើសឯកសារទេ។</string>
+    <string name="download_failed">មិនអាចរក្សាទុកឯកសារភ្ជាប់បានទេ។ សូមពិនិត្យការចូលប្រើ ហើយសាកល្បងម្តងទៀត។</string>
+    <string name="download_saved">បានរក្សាទុកឯកសារភ្ជាប់។</string>
+    <string name="download_busy">កំពុងរក្សាទុកឯកសារភ្ជាប់មួយទៀត។</string>
+    <string name="download_name">ឯកសារភ្ជាប់ ERP</string>
+    <string name="servers">ម៉ាស៊ីនមេ</string>
+    <string name="add_server">បន្ថែមម៉ាស៊ីនមេ</string>
+    <string name="connect_server">ភ្ជាប់</string>
+    <string name="invalid_server">សូមបញ្ចូលអាសយដ្ឋានម៉ាស៊ីនមេ HTTPS ដូចជា https://erp.example.com។</string>
+    <string name="server_profiles_unavailable">សូមធ្វើបច្ចុប្បន្នភាព Android System WebView ដើម្បីប្រើម៉ាស៊ីនមេផ្ទាល់ខ្លួន។</string>
+    <string name="camera_server_prompt">អនុញ្ញាតឱ្យ %1$s ប្រើកាមេរ៉ាឬ?</string>
+    <string name="pdf_failed">មិនអាចទាញយក PDF បានទេ។ សូមបើកការមើលរបាយការណ៍ ហើយប្រើការបោះពុម្ពដើម្បីរក្សាទុក។</string>
+    <string name="print_failed">មិនអាចបើកការបោះពុម្ព Android បានទេ។</string>
+    <string name="print_preview_unavailable">មិនអាចអានការមើលរបាយការណ៍បច្ចុប្បន្នបានទេ។ សូមបើករបាយការណ៍ម្ដងទៀត រួចសាកល្បងបោះពុម្ព។</string>
+    <string name="print_busy">មានកិច្ចការបោះពុម្ពកំពុងបើករួចហើយ។</string>
+    <string name="version_content_description">កំណែ %1$s មើលកំណត់ត្រាបច្ចុប្បន្នភាព</string>
+    <string name="release_notes">កំណត់ត្រាបច្ចុប្បន្នភាព</string>
+    <string name="release_1_1_4">ប្ដូររូបតំណាងព្រិល និងបន្ថែមប៊ូតុងម៉ាស៊ីនមេនិងកំណែនៅទំព័រចូល។</string>
+    <string name="release_1_1_3">អាចនាំចេញ PDF ពីរបាយការណ៍ដែលបានបង្ហាញរួច។</string>
+    <string name="release_1_1_5">បិទការរឹតបន្តឹងលើការថតរូប និងថតវីដេអូអេក្រង់ជាបណ្តោះអាសន្ន។</string>
+    <string name="release_1_1_6">ការផ្ទុករូបភាពឥឡូវបើកវិចិត្រសាលរូបភាពជាលំនាំដើម ជំនួសថតឯកសារទាញយក។</string>
+</resources>

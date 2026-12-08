@@ -1,0 +1,169 @@
+{
+ "actions": [],
+ "creation": "2026-11-25 11:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "accessory_type",
+  "uom",
+  "spec_note",
+  "doc_qty",
+  "received_qty",
+  "variance_qty",
+  "variance_status",
+  "accessory_record",
+  "remarks",
+  "size_split",
+  "size_run",
+  "size_total_qty",
+  "shared_receipt",
+  "shared_total_qty",
+  "size_qtys_json",
+  "shared_styles_json",
+  "use_category_breakdown",
+  "category_breakdown_json"
+ ],
+ "fields": [
+  {
+   "fieldname": "accessory_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "辅料类型",
+   "options": "Accessory Type",
+   "reqd": 1
+  },
+  {
+   "default": "PCS",
+   "fetch_from": "accessory_type.default_uom",
+   "fetch_if_empty": 1,
+   "fieldname": "uom",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "单位"
+  },
+  {
+   "fieldname": "spec_note",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "规格/颜色备注"
+  },
+  {
+   "default": "0",
+   "fieldname": "doc_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "单据数量",
+   "non_negative": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "received_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "实收数量",
+   "non_negative": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "variance_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "差额(实收-单据)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "variance_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "到货状态",
+   "options": "\n未到货\n齐数\n短缺\n超收",
+   "read_only": 1
+  },
+  {
+   "fieldname": "accessory_record",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "关联辅料记录",
+   "options": "Accessory Record",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "label": "备注"
+  },
+  {
+   "fieldname": "size_split",
+   "fieldtype": "Select",
+   "label": "分码方式",
+   "options": "不分码\n分码",
+   "default": "不分码",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "size_run",
+   "fieldtype": "Link",
+   "label": "分码方案",
+   "options": "Accessory Size Run",
+   "depends_on": "eval:doc.size_split=='分码'"
+  },
+  {
+   "fieldname": "size_total_qty",
+   "fieldtype": "Int",
+   "label": "分码合计",
+   "read_only": 1
+  },
+  {
+   "fieldname": "shared_receipt",
+   "fieldtype": "Check",
+   "label": "多款共用",
+   "default": "0"
+  },
+  {
+   "fieldname": "shared_total_qty",
+   "fieldtype": "Int",
+   "label": "共用总数量",
+   "depends_on": "eval:doc.shared_receipt==1"
+  },
+  {
+   "fieldname": "size_qtys_json",
+   "fieldtype": "Long Text",
+   "label": "尺码数量明细(JSON)",
+   "read_only": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "shared_styles_json",
+   "fieldtype": "Long Text",
+   "label": "共用款号明细(JSON)",
+   "read_only": 1,
+   "hidden": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "use_category_breakdown",
+   "fieldtype": "Check",
+   "label": "启用分类明细"
+  },
+  {
+   "fieldname": "category_breakdown_json",
+   "fieldtype": "Long Text",
+   "hidden": 1,
+   "label": "分类数量明细(JSON)",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-29 09:40:00.000000",
+ "modified_by": "Administrator",
+ "module": "Accessories Management",
+ "name": "Accessory Receipt Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,13 @@
+{
+  "doctype": "Page",
+  "name": "shipping-documents",
+  "page_name": "shipping-documents",
+  "title": "进出口单据",
+  "module": "Knitwear Shipping",
+  "standard": "Yes",
+  "system_page": 0,
+  "roles": [
+    {"role": "Shipping User"},
+    {"role": "Shipping Manager"}
+  ]
+}

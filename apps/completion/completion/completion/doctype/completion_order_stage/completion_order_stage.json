@@ -1,0 +1,235 @@
+{
+ "actions": [],
+ "creation": "2026-11-24 10:30:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "department",
+  "department_order",
+  "stage_status",
+  "multi_row",
+  "is_skipped",
+  "skip_reason",
+  "work_group",
+  "completion_date",
+  "completed_qty",
+  "shipped_qty",
+  "stock_qty",
+  "issued_qty",
+  "total_completed_qty",
+  "total_issued_qty",
+  "entry_count",
+  "order_variance",
+  "variance_status",
+  "prev_department",
+  "prev_completed_qty",
+  "has_prev_dept",
+  "prev_variance",
+  "variance_reason",
+  "supervisor_signature",
+  "signed_by",
+  "signed_by_name",
+  "signed_on"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "部门",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "department_order",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "部门序号",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "default": "待前序",
+   "fieldname": "stage_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "状态",
+   "options": "不适用\n待前序\n未完工\n草稿\n多行中\n已退回\n已完工\n已跳过",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "description": "勾选后本部门可由同部门主管分多行签名提交，全部提交完成后才交下部门",
+   "fieldname": "multi_row",
+   "fieldtype": "Check",
+   "label": "分多行提交",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "is_skipped",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "跳过"
+  },
+  {
+   "fieldname": "skip_reason",
+   "fieldtype": "Small Text",
+   "label": "跳过原因"
+  },
+  {
+   "columns": 1,
+   "default": "A",
+   "fieldname": "work_group",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "组别"
+  },
+  {
+   "columns": 1,
+   "fieldname": "completion_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "完工日期"
+  },
+  {
+   "columns": 1,
+   "fieldname": "completed_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "完工数"
+  },
+  {
+   "columns": 1,
+   "description": "包装部填写：本批已出货数量",
+   "fieldname": "shipped_qty",
+   "fieldtype": "Int",
+   "label": "出货数"
+  },
+  {
+   "columns": 1,
+   "description": "包装部填写：本批剩余库存数量",
+   "fieldname": "stock_qty",
+   "fieldtype": "Int",
+   "label": "库存数"
+  },
+  {
+   "columns": 1,
+   "description": "织机填发织数、缝挑（缝盘）填发缝数，手动填写，仅记录",
+   "fieldname": "issued_qty",
+   "fieldtype": "Int",
+   "label": "发织/发缝数"
+  },
+  {
+   "description": "本部门所有已提交行的完工数合计",
+   "fieldname": "total_completed_qty",
+   "fieldtype": "Int",
+   "label": "部门合计完工数",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_issued_qty",
+   "fieldtype": "Int",
+   "label": "部门合计发织/发缝数",
+   "read_only": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "entry_count",
+   "fieldtype": "Int",
+   "label": "部门行数",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "order_variance",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "对比款号数",
+   "read_only": 1
+  },
+  {
+   "fieldname": "variance_status",
+   "fieldtype": "Data",
+   "label": "产数判定",
+   "read_only": 1
+  },
+  {
+   "fieldname": "prev_department",
+   "fieldtype": "Data",
+   "label": "上部门",
+   "read_only": 1
+  },
+  {
+   "fieldname": "prev_completed_qty",
+   "fieldtype": "Int",
+   "label": "上部门完工数",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "has_prev_dept",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "存在上部门完工数",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "prev_variance",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "对比上部门",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "variance_reason",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "差异原因"
+  },
+  {
+   "fieldname": "supervisor_signature",
+   "fieldtype": "Attach Image",
+   "label": "主管签名",
+   "read_only": 1
+  },
+  {
+   "fieldname": "signed_by",
+   "fieldtype": "Link",
+   "label": "签名账号",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "signed_by_name",
+   "fieldtype": "Data",
+   "label": "签名主管",
+   "read_only": 1
+  },
+  {
+   "fieldname": "signed_on",
+   "fieldtype": "Datetime",
+   "label": "签名时间",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-05 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Completion",
+ "name": "Completion Order Stage",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

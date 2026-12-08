@@ -1,0 +1,165 @@
+{
+ "actions": [],
+ "creation": "2026-12-05 16:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "department",
+  "entry_no",
+  "work_group",
+  "completion_date",
+  "completed_qty",
+  "issued_qty",
+  "order_variance",
+  "variance_status",
+  "prev_department",
+  "prev_completed_qty",
+  "has_prev_dept",
+  "prev_variance",
+  "variance_reason",
+  "supervisor_signature",
+  "signed_by",
+  "signed_by_name",
+  "signed_on"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "部门",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "description": "本部门第几行（第 1 行在部门明细中）",
+   "fieldname": "entry_no",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "行号",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "work_group",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "组别",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "completion_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "完工日期",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "completed_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "完工数",
+   "read_only": 1
+  },
+  {
+   "fieldname": "issued_qty",
+   "fieldtype": "Int",
+   "label": "发织/发缝数",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "description": "仅本部门最后一行显示：部门合计 − 款号数",
+   "fieldname": "order_variance",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "对比款号数",
+   "read_only": 1
+  },
+  {
+   "fieldname": "variance_status",
+   "fieldtype": "Data",
+   "label": "产数判定",
+   "read_only": 1
+  },
+  {
+   "fieldname": "prev_department",
+   "fieldtype": "Data",
+   "label": "上部门",
+   "read_only": 1
+  },
+  {
+   "fieldname": "prev_completed_qty",
+   "fieldtype": "Int",
+   "label": "上部门完工数",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "has_prev_dept",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "存在上部门完工数",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "description": "仅本部门最后一行显示：部门合计 − 上部门合计",
+   "fieldname": "prev_variance",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "对比上部门",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "variance_reason",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "差异原因",
+   "read_only": 1
+  },
+  {
+   "fieldname": "supervisor_signature",
+   "fieldtype": "Attach Image",
+   "label": "主管签名",
+   "read_only": 1
+  },
+  {
+   "fieldname": "signed_by",
+   "fieldtype": "Link",
+   "label": "签名账号",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "signed_by_name",
+   "fieldtype": "Data",
+   "label": "签名主管",
+   "read_only": 1
+  },
+  {
+   "fieldname": "signed_on",
+   "fieldtype": "Datetime",
+   "label": "签名时间",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-05 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Completion",
+ "name": "Completion Order Entry",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

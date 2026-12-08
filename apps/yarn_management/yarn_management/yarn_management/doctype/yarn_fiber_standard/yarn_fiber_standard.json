@@ -1,0 +1,166 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:fiber_name",
+ "creation": "2026-11-26 18:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "fiber_name",
+  "fiber_name_en",
+  "fiber_code",
+  "standard_source",
+  "col_break_1",
+  "official_regain_pct",
+  "standard_moisture_pct",
+  "regain_tolerance_pct",
+  "count_tolerance_pct",
+  "shrink_section",
+  "shrinkage_len_min",
+  "shrinkage_len_max",
+  "col_break_2",
+  "shrinkage_wid_min",
+  "shrinkage_wid_max",
+  "sort_order",
+  "is_active",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "fiber_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "纤维成分名称",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "fiber_name_en",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Fiber Name (EN)"
+  },
+  {
+   "fieldname": "fiber_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "成分代码"
+  },
+  {
+   "default": "GB/T 9994-2018",
+   "fieldname": "standard_source",
+   "fieldtype": "Data",
+   "label": "参考标准"
+  },
+  {
+   "fieldname": "col_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "official_regain_pct",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "公定回潮率 (%)",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "standard_moisture_pct",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "对应公定含水率 (%)",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "1.5",
+   "fieldname": "regain_tolerance_pct",
+   "fieldtype": "Float",
+   "label": "含水/回潮允差 (±%)",
+   "precision": "2"
+  },
+  {
+   "default": "3.5",
+   "fieldname": "count_tolerance_pct",
+   "fieldtype": "Float",
+   "label": "纱支偏差允差 (±%)",
+   "precision": "2"
+  },
+  {
+   "fieldname": "shrink_section",
+   "fieldtype": "Section Break",
+   "label": "洗水缩率标准区间 (%)"
+  },
+  {
+   "default": "-5",
+   "fieldname": "shrinkage_len_min",
+   "fieldtype": "Float",
+   "label": "直向/长度缩率下限 (%)",
+   "precision": "2"
+  },
+  {
+   "default": "3",
+   "fieldname": "shrinkage_len_max",
+   "fieldtype": "Float",
+   "label": "直向/长度缩率上限 (%)",
+   "precision": "2"
+  },
+  {
+   "fieldname": "col_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "-5",
+   "fieldname": "shrinkage_wid_min",
+   "fieldtype": "Float",
+   "label": "横向/宽度缩率下限 (%)",
+   "precision": "2"
+  },
+  {
+   "default": "3",
+   "fieldname": "shrinkage_wid_max",
+   "fieldtype": "Float",
+   "label": "横向/宽度缩率上限 (%)",
+   "precision": "2"
+  },
+  {
+   "default": "100",
+   "fieldname": "sort_order",
+   "fieldtype": "Int",
+   "label": "排序"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "启用"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "标准说明"
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-26 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Yarn Management",
+ "name": "Yarn Fiber Standard",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 1, "export": 1, "read": 1, "report": 1, "role": "Yarn Warehouse Supervisor", "write": 1},
+  {"create": 1, "read": 1, "role": "Yarn QC", "write": 1},
+  {"create": 1, "read": 1, "role": "Yarn QA", "write": 1},
+  {"read": 1, "role": "Yarn Workshop User"},
+  {"read": 1, "role": "Yarn Viewer"}
+ ],
+ "sort_field": "sort_order",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1
+}

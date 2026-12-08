@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "creation": "2026-11-25 11:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "accessory_record",
+  "accessory_type",
+  "shelf_location",
+  "issued_qty",
+  "return_qty",
+  "uom",
+  "brand_protection_note"
+ ],
+ "fields": [
+  {
+   "fieldname": "accessory_record",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "辅料记录",
+   "options": "Accessory Record",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "accessory_record.accessory_type",
+   "fieldname": "accessory_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "辅料类型",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "accessory_record.shelf_location",
+   "fieldname": "shelf_location",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "存放货位",
+   "options": "Accessory Shelf Location"
+  },
+  {
+   "fetch_from": "accessory_record.issued_qty",
+   "fieldname": "issued_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "累计已领",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "return_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "退回数量(可为0)",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fetch_from": "accessory_record.uom",
+   "fieldname": "uom",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "单位",
+   "read_only": 1
+  },
+  {
+   "fieldname": "brand_protection_note",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "品牌保护/余料处理说明"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-25 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Accessories Management",
+ "name": "Accessory Return Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

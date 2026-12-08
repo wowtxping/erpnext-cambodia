@@ -1,0 +1,75 @@
+{
+  "doctype": "DocType",
+  "name": "Export Truck Dispatch Revision",
+  "module": "Knitwear Shipping",
+  "engine": "InnoDB",
+  "field_order": [
+    "revision_no",
+    "voucher_number",
+    "truck_count",
+    "signed_by",
+    "signed_on",
+    "signature_image",
+    "snapshot_json"
+  ],
+  "fields": [
+    {
+      "fieldname": "revision_no",
+      "fieldtype": "Int",
+      "label": "\u4fee\u8ba2\u6b21\u6570",
+      "non_negative": 1,
+      "read_only": 1
+    },
+    {
+      "fieldname": "voucher_number",
+      "fieldtype": "Data",
+      "label": "\u51ed\u636e\u7f16\u53f7",
+      "read_only": 1,
+      "in_list_view": 1,
+      "columns": 4
+    },
+    {
+      "fieldname": "truck_count",
+      "fieldtype": "Int",
+      "label": "\u5361\u8f66\u6570\u91cf",
+      "read_only": 1,
+      "in_list_view": 1,
+      "columns": 1
+    },
+    {
+      "fieldname": "signed_by",
+      "fieldtype": "Link",
+      "label": "\u7b7e\u540d\u4eba",
+      "options": "User",
+      "read_only": 1,
+      "in_list_view": 1,
+      "columns": 2
+    },
+    {
+      "fieldname": "signed_on",
+      "fieldtype": "Datetime",
+      "label": "\u7b7e\u540d\u65f6\u95f4",
+      "read_only": 1,
+      "in_list_view": 1,
+      "columns": 3
+    },
+    {
+      "fieldname": "signature_image",
+      "fieldtype": "Long Text",
+      "label": "\u7b7e\u540d\u56fe\u50cf",
+      "read_only": 1,
+      "hidden": 1,
+      "no_copy": 1
+    },
+    {
+      "fieldname": "snapshot_json",
+      "fieldtype": "Long Text",
+      "label": "\u7b7e\u540d\u65f6\u7684\u5355\u636e\u5feb\u7167",
+      "read_only": 1,
+      "hidden": 1,
+      "no_copy": 1
+    }
+  ],
+  "istable": 1,
+  "permissions": []
+}

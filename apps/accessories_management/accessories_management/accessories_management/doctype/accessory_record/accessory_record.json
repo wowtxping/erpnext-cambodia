@@ -1,0 +1,442 @@
+{
+ "actions": [],
+ "autoname": "ACC-.YYYY.-.#####",
+ "creation": "2026-11-25 11:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "production_order",
+  "style_no",
+  "customer",
+  "factory",
+  "order_qty",
+  "route_process",
+  "delivery_date",
+  "col_break_1",
+  "accessory_type",
+  "accessory_category",
+  "uom",
+  "spec_note",
+  "batch_no",
+  "receipt_date",
+  "source_receipt",
+  "panel_section",
+  "action_panel_html",
+  "qty_section",
+  "doc_qty",
+  "received_qty",
+  "variance_qty",
+  "col_break_2",
+  "issued_qty",
+  "returned_qty",
+  "current_stock_qty",
+  "flow_section",
+  "qc_status",
+  "latest_inspection",
+  "trim_card",
+  "trim_card_status",
+  "col_break_3",
+  "is_stocked",
+  "shelf_location",
+  "putaway_date",
+  "putaway_by",
+  "putaway_by_name",
+  "lifecycle_section",
+  "lifecycle_status",
+  "is_closed",
+  "closed_on",
+  "col_break_4",
+  "remarks",
+  "is_shared",
+  "shared_group",
+  "shared_styles",
+  "shared_total_qty",
+  "size_qtys_json",
+  "category_breakdown_json"
+ ],
+ "fields": [
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "生产单",
+   "options": "Production Order",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "production_order.style_no",
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "客款号",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.customer",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "客户",
+   "options": "Customer",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.factory",
+   "fieldname": "factory",
+   "fieldtype": "Data",
+   "label": "工厂",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.qty",
+   "fieldname": "order_qty",
+   "fieldtype": "Int",
+   "label": "款号数量",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.process",
+   "fieldname": "route_process",
+   "fieldtype": "Data",
+   "label": "生产工序",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.delivery_date",
+   "fieldname": "delivery_date",
+   "fieldtype": "Date",
+   "label": "走货期",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "accessory_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "辅料类型",
+   "options": "Accessory Type",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "accessory_type.category",
+   "fieldname": "accessory_category",
+   "fieldtype": "Data",
+   "label": "辅料分类",
+   "read_only": 1
+  },
+  {
+   "default": "PCS",
+   "fieldname": "uom",
+   "fieldtype": "Data",
+   "label": "单位"
+  },
+  {
+   "fieldname": "spec_note",
+   "fieldtype": "Data",
+   "label": "规格/颜色"
+  },
+  {
+   "default": "1",
+   "fieldname": "batch_no",
+   "fieldtype": "Int",
+   "label": "批次"
+  },
+  {
+   "default": "Today",
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "接收日期",
+   "search_index": 1
+  },
+  {
+   "fieldname": "source_receipt",
+   "fieldtype": "Link",
+   "label": "来源接收单",
+   "options": "Accessory Receipt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "panel_section",
+   "fieldtype": "Section Break",
+   "label": "流程操作看板"
+  },
+  {
+   "fieldname": "action_panel_html",
+   "fieldtype": "HTML",
+   "label": "操作面板"
+  },
+  {
+   "fieldname": "qty_section",
+   "fieldtype": "Section Break",
+   "label": "数量与库存明细"
+  },
+  {
+   "default": "0",
+   "fieldname": "doc_qty",
+   "fieldtype": "Int",
+   "label": "单据数量"
+  },
+  {
+   "default": "0",
+   "fieldname": "received_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "实收数量"
+  },
+  {
+   "default": "0",
+   "fieldname": "variance_qty",
+   "fieldtype": "Int",
+   "label": "接收差额",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "issued_qty",
+   "fieldtype": "Int",
+   "label": "累计出库",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "returned_qty",
+   "fieldtype": "Int",
+   "label": "累计退回",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "current_stock_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "当前库存",
+   "read_only": 1
+  },
+  {
+   "fieldname": "flow_section",
+   "fieldtype": "Section Break",
+   "label": "质检、辅料卡与货位"
+  },
+  {
+   "default": "待检验",
+   "fieldname": "qc_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "质检状态",
+   "options": "未到货\n待检验\n草稿\n待QA审核\n合格\n不合格\n特采放行",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "latest_inspection",
+   "fieldtype": "Link",
+   "label": "最新质检单",
+   "options": "Accessory Quality Inspection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "trim_card",
+   "fieldtype": "Link",
+   "label": "关联辅料卡",
+   "options": "Accessory Trim Card",
+   "read_only": 1
+  },
+  {
+   "default": "未制卡",
+   "fieldname": "trim_card_status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "辅料卡状态",
+   "options": "未制卡\n待QA确认\n已确认",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_stocked",
+   "fieldtype": "Check",
+   "label": "已入库",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "shelf_location",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "货架位置",
+   "options": "Accessory Shelf Location",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "putaway_date",
+   "fieldtype": "Date",
+   "label": "入库日期",
+   "read_only": 1
+  },
+  {
+   "fieldname": "putaway_by",
+   "fieldtype": "Link",
+   "label": "入库账号",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "putaway_by_name",
+   "fieldtype": "Data",
+   "label": "入库操作人",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lifecycle_section",
+   "fieldtype": "Section Break",
+   "label": "流转状态与备注"
+  },
+  {
+   "default": "待质检",
+   "fieldname": "lifecycle_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "流程状态",
+   "options": "未到货\n待质检\n质检中\n待制卡\n待入库\n在库\n部分出库\n已出库\n已退回结案",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_closed",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "已退回结案",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "closed_on",
+   "fieldtype": "Datetime",
+   "label": "结案时间",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "备注"
+  },
+  {
+   "fieldname": "is_shared",
+   "fieldtype": "Check",
+   "label": "多款共用",
+   "read_only": 1
+  },
+  {
+   "fieldname": "shared_group",
+   "fieldtype": "Data",
+   "label": "共用组",
+   "read_only": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "shared_styles",
+   "fieldtype": "Small Text",
+   "label": "共用款号",
+   "read_only": 1
+  },
+  {
+   "fieldname": "shared_total_qty",
+   "fieldtype": "Int",
+   "label": "共用总数",
+   "read_only": 1
+  },
+  {
+   "fieldname": "size_qtys_json",
+   "fieldtype": "Long Text",
+   "label": "尺码明细(JSON)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "category_breakdown_json",
+   "fieldtype": "Long Text",
+   "label": "分类数量明细(JSON)",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-29 09:40:00.000000",
+ "modified_by": "Administrator",
+ "module": "Accessories Management",
+ "name": "Accessory Record",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accessories Warehouse Supervisor",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Accessories QC",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Accessories QA",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Accessories Workshop User"
+  },
+  {
+   "read": 1,
+   "role": "Accessories Viewer"
+  }
+ ],
+ "search_fields": "production_order,style_no,customer,accessory_type,shelf_location",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "accessory_type",
+ "track_changes": 1
+}

@@ -1,0 +1,171 @@
+{
+  "doctype": "DocType",
+  "name": "Shipping Allocation",
+  "module": "Knitwear Shipping",
+  "engine": "InnoDB",
+  "field_order": [
+    "company",
+    "export_document",
+    "permit_type",
+    "permit",
+    "source_line_reference",
+    "permit_line_reference",
+    "quantity",
+    "uom",
+    "net_weight",
+    "net_weight_uom",
+    "amount",
+    "currency",
+    "source_reference",
+    "source_attachment",
+    "evidence",
+    "raw_ocr_draft",
+    "review_status",
+    "reviewed_by",
+    "reviewed_on",
+    "review_notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "company",
+      "fieldtype": "Link",
+      "label": "Company",
+      "options": "Company"
+    },
+    {
+      "fieldname": "export_document",
+      "fieldtype": "Link",
+      "label": "Export Document",
+      "options": "Shipping Export Document"
+    },
+    {
+      "fieldname": "permit_type",
+      "fieldtype": "Select",
+      "label": "Permit Type",
+      "options": "\nCDC Permit\nOPA Permit"
+    },
+    {
+      "fieldname": "permit",
+      "fieldtype": "Dynamic Link",
+      "label": "Permit",
+      "options": "permit_type"
+    },
+    {
+      "fieldname": "source_line_reference",
+      "fieldtype": "Data",
+      "label": "Source Line Reference"
+    },
+    {
+      "fieldname": "permit_line_reference",
+      "fieldtype": "Data",
+      "label": "Permit Line Reference"
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Float",
+      "label": "Quantity"
+    },
+    {
+      "fieldname": "uom",
+      "fieldtype": "Link",
+      "label": "Uom",
+      "options": "UOM"
+    },
+    {
+      "fieldname": "net_weight",
+      "fieldtype": "Float",
+      "label": "Net Weight"
+    },
+    {
+      "fieldname": "net_weight_uom",
+      "fieldtype": "Link",
+      "label": "Net Weight Uom",
+      "options": "UOM"
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "options": "currency"
+    },
+    {
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "label": "Currency",
+      "options": "Currency"
+    },
+    {
+      "fieldname": "source_reference",
+      "fieldtype": "Data",
+      "label": "Source Reference"
+    },
+    {
+      "fieldname": "source_attachment",
+      "fieldtype": "Attach",
+      "label": "Source Attachment"
+    },
+    {
+      "fieldname": "evidence",
+      "fieldtype": "Attach",
+      "label": "Evidence"
+    },
+    {
+      "fieldname": "raw_ocr_draft",
+      "fieldtype": "Long Text",
+      "label": "Raw Ocr Draft"
+    },
+    {
+      "fieldname": "review_status",
+      "fieldtype": "Select",
+      "label": "Review Status",
+      "options": "\nPending Review\nReviewed\nNeeds Clarification"
+    },
+    {
+      "fieldname": "reviewed_by",
+      "fieldtype": "Link",
+      "label": "Reviewed By",
+      "options": "User"
+    },
+    {
+      "fieldname": "reviewed_on",
+      "fieldtype": "Datetime",
+      "label": "Reviewed On"
+    },
+    {
+      "fieldname": "review_notes",
+      "fieldtype": "Small Text",
+      "label": "Review Notes"
+    }
+  ],
+  "istable": 0,
+  "is_submittable": 1,
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "Shipping User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    },
+    {
+      "role": "Shipping Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "autoname": "hash",
+  "naming_rule": "Random"
+}

@@ -1,0 +1,205 @@
+{
+ "actions": [],
+ "autoname": "WG-.YYYY.-.#####",
+ "creation": "2026-11-30 15:43:33.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_status",
+  "status",
+  "category",
+  "column_break_status",
+  "received_on",
+  "handler",
+  "first_response_on",
+  "closed_on",
+  "section_content",
+  "content",
+  "evidence_count",
+  "section_internal",
+  "internal_notice",
+  "internal_findings",
+  "corrective_action",
+  "section_messages",
+  "messages_html",
+  "section_identity",
+  "query_code_hash",
+  "message_count",
+  "last_message_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_status",
+   "fieldtype": "Section Break",
+   "label": "处理状态"
+  },
+  {
+   "default": "待处理",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "处理状态",
+   "options": "待处理\n调查中\n已解决\n已关闭",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "举报类别",
+   "options": "\n工资与福利\n工作时间与加班\n骚扰、歧视与不公平待遇\n职业健康与安全\n贪污与舞弊\n其他",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_status",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "now",
+   "fieldname": "received_on",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "接收时间",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "handler",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "处理负责人",
+   "options": "User"
+  },
+  {
+   "fieldname": "first_response_on",
+   "fieldtype": "Datetime",
+   "label": "首次回复时间",
+   "read_only": 1
+  },
+  {
+   "fieldname": "closed_on",
+   "fieldtype": "Date",
+   "label": "结案日期",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_content",
+   "fieldtype": "Section Break",
+   "label": "举报内容"
+  },
+  {
+   "fieldname": "content",
+   "fieldtype": "Long Text",
+   "label": "举报内容",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "evidence_count",
+   "fieldtype": "Int",
+   "label": "证据附件数",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_internal",
+   "fieldtype": "Section Break",
+   "label": "内部调查（举报人不可见）"
+  },
+  {
+   "fieldname": "internal_notice",
+   "fieldtype": "HTML",
+   "options": "<div style=\"background:#fff4e5;border-left:4px solid #f59e0b;padding:10px 12px;border-radius:6px;color:#7c2d12;font-size:12px;line-height:1.6\">仅授权合规人员可见。本区域的内部调查结果与纠正措施不会通过公开查询接口返回给举报人。</div>"
+  },
+  {
+   "fieldname": "internal_findings",
+   "fieldtype": "Long Text",
+   "label": "内部调查结果"
+  },
+  {
+   "fieldname": "corrective_action",
+   "fieldtype": "Long Text",
+   "label": "纠正措施"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_messages",
+   "fieldtype": "Section Break",
+   "label": "双向沟通记录"
+  },
+  {
+   "fieldname": "messages_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_identity",
+   "fieldtype": "Section Break",
+   "label": "匿名标识（系统维护）"
+  },
+  {
+   "fieldname": "query_code_hash",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "查询码哈希值",
+   "no_copy": 1,
+   "permlevel": 1,
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "message_count",
+   "fieldtype": "Int",
+   "label": "消息数",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_message_on",
+   "fieldtype": "Datetime",
+   "label": "最后消息时间",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 0,
+ "links": [],
+ "modified": "2026-11-30 15:43:33.000000",
+ "modified_by": "Administrator",
+ "module": "Worker Grievance",
+ "name": "Worker Grievance",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Compliance Officer",
+   "write": 1
+  }
+ ],
+ "search_fields": "category,status,handler",
+ "sort_field": "received_on",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "category",
+ "track_changes": 1
+}

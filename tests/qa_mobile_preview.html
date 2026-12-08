@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QA 看板移动版 · 本地预览</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f6f8;color:#1f272e;font:14px system-ui,sans-serif}.preview-head{padding:12px 16px;background:white;border-bottom:1px solid #e6e8ec}h1{font-size:18px;margin:0}.preview-note{font-size:11px;color:#687580;margin-top:4px}.page-content{padding:0 12px}.form-control{padding:8px;border:1px solid #dce1e6;border-radius:6px;background:white;max-width:100%;height:36px;font:14px system-ui}.btn{padding:8px 12px;border:1px solid #dce1e6;border-radius:6px;background:white;font-size:13px;cursor:pointer}</style><header class="preview-head"><h1>QA品质看板 QA Quality</h1><div class="preview-note">本地测试预览 · 真实只读快照 · 非生产页面</div></header><main id="dashboard"><div class="page-content"></div></main><script src="jquery.min.js"></script><script>
+(async()=>{
+ const snapshot=await fetch('data.json').then(r=>r.json());
+ const listeners={};
+ const anchor=document.createElement('div');
+ window.__requests=[];
+ window.frappe={pages:{},provide:()=>{},utils:{escape_html:s=>{anchor.textContent=s;return anchor.innerHTML}},datetime:{get_today:()=>snapshot.data.filters.to_date,add_days:(d,n)=>{const x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)}},realtime:{socket:{connected:false},on:(e,fn)=>{(listeners[e] ||= new Set()).add(fn)},off:(e,fn)=>listeners[e]?.delete(fn)},xcall:(method,args)=>{window.__requests.push({method,args:structuredClone(args)});return Promise.resolve(structuredClone(method.endsWith('get_filter_options')?snapshot.options:snapshot.data))},ui:{make_app_page:()=>({})}};
+ window.__snapshot=snapshot;
+ const s=document.createElement('script');s.src='dashboard.js';s.onload=()=>{frappe.pages['worker-quality-dashboard'].on_page_load(document.querySelector('#dashboard'));window.__ready=true};document.body.append(s);
+})();
+</script></html>

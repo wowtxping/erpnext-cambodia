@@ -1,0 +1,8 @@
+# Thin layout-only layer; build context is the repository root.
+# Preflight must match this parent to the recorded production image ID.
+FROM erpnext-hrms:v16.54.0-wqd
+LABEL org.opencontainers.image.description="QA dashboard responsive layout; no API/schema changes" \
+      com.knitwear.qa.layout-source="e0282cddd6e9152aa93ef5d1c95b0b55ed15c8e1" \
+      com.knitwear.qa.base-image-id="sha256:e1c398fa213432b05f903e8e47b6d231ac69388635bfd4f8f0ada5198ba39aed"
+COPY --chown=frappe:root apps/knitwear_qc/knitwear_qc/qc_dashboards/page/worker_quality_dashboard/worker_quality_dashboard.js /home/frappe/frappe-bench/apps/knitwear_qc/knitwear_qc/qc_dashboards/page/worker_quality_dashboard/worker_quality_dashboard.js
+USER frappe

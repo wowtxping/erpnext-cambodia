@@ -1,0 +1,43 @@
+{
+ "actions": [],
+ "creation": "2026-11-26 18:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "yarn_record",
+  "composition_summary",
+  "color_name",
+  "dye_lot",
+  "shelf_location",
+  "issued_bags",
+  "issued_weight_kg",
+  "return_bags",
+  "return_weight_kg",
+  "return_note"
+ ],
+ "fields": [
+  {"fieldname": "yarn_record", "fieldtype": "Link", "in_list_view": 1, "label": "纱线记录", "options": "Yarn Record", "reqd": 1},
+  {"fetch_from": "yarn_record.composition_summary", "fieldname": "composition_summary", "fieldtype": "Data", "in_list_view": 1, "label": "纱线成分", "read_only": 1},
+  {"fetch_from": "yarn_record.color_name", "fieldname": "color_name", "fieldtype": "Data", "in_list_view": 1, "label": "颜色", "read_only": 1},
+  {"fetch_from": "yarn_record.dye_lot", "fieldname": "dye_lot", "fieldtype": "Data", "in_list_view": 1, "label": "缸号", "read_only": 1},
+  {"fetch_from": "yarn_record.shelf_location", "fieldname": "shelf_location", "fieldtype": "Link", "in_list_view": 1, "label": "退回货位", "options": "Yarn Shelf Location"},
+  {"fetch_from": "yarn_record.issued_bags", "fieldname": "issued_bags", "fieldtype": "Int", "label": "累计已领包数", "read_only": 1},
+  {"fetch_from": "yarn_record.issued_weight_kg", "fieldname": "issued_weight_kg", "fieldtype": "Float", "in_list_view": 1, "label": "累计已领重量(KG)", "precision": "2", "read_only": 1},
+  {"default": "0", "fieldname": "return_bags", "fieldtype": "Int", "in_list_view": 1, "label": "退回包数(可为0)"},
+  {"default": "0", "fieldname": "return_weight_kg", "fieldtype": "Float", "in_list_view": 1, "label": "退回重量KG(可为0)", "precision": "2", "reqd": 1},
+  {"fieldname": "return_note", "fieldtype": "Data", "in_list_view": 1, "label": "余纱处理/说明"}
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-26 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Yarn Management",
+ "name": "Yarn Return Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

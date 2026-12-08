@@ -1,0 +1,114 @@
+{
+ "doctype": "DocType",
+ "name": "Garment Size Chart",
+ "module": "Garment Measurement",
+ "engine": "InnoDB",
+ "field_order": [
+  "reference_order",
+  "style_no",
+  "customer_scope",
+  "size_run",
+  "size_code",
+  "measurement_unit",
+  "points",
+  "is_matrix",
+  "size_matrix",
+  "matrix_display"
+ ],
+ "fields": [
+  {
+   "fieldname": "reference_order",
+   "fieldtype": "Link",
+   "label": "Reference Production Order",
+   "options": "Production Order",
+   "reqd": 1,
+   "set_only_once": 1,
+   "description": "Use any production order for this customer and style."
+  },
+  {
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "label": "Style Number",
+   "read_only": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "customer_scope",
+   "fieldtype": "Data",
+   "label": "Customer",
+   "read_only": 1
+  },
+  {
+   "fieldname": "size_run",
+   "fieldtype": "Link",
+   "label": "Accessory Size Run",
+   "options": "Accessory Size Run",
+   "link_filters": "[[\"Accessory Size Run\",\"is_active\",\"=\",1]]",
+   "reqd": 1
+  },
+  {
+   "fieldname": "size_code",
+   "fieldtype": "Autocomplete",
+   "label": "Size",
+   "depends_on": "eval:!doc.is_matrix",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "measurement_unit",
+   "fieldtype": "Select",
+   "label": "Measurement Unit",
+   "options": "cm\nmm\nin",
+   "default": "cm",
+   "reqd": 1
+  },
+  {
+   "fieldname": "points",
+   "fieldtype": "Table",
+   "label": "Measurement Points",
+   "options": "Garment Size Point",
+   "depends_on": "eval:!doc.is_matrix"
+  },
+  {
+   "fieldname": "is_matrix",
+   "fieldtype": "Check",
+   "label": "Style Matrix",
+   "default": "0",
+   "hidden": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "size_matrix",
+   "fieldtype": "JSON",
+   "label": "Size Matrix Data",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "matrix_display",
+   "fieldtype": "HTML",
+   "label": "Size Matrix",
+   "depends_on": "eval:doc.is_matrix"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "create": 1,
+   "write": 1,
+   "delete": 1
+  },
+  {
+   "role": "Measurement Manager",
+   "read": 1,
+   "create": 1,
+   "write": 1
+  }
+ ],
+ "title_field": "style_no",
+ "search_fields": "style_no,customer_scope",
+ "track_changes": 1
+}

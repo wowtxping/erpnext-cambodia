@@ -1,0 +1,14 @@
+[
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Transit Warehouse Manager",
+  "role_name": "Transit Warehouse Manager"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Transit Warehouse User",
+  "role_name": "Transit Warehouse User"
+ }
+]

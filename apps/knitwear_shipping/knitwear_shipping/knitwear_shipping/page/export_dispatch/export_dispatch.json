@@ -1,0 +1,26 @@
+{
+  "doctype": "Page",
+  "name": "export-dispatch",
+  "page_name": "export-dispatch",
+  "title": "出货派车看板",
+  "module": "Knitwear Shipping",
+  "standard": "Yes",
+  "system_page": 0,
+  "roles": [
+    {
+      "role": "Shipping User"
+    },
+    {
+      "role": "Shipping Manager"
+    },
+    {
+      "role": "Export Warehouse"
+    },
+    {
+      "role": "Export Finance"
+    },
+    {
+      "role": "System Manager"
+    }
+  ]
+}

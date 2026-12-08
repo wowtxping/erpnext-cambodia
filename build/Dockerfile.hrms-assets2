@@ -1,0 +1,8 @@
+# Node 24 + build hrms bundles, then copy the built assets OUT of sites/ (a VOLUME in the
+# base image, so writes there are discarded) into /home/frappe/frappe-bench/assets, which is
+# what the container entrypoint copies into the site's assets at startup.
+FROM erpnext-hrms:v16.54.0-assets
+
+USER root
+RUN cp -a /home/frappe/frappe-bench/sites/assets/. /home/frappe/frappe-bench/assets/ 2>/dev/null || true
+RUN ls /home/frappe/frappe-bench/assets | head && ls -la /home/frappe/frappe-bench/assets/hrms 2>&1 | head -3

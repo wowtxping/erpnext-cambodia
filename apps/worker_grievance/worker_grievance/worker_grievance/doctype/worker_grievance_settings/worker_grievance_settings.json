@@ -1,0 +1,121 @@
+{
+ "actions": [],
+ "creation": "2026-11-30 15:43:33.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "section_limits",
+  "max_attachment_mb",
+  "max_attachments",
+  "column_break_limits",
+  "lookup_limit_per_minute",
+  "lookup_limit_per_hour",
+  "section_abuse",
+  "submit_limit_per_hour",
+  "message_limit_per_hour",
+  "section_notice",
+  "notice_html"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "启用公开举报页面"
+  },
+  {
+   "fieldname": "section_limits",
+   "fieldtype": "Section Break",
+   "label": "附件限制"
+  },
+  {
+   "default": "8",
+   "description": "单张照片的最大原始大小（MB）。服务器会重新编码并清除 EXIF。",
+   "fieldname": "max_attachment_mb",
+   "fieldtype": "Int",
+   "label": "单张附件上限 (MB)",
+   "non_negative": 1
+  },
+  {
+   "default": "3",
+   "description": "每次提交或回复可附带的照片数量。",
+   "fieldname": "max_attachments",
+   "fieldtype": "Int",
+   "label": "每次附件数量上限",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_limits",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "60",
+   "fieldname": "lookup_limit_per_minute",
+   "fieldtype": "Int",
+   "label": "查询码尝试 / 分钟 / IP",
+   "non_negative": 1
+  },
+  {
+   "default": "1200",
+   "fieldname": "lookup_limit_per_hour",
+   "fieldtype": "Int",
+   "label": "查询码尝试 / 小时 / IP",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "section_abuse",
+   "fieldtype": "Section Break",
+   "label": "提交与回复限流"
+  },
+  {
+   "default": "60",
+   "fieldname": "submit_limit_per_hour",
+   "fieldtype": "Int",
+   "label": "提交举报 / 小时 / IP",
+   "non_negative": 1
+  },
+  {
+   "default": "300",
+   "fieldname": "message_limit_per_hour",
+   "fieldtype": "Int",
+   "label": "举报人回复 / 小时 / IP",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "section_notice",
+   "fieldtype": "Section Break",
+   "label": "说明"
+  },
+  {
+   "fieldname": "notice_html",
+   "fieldtype": "HTML",
+   "options": "<div style=\"background:#eef6ff;border-left:4px solid #2563eb;padding:10px 12px;border-radius:6px;color:#1e3a8a;font-size:12px;line-height:1.7\">限流按来源 IP 的 HMAC 摘要计数，不保存明文 IP。查询码为 60 位密码学随机数，数据库仅保存 HMAC-SHA256 摘要。修改限制后立即生效。</div>"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-11-30 15:43:33.000000",
+ "modified_by": "Administrator",
+ "module": "Worker Grievance",
+ "name": "Worker Grievance Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

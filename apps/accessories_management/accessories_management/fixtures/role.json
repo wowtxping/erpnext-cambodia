@@ -1,0 +1,32 @@
+[
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Accessories Warehouse Supervisor",
+  "role_name": "Accessories Warehouse Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Accessories QC",
+  "role_name": "Accessories QC"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Accessories QA",
+  "role_name": "Accessories QA"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Accessories Workshop User",
+  "role_name": "Accessories Workshop User"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Accessories Viewer",
+  "role_name": "Accessories Viewer"
+ }
+]

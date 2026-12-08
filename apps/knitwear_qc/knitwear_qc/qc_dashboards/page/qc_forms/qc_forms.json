@@ -1,0 +1,17 @@
+{
+ "content": null,
+ "doctype": "Page",
+ "module": "QC Dashboards",
+ "name": "qc-forms",
+ "page_name": "qc-forms",
+ "roles": [
+  {"role": "QC Inspector"},
+  {"role": "Quality Manager"},
+  {"role": "System Manager"}
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "质检单列表 QC Forms"
+}

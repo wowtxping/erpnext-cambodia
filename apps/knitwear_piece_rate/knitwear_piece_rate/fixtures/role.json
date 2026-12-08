@@ -1,0 +1,32 @@
+[
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Piece Rate Knitting Supervisor",
+  "role_name": "Piece Rate Knitting Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Piece Rate Linking Supervisor",
+  "role_name": "Piece Rate Linking Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Piece Rate Finishing Supervisor",
+  "role_name": "Piece Rate Finishing Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Piece Rate Manager",
+  "role_name": "Piece Rate Manager"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Piece Rate Cost User",
+  "role_name": "Piece Rate Cost User"
+ }
+]

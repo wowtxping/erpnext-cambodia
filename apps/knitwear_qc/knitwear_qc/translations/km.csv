@@ -1,0 +1,1413 @@
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Knitting Patrol Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Knitting Patrol Report
+QA组 QA Group,ក្រុម QA / QA组,QC Knitting Patrol Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Knitting Patrol Report
+班次 Shift,វេន / 班次,QC Knitting Patrol Report
+早班 Day,វេនថ្ងៃ / 早班,QC Knitting Patrol Report
+晚班 Night,វេនយប់ / 晚班,QC Knitting Patrol Report
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Knitting Patrol Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Knitting Patrol Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Knitting Patrol Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Knitting Patrol Report
+客人 Customer,អតិថិជន / 客人,QC Knitting Patrol Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Knitting Patrol Report
+颜色 Colour,ពណ៌ / 颜色,QC Knitting Patrol Report
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Knitting Patrol Report
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Knitting Patrol Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Knitting Patrol Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Knitting Patrol Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Knitting Patrol Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Knitting Patrol Report
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Knitting Patrol Report
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Knitting Patrol Report
+结论 Result,លទ្ធផល / 结论,QC Knitting Patrol Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Knitting Patrol Report
+接受 Accept,ទទួលយក / 接受,QC Knitting Patrol Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Knitting Patrol Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Knitting Patrol Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Knitting Patrol Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Knitting Patrol Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Knitting Patrol Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Knitting Patrol Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Knitting Patrol Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Knitting Patrol Report
+疵点 Defect,ចំណុចខូច / 疵点,QC Panel Defect
+等级 Grade,កម្រិត / 等级,QC Panel Defect
+疵品 No. Garment No.,លេខអាវខូច / 疵品编号,QC Panel Defect
+数量 Qty,ចំនួន / 数量,QC Panel Defect
+疵点数 Defect Qty,ចំនួនចំណុចខូច / 疵点数,QC Panel Defect
+部位 Location,ទីតាំង / 部位,QC Panel Defect
+前片,ផ្ទាំងអាវខាងមុខ / 前片,QC Panel Defect
+后片,ផ្ទាំងអាវខាងក្រោយ / 后片,QC Panel Defect
+左袖,ដៃអាវខាងឆ្វេង / 左袖,QC Panel Defect
+右袖,ដៃអាវខាងស្តាំ / 右袖,QC Panel Defect
+领,កអាវ / 领,QC Panel Defect
+下摆,ជើងអាវ / 下摆,QC Panel Defect
+门襟,មាត់អាវ / 门襟,QC Panel Defect
+口袋,ហោប៉ៅ / 口袋,QC Panel Defect
+整件,អាវទាំងមូល / 整件,QC Panel Defect
+包装,ការវេចខ្ចប់ / 包装,QC Panel Defect
+其他,ផ្សេងៗ / 其他,QC Panel Defect
+子行 Sub row,ជួររង / 子行,QC Panel Defect
+说明 Remark,ការពន្យល់ / 说明,QC Panel Defect
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Knitting Patrol Check
+结果 Result,លទ្ធផល / 结果,QC Knitting Patrol Check
+接受 Accept,ទទួលយក / 接受,QC Knitting Patrol Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Knitting Patrol Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Knitting Patrol Check
+说明 Remark,ការពន្យល់ / 说明,QC Knitting Patrol Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Linking Patrol Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Linking Patrol Report
+QA组 QA Group,ក្រុម QA / QA组,QC Linking Patrol Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Linking Patrol Report
+班次 Shift,វេន / 班次,QC Linking Patrol Report
+早班 Day,វេនថ្ងៃ / 早班,QC Linking Patrol Report
+晚班 Night,វេនយប់ / 晚班,QC Linking Patrol Report
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Linking Patrol Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Linking Patrol Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Linking Patrol Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Linking Patrol Report
+客人 Customer,អតិថិជន / 客人,QC Linking Patrol Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Linking Patrol Report
+颜色 Colour,ពណ៌ / 颜色,QC Linking Patrol Report
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Linking Patrol Report
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Linking Patrol Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Linking Patrol Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Linking Patrol Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Linking Patrol Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Linking Patrol Report
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Linking Patrol Report
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Linking Patrol Report
+结论 Result,លទ្ធផល / 结论,QC Linking Patrol Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Linking Patrol Report
+接受 Accept,ទទួលយក / 接受,QC Linking Patrol Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Linking Patrol Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Linking Patrol Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Linking Patrol Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Linking Patrol Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Linking Patrol Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Linking Patrol Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Linking Patrol Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Linking Patrol Report
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Linking Patrol Report Check
+结果 Result,លទ្ធផល / 结果,QC Linking Patrol Report Check
+接受 Accept,ទទួលយក / 接受,QC Linking Patrol Report Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Linking Patrol Report Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Linking Patrol Report Check
+说明 Remark,ការពន្យល់ / 说明,QC Linking Patrol Report Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Label Patrol Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Label Patrol Report
+QA组 QA Group,ក្រុម QA / QA组,QC Label Patrol Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Label Patrol Report
+班次 Shift,វេន / 班次,QC Label Patrol Report
+早班 Day,វេនថ្ងៃ / 早班,QC Label Patrol Report
+晚班 Night,វេនយប់ / 晚班,QC Label Patrol Report
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Label Patrol Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Label Patrol Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Label Patrol Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Label Patrol Report
+客人 Customer,អតិថិជន / 客人,QC Label Patrol Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Label Patrol Report
+颜色 Colour,ពណ៌ / 颜色,QC Label Patrol Report
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Label Patrol Report
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Label Patrol Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Label Patrol Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Label Patrol Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Label Patrol Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Label Patrol Report
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Label Patrol Report
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Label Patrol Report
+结论 Result,លទ្ធផល / 结论,QC Label Patrol Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Label Patrol Report
+接受 Accept,ទទួលយក / 接受,QC Label Patrol Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Label Patrol Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Label Patrol Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Label Patrol Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Label Patrol Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Label Patrol Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Label Patrol Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Label Patrol Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Label Patrol Report
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Label Patrol Report Check
+结果 Result,លទ្ធផល / 结果,QC Label Patrol Report Check
+接受 Accept,ទទួលយក / 接受,QC Label Patrol Report Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Label Patrol Report Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Label Patrol Report Check
+说明 Remark,ការពន្យល់ / 说明,QC Label Patrol Report Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Seam Inspection Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Seam Inspection Report
+QA组 QA Group,ក្រុម QA / QA组,QC Seam Inspection Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Seam Inspection Report
+班次 Shift,វេន / 班次,QC Seam Inspection Report
+早班 Day,វេនថ្ងៃ / 早班,QC Seam Inspection Report
+晚班 Night,វេនយប់ / 晚班,QC Seam Inspection Report
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Seam Inspection Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Seam Inspection Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Seam Inspection Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Seam Inspection Report
+客人 Customer,អតិថិជន / 客人,QC Seam Inspection Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Seam Inspection Report
+颜色 Colour,ពណ៌ / 颜色,QC Seam Inspection Report
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Seam Inspection Report
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Seam Inspection Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Seam Inspection Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Seam Inspection Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Seam Inspection Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Seam Inspection Report
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Seam Inspection Report
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Seam Inspection Report
+结论 Result,លទ្ធផល / 结论,QC Seam Inspection Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Seam Inspection Report
+接受 Accept,ទទួលយក / 接受,QC Seam Inspection Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Seam Inspection Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Seam Inspection Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Seam Inspection Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Seam Inspection Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Seam Inspection Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Seam Inspection Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Seam Inspection Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Seam Inspection Report
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Seam Inspection Check
+结果 Result,លទ្ធផល / 结果,QC Seam Inspection Check
+接受 Accept,ទទួលយក / 接受,QC Seam Inspection Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Seam Inspection Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Seam Inspection Check
+说明 Remark,ការពន្យល់ / 说明,QC Seam Inspection Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Linking Light Inspection
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Linking Light Inspection
+QA组 QA Group,ក្រុម QA / QA组,QC Linking Light Inspection
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Linking Light Inspection
+班次 Shift,វេន / 班次,QC Linking Light Inspection
+早班 Day,វេនថ្ងៃ / 早班,QC Linking Light Inspection
+晚班 Night,វេនយប់ / 晚班,QC Linking Light Inspection
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Linking Light Inspection
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Linking Light Inspection
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Linking Light Inspection
+批号 Lot No.,លេខឡូត៍ / 批号,QC Linking Light Inspection
+客人 Customer,អតិថិជន / 客人,QC Linking Light Inspection
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Linking Light Inspection
+颜色 Colour,ពណ៌ / 颜色,QC Linking Light Inspection
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Linking Light Inspection
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Linking Light Inspection
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Linking Light Inspection
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Linking Light Inspection
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Linking Light Inspection
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Linking Light Inspection
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Linking Light Inspection
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Linking Light Inspection
+结论 Result,លទ្ធផល / 结论,QC Linking Light Inspection
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Linking Light Inspection
+接受 Accept,ទទួលយក / 接受,QC Linking Light Inspection
+不接受 Reject,មិនទទួលយក / 不接受,QC Linking Light Inspection
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Linking Light Inspection
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Linking Light Inspection
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Linking Light Inspection
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Linking Light Inspection
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Linking Light Inspection
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Linking Light Inspection
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Linking Light Inspection
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Linking Light Inspection Check
+结果 Result,លទ្ធផល / 结果,QC Linking Light Inspection Check
+接受 Accept,ទទួលយក / 接受,QC Linking Light Inspection Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Linking Light Inspection Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Linking Light Inspection Check
+说明 Remark,ការពន្យល់ / 说明,QC Linking Light Inspection Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Wash Process Sheet
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Wash Process Sheet
+QA组 QA Group,ក្រុម QA / QA组,QC Wash Process Sheet
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Wash Process Sheet
+班次 Shift,វេន / 班次,QC Wash Process Sheet
+早班 Day,វេនថ្ងៃ / 早班,QC Wash Process Sheet
+晚班 Night,វេនយប់ / 晚班,QC Wash Process Sheet
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Wash Process Sheet
+批号 Lot No.,លេខឡូត៍ / 批号,QC Wash Process Sheet
+客人 Customer,អតិថិជន / 客人,QC Wash Process Sheet
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Wash Process Sheet
+颜色 Colour,ពណ៌ / 颜色,QC Wash Process Sheet
+缸号/机台 Vat / Machine,លេខធុង / ម៉ាស៊ីន / 缸号/机台,QC Wash Process Sheet
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Wash Process Sheet
+洗水参数 Wash Parameters,ប៉ារ៉ាម៉ែត្របោកទឹក / 洗水参数,QC Wash Process Sheet
+洗水类型 Wash Type,ប្រភេទបោកទឹក / 洗水类型,QC Wash Process Sheet
+洗水 Wash,បោកទឹក / 洗水,QC Wash Process Sheet
+染色 Dye,ជ្រលក់ពណ៌ / 染色,QC Wash Process Sheet
+柔软 Soften,ធ្វើឲ្យទន់ / 柔软,QC Wash Process Sheet
+其它 Other,ផ្សេងៗ / 其它,QC Wash Process Sheet
+温度 Temperature,សីតុណ្ហភាព / 温度,QC Wash Process Sheet
+时间 (分钟) Duration (min),រយៈពេល (នាទី) / 时间 (分钟),QC Wash Process Sheet
+pH 值 pH Value,តម្លៃ pH / pH 值,QC Wash Process Sheet
+工艺步骤 Process Steps,ជំហានដំណើរការ / 工艺步骤,QC Wash Process Sheet
+工艺步骤,ជំហានដំណើរការ / 工艺步骤,QC Wash Process Sheet
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Wash Process Sheet
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Wash Process Sheet
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Wash Process Sheet
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Wash Process Sheet
+结论 Result,លទ្ធផល / 结论,QC Wash Process Sheet
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Wash Process Sheet
+接受 Accept,ទទួលយក / 接受,QC Wash Process Sheet
+不接受 Reject,មិនទទួលយក / 不接受,QC Wash Process Sheet
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Wash Process Sheet
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Wash Process Sheet
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Wash Process Sheet
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Wash Process Sheet
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Wash Process Sheet
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Wash Process Sheet
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Wash Process Sheet
+工序步骤 Process Step,ជំហានដំណើរការ / 工序步骤,QC Wash Process Sheet Recipe
+参数 Parameter,ប៉ារ៉ាម៉ែត្រ / 参数,QC Wash Process Sheet Recipe
+标准 Standard,ស្តង់ដារ / 标准,QC Wash Process Sheet Recipe
+实际 Actual,ជាក់ស្តែង / 实际,QC Wash Process Sheet Recipe
+备注 Remark,កំណត់សម្គាល់ / 备注,QC Wash Process Sheet Recipe
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Washing Patrol Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Washing Patrol Report
+QA组 QA Group,ក្រុម QA / QA组,QC Washing Patrol Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Washing Patrol Report
+班次 Shift,វេន / 班次,QC Washing Patrol Report
+早班 Day,វេនថ្ងៃ / 早班,QC Washing Patrol Report
+晚班 Night,វេនយប់ / 晚班,QC Washing Patrol Report
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Washing Patrol Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Washing Patrol Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Washing Patrol Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Washing Patrol Report
+客人 Customer,អតិថិជន / 客人,QC Washing Patrol Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Washing Patrol Report
+颜色 Colour,ពណ៌ / 颜色,QC Washing Patrol Report
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Washing Patrol Report
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Washing Patrol Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Washing Patrol Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Washing Patrol Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Washing Patrol Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Washing Patrol Report
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Washing Patrol Report
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Washing Patrol Report
+结论 Result,លទ្ធផល / 结论,QC Washing Patrol Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Washing Patrol Report
+接受 Accept,ទទួលយក / 接受,QC Washing Patrol Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Washing Patrol Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Washing Patrol Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Washing Patrol Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Washing Patrol Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Washing Patrol Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Washing Patrol Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Washing Patrol Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Washing Patrol Report
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Washing Patrol Report Check
+结果 Result,លទ្ធផល / 结果,QC Washing Patrol Report Check
+接受 Accept,ទទួលយក / 接受,QC Washing Patrol Report Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Washing Patrol Report Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Washing Patrol Report Check
+说明 Remark,ការពន្យល់ / 说明,QC Washing Patrol Report Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Button Pull Test Record
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Button Pull Test Record
+QA组 QA Group,ក្រុម QA / QA组,QC Button Pull Test Record
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Button Pull Test Record
+班次 Shift,វេន / 班次,QC Button Pull Test Record
+早班 Day,វេនថ្ងៃ / 早班,QC Button Pull Test Record
+晚班 Night,វេនយប់ / 晚班,QC Button Pull Test Record
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Button Pull Test Record
+批号 Lot No.,លេខឡូត៍ / 批号,QC Button Pull Test Record
+客人 Customer,អតិថិជន / 客人,QC Button Pull Test Record
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Button Pull Test Record
+颜色 Colour,ពណ៌ / 颜色,QC Button Pull Test Record
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Button Pull Test Record
+纽扣类型 Button Type,ប្រភេទឡេវ / 纽扣类型,QC Button Pull Test Record
+供应商 Supplier,អ្នកផ្គត់ផ្គង់ / 供应商,QC Button Pull Test Record
+测试条件 Test Conditions,លក្ខខណ្ឌតេស្ត / 测试条件,QC Button Pull Test Record
+样品数 Sample Qty,ចំនួនគំរូ / 样品数,QC Button Pull Test Record
+要求拉力 (kgf) Required Force,កម្លាំងទាញតម្រូវ (kgf) / 要求拉力 (kgf),QC Button Pull Test Record
+测试样品 Test Samples,គំរូតេស្ត / 测试样品,QC Button Pull Test Record
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Button Pull Test Record
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Button Pull Test Record
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Button Pull Test Record
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Button Pull Test Record
+结论 Result,លទ្ធផល / 结论,QC Button Pull Test Record
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Button Pull Test Record
+接受 Accept,ទទួលយក / 接受,QC Button Pull Test Record
+不接受 Reject,មិនទទួលយក / 不接受,QC Button Pull Test Record
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Button Pull Test Record
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Button Pull Test Record
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Button Pull Test Record
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Button Pull Test Record
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Button Pull Test Record
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Button Pull Test Record
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Button Pull Test Record
+样品编号 Sample No.,លេខគំរូ / 样品编号,QC Button Pull Test Sample
+拉力值 (kgf) Force,កម្លាំងទាញ (kgf) / 拉力值 (kgf),QC Button Pull Test Sample
+结果 Result,លទ្ធផល / 结果,QC Button Pull Test Sample
+合格 Pass,ជាប់ / 合格,QC Button Pull Test Sample
+不合格 Fail,មិនជាប់ / 不合格,QC Button Pull Test Sample
+备注 Remark,កំណត់សម្គាល់ / 备注,QC Button Pull Test Sample
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Pre-Final Inspection
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Pre-Final Inspection
+QA组 QA Group,ក្រុម QA / QA组,QC Pre-Final Inspection
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Pre-Final Inspection
+班次 Shift,វេន / 班次,QC Pre-Final Inspection
+早班 Day,វេនថ្ងៃ / 早班,QC Pre-Final Inspection
+晚班 Night,វេនយប់ / 晚班,QC Pre-Final Inspection
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Pre-Final Inspection
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Pre-Final Inspection
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Pre-Final Inspection
+批号 Lot No.,លេខឡូត៍ / 批号,QC Pre-Final Inspection
+客人 Customer,អតិថិជន / 客人,QC Pre-Final Inspection
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Pre-Final Inspection
+颜色 Colour,ពណ៌ / 颜色,QC Pre-Final Inspection
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Pre-Final Inspection
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Pre-Final Inspection
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Pre-Final Inspection
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Pre-Final Inspection
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Pre-Final Inspection
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Pre-Final Inspection
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Pre-Final Inspection
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Pre-Final Inspection
+结论 Result,លទ្ធផល / 结论,QC Pre-Final Inspection
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Pre-Final Inspection
+接受 Accept,ទទួលយក / 接受,QC Pre-Final Inspection
+不接受 Reject,មិនទទួលយក / 不接受,QC Pre-Final Inspection
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Pre-Final Inspection
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Pre-Final Inspection
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Pre-Final Inspection
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Pre-Final Inspection
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Pre-Final Inspection
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Pre-Final Inspection
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Pre-Final Inspection
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Pre-Final Inspection Check
+结果 Result,លទ្ធផល / 结果,QC Pre-Final Inspection Check
+接受 Accept,ទទួលយក / 接受,QC Pre-Final Inspection Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Pre-Final Inspection Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Pre-Final Inspection Check
+说明 Remark,ការពន្យល់ / 说明,QC Pre-Final Inspection Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Pre-Final Light Inspection
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Pre-Final Light Inspection
+QA组 QA Group,ក្រុម QA / QA组,QC Pre-Final Light Inspection
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Pre-Final Light Inspection
+班次 Shift,វេន / 班次,QC Pre-Final Light Inspection
+早班 Day,វេនថ្ងៃ / 早班,QC Pre-Final Light Inspection
+晚班 Night,វេនយប់ / 晚班,QC Pre-Final Light Inspection
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Pre-Final Light Inspection
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Pre-Final Light Inspection
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Pre-Final Light Inspection
+批号 Lot No.,លេខឡូត៍ / 批号,QC Pre-Final Light Inspection
+客人 Customer,អតិថិជន / 客人,QC Pre-Final Light Inspection
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Pre-Final Light Inspection
+颜色 Colour,ពណ៌ / 颜色,QC Pre-Final Light Inspection
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Pre-Final Light Inspection
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Pre-Final Light Inspection
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Pre-Final Light Inspection
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Pre-Final Light Inspection
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Pre-Final Light Inspection
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Pre-Final Light Inspection
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Pre-Final Light Inspection
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Pre-Final Light Inspection
+结论 Result,លទ្ធផល / 结论,QC Pre-Final Light Inspection
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Pre-Final Light Inspection
+接受 Accept,ទទួលយក / 接受,QC Pre-Final Light Inspection
+不接受 Reject,មិនទទួលយក / 不接受,QC Pre-Final Light Inspection
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Pre-Final Light Inspection
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Pre-Final Light Inspection
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Pre-Final Light Inspection
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Pre-Final Light Inspection
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Pre-Final Light Inspection
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Pre-Final Light Inspection
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Pre-Final Light Inspection
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Pre-Final Light Inspection Check
+结果 Result,លទ្ធផល / 结果,QC Pre-Final Light Inspection Check
+接受 Accept,ទទួលយក / 接受,QC Pre-Final Light Inspection Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Pre-Final Light Inspection Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Pre-Final Light Inspection Check
+说明 Remark,ការពន្យល់ / 说明,QC Pre-Final Light Inspection Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Pressing Measurement Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Pressing Measurement Report
+QA组 QA Group,ក្រុម QA / QA组,QC Pressing Measurement Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Pressing Measurement Report
+班次 Shift,វេន / 班次,QC Pressing Measurement Report
+早班 Day,វេនថ្ងៃ / 早班,QC Pressing Measurement Report
+晚班 Night,វេនយប់ / 晚班,QC Pressing Measurement Report
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Pressing Measurement Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Pressing Measurement Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Pressing Measurement Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Pressing Measurement Report
+客人 Customer,អតិថិជន / 客人,QC Pressing Measurement Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Pressing Measurement Report
+颜色 Colour,ពណ៌ / 颜色,QC Pressing Measurement Report
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Pressing Measurement Report
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Pressing Measurement Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Pressing Measurement Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Pressing Measurement Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Pressing Measurement Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Pressing Measurement Report
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Pressing Measurement Report
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Pressing Measurement Report
+结论 Result,លទ្ធផល / 结论,QC Pressing Measurement Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Pressing Measurement Report
+接受 Accept,ទទួលយក / 接受,QC Pressing Measurement Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Pressing Measurement Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Pressing Measurement Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Pressing Measurement Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Pressing Measurement Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Pressing Measurement Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Pressing Measurement Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Pressing Measurement Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Pressing Measurement Report
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Pressing Measurement Report Check
+结果 Result,លទ្ធផល / 结果,QC Pressing Measurement Report Check
+接受 Accept,ទទួលយក / 接受,QC Pressing Measurement Report Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Pressing Measurement Report Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Pressing Measurement Report Check
+说明 Remark,ការពន្យល់ / 说明,QC Pressing Measurement Report Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Recheck Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Recheck Report
+QA组 QA Group,ក្រុម QA / QA组,QC Recheck Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Recheck Report
+班次 Shift,វេន / 班次,QC Recheck Report
+早班 Day,វេនថ្ងៃ / 早班,QC Recheck Report
+晚班 Night,វេនយប់ / 晚班,QC Recheck Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Recheck Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Recheck Report
+客人 Customer,អតិថិជន / 客人,QC Recheck Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Recheck Report
+颜色 Colour,ពណ៌ / 颜色,QC Recheck Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Recheck Report
+检验阶段 Inspection Stage,ដំណាក់កាលត្រួតពិនិត្យ / 检验阶段,QC Recheck Report
+织机 Knitting,ត្បាញ / 织机,QC Recheck Report
+缝盘 Linking,ដេរភ្ជាប់ / 缝盘,QC Recheck Report
+后整 Finishing,បញ្ចប់ / 后整,QC Recheck Report
+首件 Initial,អាវទីមួយ / 首件,QC Recheck Report
+中期 In-line,ពាក់កណ្តាលផលិតកម្ម / 中期,QC Recheck Report
+预尾期 Prefinal,មុនចុងក្រោយ / 预尾期,QC Recheck Report
+尾期 Final,ចុងក្រោយ / 尾期,QC Recheck Report
+原质检单 Original Report,របាយការណ៍ដើម / 原质检单,QC Recheck Report
+填写原质检单号或原报告单号,បំពេញលេខរបាយការណ៍ QC ដើម / 填写原质检单号或原报告单号,QC Recheck Report
+复查数量 Recheck Qty,ចំនួនពិនិត្យឡើងវិញ / 复查数量,QC Recheck Report
+复查数 Recheck Qty,ចំនួនពិនិត្យឡើងវិញ / 复查数,QC Recheck Report
+合格数 Passed Qty,ចំនួនជាប់ / 合格数,QC Recheck Report
+不合格数 Failed Qty,ចំនួនមិនជាប់ / 不合格数,QC Recheck Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Recheck Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Recheck Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Recheck Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Recheck Report
+复查项目 Recheck Items,ចំណុចពិនិត្យឡើងវិញ / 复查项目,QC Recheck Report
+复查项目,ចំណុចពិនិត្យឡើងវិញ / 复查项目,QC Recheck Report
+结论 Result,លទ្ធផល / 结论,QC Recheck Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Recheck Report
+接受 Accept,ទទួលយក / 接受,QC Recheck Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Recheck Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Recheck Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Recheck Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Recheck Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Recheck Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Recheck Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Recheck Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Recheck Report
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Recheck Report Check
+结果 Result,លទ្ធផល / 结果,QC Recheck Report Check
+接受 Accept,ទទួលយក / 接受,QC Recheck Report Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Recheck Report Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Recheck Report Check
+说明 Remark,ការពន្យល់ / 说明,QC Recheck Report Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Final Inspection
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Final Inspection
+QA组 QA Group,ក្រុម QA / QA组,QC Final Inspection
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Final Inspection
+班次 Shift,វេន / 班次,QC Final Inspection
+早班 Day,វេនថ្ងៃ / 早班,QC Final Inspection
+晚班 Night,វេនយប់ / 晚班,QC Final Inspection
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Final Inspection
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Final Inspection
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Final Inspection
+批号 Lot No.,លេខឡូត៍ / 批号,QC Final Inspection
+客人 Customer,អតិថិជន / 客人,QC Final Inspection
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Final Inspection
+颜色 Colour,ពណ៌ / 颜色,QC Final Inspection
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Final Inspection
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Final Inspection
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Final Inspection
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Final Inspection
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Final Inspection
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Final Inspection
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Final Inspection
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Final Inspection
+结论 Result,លទ្ធផល / 结论,QC Final Inspection
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Final Inspection
+接受 Accept,ទទួលយក / 接受,QC Final Inspection
+不接受 Reject,មិនទទួលយក / 不接受,QC Final Inspection
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Final Inspection
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Final Inspection
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Final Inspection
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Final Inspection
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Final Inspection
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Final Inspection
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Final Inspection
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Final Inspection Check
+结果 Result,លទ្ធផល / 结果,QC Final Inspection Check
+接受 Accept,ទទួលយក / 接受,QC Final Inspection Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Final Inspection Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Final Inspection Check
+说明 Remark,ការពន្យល់ / 说明,QC Final Inspection Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Packing Tag Audit
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Packing Tag Audit
+QA组 QA Group,ក្រុម QA / QA组,QC Packing Tag Audit
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Packing Tag Audit
+班次 Shift,វេន / 班次,QC Packing Tag Audit
+早班 Day,វេនថ្ងៃ / 早班,QC Packing Tag Audit
+晚班 Night,វេនយប់ / 晚班,QC Packing Tag Audit
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Packing Tag Audit
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Packing Tag Audit
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Packing Tag Audit
+批号 Lot No.,លេខឡូត៍ / 批号,QC Packing Tag Audit
+客人 Customer,អតិថិជន / 客人,QC Packing Tag Audit
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Packing Tag Audit
+颜色 Colour,ពណ៌ / 颜色,QC Packing Tag Audit
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Packing Tag Audit
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Packing Tag Audit
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Packing Tag Audit
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Packing Tag Audit
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Packing Tag Audit
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Packing Tag Audit
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Packing Tag Audit
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Packing Tag Audit
+结论 Result,លទ្ធផល / 结论,QC Packing Tag Audit
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Packing Tag Audit
+接受 Accept,ទទួលយក / 接受,QC Packing Tag Audit
+不接受 Reject,មិនទទួលយក / 不接受,QC Packing Tag Audit
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Packing Tag Audit
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Packing Tag Audit
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Packing Tag Audit
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Packing Tag Audit
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Packing Tag Audit
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Packing Tag Audit
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Packing Tag Audit
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Packing Tag Audit Check
+结果 Result,លទ្ធផល / 结果,QC Packing Tag Audit Check
+接受 Accept,ទទួលយក / 接受,QC Packing Tag Audit Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Packing Tag Audit Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Packing Tag Audit Check
+说明 Remark,ការពន្យល់ / 说明,QC Packing Tag Audit Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Nine-Point Test Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Nine-Point Test Report
+QA组 QA Group,ក្រុម QA / QA组,QC Nine-Point Test Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Nine-Point Test Report
+班次 Shift,វេន / 班次,QC Nine-Point Test Report
+早班 Day,វេនថ្ងៃ / 早班,QC Nine-Point Test Report
+晚班 Night,វេនយប់ / 晚班,QC Nine-Point Test Report
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Nine-Point Test Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Nine-Point Test Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Nine-Point Test Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Nine-Point Test Report
+客人 Customer,អតិថិជន / 客人,QC Nine-Point Test Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Nine-Point Test Report
+颜色 Colour,ពណ៌ / 颜色,QC Nine-Point Test Report
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Nine-Point Test Report
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Nine-Point Test Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Nine-Point Test Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Nine-Point Test Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Nine-Point Test Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Nine-Point Test Report
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Nine-Point Test Report
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Nine-Point Test Report
+结论 Result,លទ្ធផល / 结论,QC Nine-Point Test Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Nine-Point Test Report
+接受 Accept,ទទួលយក / 接受,QC Nine-Point Test Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Nine-Point Test Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Nine-Point Test Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Nine-Point Test Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Nine-Point Test Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Nine-Point Test Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Nine-Point Test Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Nine-Point Test Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Nine-Point Test Report
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Nine-Point Test Report Check
+结果 Result,លទ្ធផល / 结果,QC Nine-Point Test Report Check
+接受 Accept,ទទួលយក / 接受,QC Nine-Point Test Report Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Nine-Point Test Report Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Nine-Point Test Report Check
+说明 Remark,ការពន្យល់ / 说明,QC Nine-Point Test Report Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Needle Detection Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Needle Detection Report
+QA组 QA Group,ក្រុម QA / QA组,QC Needle Detection Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Needle Detection Report
+班次 Shift,វេន / 班次,QC Needle Detection Report
+早班 Day,វេនថ្ងៃ / 早班,QC Needle Detection Report
+晚班 Night,វេនយប់ / 晚班,QC Needle Detection Report
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Needle Detection Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Needle Detection Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Needle Detection Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Needle Detection Report
+客人 Customer,អតិថិជន / 客人,QC Needle Detection Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Needle Detection Report
+颜色 Colour,ពណ៌ / 颜色,QC Needle Detection Report
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Needle Detection Report
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Needle Detection Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Needle Detection Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Needle Detection Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Needle Detection Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Needle Detection Report
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Needle Detection Report
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Needle Detection Report
+结论 Result,លទ្ធផល / 结论,QC Needle Detection Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Needle Detection Report
+接受 Accept,ទទួលយក / 接受,QC Needle Detection Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Needle Detection Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Needle Detection Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Needle Detection Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Needle Detection Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Needle Detection Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Needle Detection Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Needle Detection Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Needle Detection Report
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Needle Detection Report Check
+结果 Result,លទ្ធផល / 结果,QC Needle Detection Report Check
+接受 Accept,ទទួលយក / 接受,QC Needle Detection Report Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Needle Detection Report Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Needle Detection Report Check
+说明 Remark,ការពន្យល់ / 说明,QC Needle Detection Report Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Garment Moisture Test Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Garment Moisture Test Report
+QA组 QA Group,ក្រុម QA / QA组,QC Garment Moisture Test Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Garment Moisture Test Report
+班次 Shift,វេន / 班次,QC Garment Moisture Test Report
+早班 Day,វេនថ្ងៃ / 早班,QC Garment Moisture Test Report
+晚班 Night,វេនយប់ / 晚班,QC Garment Moisture Test Report
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Garment Moisture Test Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Garment Moisture Test Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Garment Moisture Test Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Garment Moisture Test Report
+客人 Customer,អតិថិជន / 客人,QC Garment Moisture Test Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Garment Moisture Test Report
+颜色 Colour,ពណ៌ / 颜色,QC Garment Moisture Test Report
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Garment Moisture Test Report
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Garment Moisture Test Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Garment Moisture Test Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Garment Moisture Test Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Garment Moisture Test Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Garment Moisture Test Report
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Garment Moisture Test Report
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Garment Moisture Test Report
+结论 Result,លទ្ធផល / 结论,QC Garment Moisture Test Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Garment Moisture Test Report
+接受 Accept,ទទួលយក / 接受,QC Garment Moisture Test Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Garment Moisture Test Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Garment Moisture Test Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Garment Moisture Test Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Garment Moisture Test Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Garment Moisture Test Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Garment Moisture Test Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Garment Moisture Test Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Garment Moisture Test Report
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Garment Moisture Test Report Check
+结果 Result,លទ្ធផល / 结果,QC Garment Moisture Test Report Check
+接受 Accept,ទទួលយក / 接受,QC Garment Moisture Test Report Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Garment Moisture Test Report Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Garment Moisture Test Report Check
+说明 Remark,ការពន្យល់ / 说明,QC Garment Moisture Test Report Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Panel Inspection Report
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Panel Inspection Report
+QA组 QA Group,ក្រុម QA / QA组,QC Panel Inspection Report
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Panel Inspection Report
+班次 Shift,វេន / 班次,QC Panel Inspection Report
+早班 Day,វេនថ្ងៃ / 早班,QC Panel Inspection Report
+晚班 Night,វេនយប់ / 晚班,QC Panel Inspection Report
+机台号 Machine No.,លេខម៉ាស៊ីន / 机台号,QC Panel Inspection Report
+主管名 Supervisor,ឈ្មោះប្រធាន / 主管名,QC Panel Inspection Report
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Panel Inspection Report
+批号 Lot No.,លេខឡូត៍ / 批号,QC Panel Inspection Report
+客人 Customer,អតិថិជន / 客人,QC Panel Inspection Report
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Panel Inspection Report
+颜色 Colour,ពណ៌ / 颜色,QC Panel Inspection Report
+检验数 Inspected Qty,ចំនួនបានត្រួតពិនិត្យ / 检验数,QC Panel Inspection Report
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Panel Inspection Report
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Panel Inspection Report
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Panel Inspection Report
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Panel Inspection Report
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Panel Inspection Report
+检查项目 Checklist,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Panel Inspection Report
+检查项目,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Panel Inspection Report
+结论 Result,លទ្ធផល / 结论,QC Panel Inspection Report
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Panel Inspection Report
+接受 Accept,ទទួលយក / 接受,QC Panel Inspection Report
+不接受 Reject,មិនទទួលយក / 不接受,QC Panel Inspection Report
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Panel Inspection Report
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Panel Inspection Report
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Panel Inspection Report
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Panel Inspection Report
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Panel Inspection Report
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Panel Inspection Report
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Panel Inspection Report
+检查项目 Check Item,ចំណុចត្រួតពិនិត្យ / 检查项目,QC Panel Check
+结果 Result,លទ្ធផល / 结果,QC Panel Check
+接受 Accept,ទទួលយក / 接受,QC Panel Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Panel Check
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Panel Check
+说明 Remark,ការពន្យល់ / 说明,QC Panel Check
+大疵点 Ac Major Ac,ចំណុចខូចធ្ងន់ Ac / 大疵点,Quality Inspection
+小疵点 Ac Minor Ac,ចំណុចខូចស្រាល Ac / 小疵点,Quality Inspection
+AQL样本数 AQL Sample Size,ចំនួនគំរូ AQL / AQL样本数,Quality Inspection
+AQL 判定 AQL Judgement,ការវិនិច្ឆ័យ AQL / AQL 判定,Quality Inspection
+大疵点 AQL Major AQL,AQL ចំណុចខូចធ្ងន់ / 大疵点,Quality Inspection
+小疵点 AQL Minor AQL,AQL ចំណុចខូចស្រាល / 小疵点,Quality Inspection
+抽箱编号 Carton Nos.,លេខកេសដែលបានជ្រើសពិនិត្យ / 抽箱编号,Quality Inspection
+核对项目明细 Checklist Items,ចំណុចផ្ទៀងផ្ទាត់លម្អិត / 核对项目明细,Quality Inspection
+核对项目 Checklist,ចំណុចផ្ទៀងផ្ទាត់ / 核对项目,Quality Inspection
+颜色 Colours,ពណ៌ / 颜色,Quality Inspection
+严重疵点数 Critical,ចំណុចខូចធ្ងន់ធ្ងរ / 严重疵点数,Quality Inspection
+客人 Customer,អតិថិជន / 客人,Quality Inspection
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,Quality Inspection
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,Quality Inspection
+外观疵点检验 Appearance Defects,ត្រួតពិនិត្យចំណុចខូចខាងក្រៅ / 外观疵点检验,Quality Inspection
+主持人签名 Host Signature,ហត្ថលេខាអ្នកដឹកនាំប្រជុំ / 主持人签名,Quality Inspection
+主持人签名时间 Host Signed On,ពេលអ្នកដឹកនាំប្រជុំចុះហត្ថលេខា / 主持人签名时间,Quality Inspection
+验货时间,ពេលត្រួតពិនិត្យទំនិញ / 验货时间,Quality Inspection
+检验水平 Inspection Level,កម្រិតត្រួតពិនិត្យ / 检验水平,Quality Inspection
+AQL标准 AQL Standard,ស្តង់ដារ AQL / AQL标准,Quality Inspection
+检验阶段 Inspection Stage,ដំណាក់កាលត្រួតពិនិត្យ / 检验阶段,Quality Inspection
+织机 Knitting,ត្បាញ / 织机,Quality Inspection
+缝盘 Linking,ដេរភ្ជាប់ / 缝盘,Quality Inspection
+后整 Finishing,បញ្ចប់ / 后整,Quality Inspection
+首件 Initial,អាវទីមួយ / 首件,Quality Inspection
+中期 In-line,ពាក់កណ្តាលផលិតកម្ម / 中期,Quality Inspection
+预尾期 Prefinal,មុនចុងក្រោយ / 预尾期,Quality Inspection
+尾期 Final,ចុងក្រោយ / 尾期,Quality Inspection
+查片报告 Panel Checking,ពិនិត្យផ្ទាំងអាវ / 查片报告,Quality Inspection
+批号 Lot No.,លេខឡូត៍ / 批号,Quality Inspection
+自动带出（生产单号），可修改,បំពេញស្វ័យប្រវត្តិ (លេខបញ្ជាផលិតកម្ម) អាចកែបាន / 自动带出（生产单号），可修改,Quality Inspection
+检验数 Inspection Qty,ចំនួនត្រួតពិនិត្យ / 检验数,Quality Inspection
+大疵点数 Major,ចំណុចខូចធ្ងន់ / 大疵点数,Quality Inspection
+参会人 Attendees,អ្នកចូលរួមប្រជុំ / 参会人,Quality Inspection
+会议时间 Meeting Time,ពេលប្រជុំ / 会议时间,Quality Inspection
+主持人 Host,អ្នកដឹកនាំប្រជុំ / 主持人,Quality Inspection
+会议记录 Meeting Minutes,កំណត់ហេតុប្រជុំ / 会议记录,Quality Inspection
+会议地点 Venue,ទីកន្លែងប្រជុំ / 会议地点,Quality Inspection
+小疵点数 Minor,ចំណុចខូចស្រាល / 小疵点数,Quality Inspection
+客人PO Customer PO,PO អតិថិជន / 客人PO,Quality Inspection
+样衣照片 Sample Photos,រូបថតអាវគំរូ / 样衣照片,Quality Inspection
+产前会 Pre-Production Meeting,ប្រជុំមុនផលិតកម្ម / 产前会,Quality Inspection
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,Quality Inspection
+先选生产单：批号、款号、颜色、码数、数量、源单据会自动带出,ជ្រើសបញ្ជាផលិតកម្មមុនសិន៖ លេខឡូត៍ លេខម៉ូត ពណ៌ ទំហំ ចំនួន និងឯកសារដើម នឹងបំពេញស្វ័យប្រវត្តិ / 先选生产单：批号、款号、颜色、码数、数量、源单据会自动带出,Quality Inspection
+生产进度 % Progress %,វឌ្ឍនភាពផលិតកម្ម % / 生产进度 %,Quality Inspection
+查货QC,QC ត្រួតពិនិត្យទំនិញ / 查货QC,Quality Inspection
+QC 签名 QC Signature,ហត្ថលេខា QC / QC 签名,Quality Inspection
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,Quality Inspection
+大疵点 Re Major Re,ចំណុចខូចធ្ងន់ Re / 大疵点,Quality Inspection
+小疵点 Re Minor Re,ចំណុចខូចស្រាល Re / 小疵点,Quality Inspection
+记录类型 Record Type,ប្រភេទកំណត់ត្រា / 记录类型,Quality Inspection
+验货 Inspection,ត្រួតពិនិត្យទំនិញ / 验货,Quality Inspection
+其他会议 Other Meeting,ប្រជុំផ្សេងៗ / 其他会议,Quality Inspection
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,Quality Inspection
+QA组 QA Group,ក្រុម QA / QA组,Quality Inspection
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,Quality Inspection
+验货报告信息 Inspection Report,ព័ត៌មានរបាយការណ៍ត្រួតពិនិត្យ / 验货报告信息,Quality Inspection
+报告状态 Report Status,ស្ថានភាពរបាយការណ៍ / 报告状态,Quality Inspection
+待检,រង់ចាំត្រួតពិនិត្យ / 待检,Quality Inspection
+接受,ទទួលយក / 接受,Quality Inspection
+不接受,មិនទទួលយក / 不接受,Quality Inspection
+担保,ធានា / 担保,Quality Inspection
+待复,រង់ចាំពិនិត្យឡើងវិញ / 待复,Quality Inspection
+手动指定样本数 Manual Sample,កំណត់ចំនួនគំរូដោយដៃ / 手动指定样本数,Quality Inspection
+样衣照片 Sample Photo,រូបថតអាវគំរូ / 样衣照片,Quality Inspection
+样衣照片,រូបថតអាវគំរូ / 样衣照片,Quality Inspection
+走货数量 Ship Qty,ចំនួនដឹកចេញ / 走货数量,Quality Inspection
+尺寸表 Size Charts,តារាងខ្នាត / 尺寸表,Quality Inspection
+尺寸表 Size Chart,តារាងខ្នាត / 尺寸表,Quality Inspection
+码数 Sizes,ទំហំ (សាយ) / 码数,Quality Inspection
+款式描述 Style Description,ការពិពណ៌នាម៉ូត / 款式描述,Quality Inspection
+主管签名,ហត្ថលេខាប្រធាន / 主管签名,Quality Inspection
+主管 Supervisor,ប្រធាន / 主管,Quality Inspection
+主管确认时间 Supervisor Confirmed On,ពេលប្រធានបញ្ជាក់ / 主管确认时间,Quality Inspection
+📷 上传尺寸表 / Upload,📷 ផ្ទុកតារាងខ្នាតឡើង / 📷 上传尺寸表,Quality Inspection
+实际重量 Actual Weight,ទម្ងន់ជាក់ស្តែង / 实际重量,Quality Inspection
+要求重量 Required Weight,ទម្ងន់តម្រូវ / 要求重量,Quality Inspection
+组别 Group,ក្រុម / 组别,Quality Inspection
+完成进度 Progress,វឌ្ឍនភាព / 完成进度,Quality Inspection
+预计完成时间 Expected Completion,ពេលរំពឹងថានឹងរួចរាល់ / 预计完成时间,Quality Inspection
+疵品,អាវខូច / 疵品,QC Defect Log
+疵点数量 Qty (defect points),ចំនួនចំណុចខូច / 疵点数量,QC Defect Log
+子行 Sub row,ជួររង / 子行,QC Defect Log
+辅料记录,កំណត់ត្រាសម្ភារៈ / 辅料记录,Accessory Quality Inspection
+生产单,បញ្ជាផលិតកម្ម / 生产单,Accessory Quality Inspection
+客款号,លេខម៉ូតអតិថិជន / 客款号,Accessory Quality Inspection
+客户,អតិថិជន / 客户,Accessory Quality Inspection
+辅料类型,ប្រភេទសម្ភារៈបន្ទាប់បន្សំ / 辅料类型,Accessory Quality Inspection
+规格/颜色,លក្ខណៈ / ពណ៌ / 规格/颜色,Accessory Quality Inspection
+检验日期,កាលបរិច្ឆេទត្រួតពិនិត្យ / 检验日期,Accessory Quality Inspection
+检验单状态,ស្ថានភាពប័ណ្ណត្រួតពិនិត្យ / 检验单状态,Accessory Quality Inspection
+草稿,សេចក្តីព្រាង / 草稿,Accessory Quality Inspection
+待QA审核,រង់ចាំ QA ពិនិត្យ / 待QA审核,Accessory Quality Inspection
+合格,ជាប់ / 合格,Accessory Quality Inspection
+不合格,មិនជាប់ / 不合格,Accessory Quality Inspection
+特采放行,អនុញ្ញាតពិសេស / 特采放行,Accessory Quality Inspection
+来料检验总数,ចំនួនសរុបនៃទំនិញចូលត្រូវពិនិត្យ / 来料检验总数,Accessory Quality Inspection
+检验水平,កម្រិតត្រួតពិនិត្យ / 检验水平,Accessory Quality Inspection
+AQL 2.5 应抽检数,ចំនួនត្រូវយកគំរូ AQL 2.5 / AQL 2.5 应抽检数,Accessory Quality Inspection
+实际抽检数量,ចំនួនយកគំរូពិនិត្យជាក់ស្តែង / 实际抽检数量,Accessory Quality Inspection
+AQL 2.5 抽样与缺陷统计,ការយកគំរូ AQL 2.5 និងស្ថិតិចំណុចខូច / AQL 2.5 抽样与缺陷统计,Accessory Quality Inspection
+Major Ac(允收),Major Ac (ទទួលយក) / Major Ac(允收),Accessory Quality Inspection
+Major Re(拒收),Major Re (បដិសេធ) / Major Re(拒收),Accessory Quality Inspection
+Minor Ac(允收),Minor Ac (ទទួលយក) / Minor Ac(允收),Accessory Quality Inspection
+Minor Re(拒收),Minor Re (បដិសេធ) / Minor Re(拒收),Accessory Quality Inspection
+致命缺陷 Critical,ចំណុចខូចធ្ងន់ធ្ងរ Critical / 致命缺陷,Accessory Quality Inspection
+严重缺陷 Major,ចំណុចខូចធ្ងន់ Major / 严重缺陷,Accessory Quality Inspection
+轻微缺陷 Minor,ចំណុចខូចស្រាល Minor / 轻微缺陷,Accessory Quality Inspection
+疵品总件数,ចំនួនសរុបនៃដុំខូច / 疵品总件数,Accessory Quality Inspection
+疵点总点数,ចំនួនសរុបនៃចំណុចខូច / 疵点总点数,Accessory Quality Inspection
+系统AQL判定,ការវិនិច្ឆ័យ AQL ដោយប្រព័ន្ធ / 系统AQL判定,Accessory Quality Inspection
+辅料QC检验看板与签审,ផ្ទាំង QC ត្រួតពិនិត្យសម្ភារៈ និងការចុះហត្ថលេខា / 辅料QC检验看板与签审,Accessory Quality Inspection
+QC交互面板,ផ្ទាំង QC / QC交互面板,Accessory Quality Inspection
+疵品与疵点记录,កំណត់ត្រាដុំខូច និងចំណុចខូច / 疵品与疵点记录,Accessory Quality Inspection
+疵点明细,ព័ត៌មានលម្អិតចំណុចខូច / 疵点明细,Accessory Quality Inspection
+QC 签名与 QA 审核,ហត្ថលេខា QC និងការពិនិត្យរបស់ QA / QC 签名与 QA 审核,Accessory Quality Inspection
+QC 签名,ហត្ថលេខា QC / QC 签名,Accessory Quality Inspection
+QC 账号,គណនី QC / QC 账号,Accessory Quality Inspection
+QC 签名人,អ្នកចុះហត្ថលេខា QC / QC 签名人,Accessory Quality Inspection
+QC 提交时间,ពេល QC ដាក់ស្នើ / QC 提交时间,Accessory Quality Inspection
+QA 审核结论,សេចក្តីសន្និដ្ឋានរបស់ QA / QA 审核结论,Accessory Quality Inspection
+通过,អនុម័ត / 通过,Accessory Quality Inspection
+QA 审核签名,ហត្ថលេខា QA / QA 审核签名,Accessory Quality Inspection
+QA 账号,គណនី QA / QA 账号,Accessory Quality Inspection
+QA 签名人,អ្នកចុះហត្ថលេខា QA / QA 签名人,Accessory Quality Inspection
+QA 审核时间,ពេល QA ពិនិត្យ / QA 审核时间,Accessory Quality Inspection
+QA 审核说明,ការពន្យល់របស់ QA / QA 审核说明,Accessory Quality Inspection
+检验备注,កំណត់សម្គាល់ការត្រួតពិនិត្យ / 检验备注,Accessory Quality Inspection
+件/包号,លេខដុំ / កញ្ចប់ / 件/包号,Accessory Defect Log
+同件追加,បន្ថែមលើដុំដដែល / 同件追加,Accessory Defect Log
+疵点代码,លេខកូដចំណុចខូច / 疵点代码,Accessory Defect Log
+疵点描述,ការពិពណ៌នាចំណុចខូច / 疵点描述,Accessory Defect Log
+等级,កម្រិត / 等级,Accessory Defect Log
+疵品数量,ចំនួនដុំខូច / 疵品数量,Accessory Defect Log
+疵点数量,ចំនួនចំណុចខូច / 疵点数量,Accessory Defect Log
+疵点照片,រូបថតចំណុចខូច / 疵点照片,Accessory Defect Log
+备注,កំណត់សម្គាល់ / 备注,Accessory Defect Log
+纱线记录,កំណត់ត្រាអំបោះ / 纱线记录,Yarn Quality Inspection
+生产单,បញ្ជាផលិតកម្ម / 生产单,Yarn Quality Inspection
+客款号,លេខម៉ូតអតិថិជន / 客款号,Yarn Quality Inspection
+客户,អតិថិជន / 客户,Yarn Quality Inspection
+纱线成分,សមាសធាតុអំបោះ / 纱线成分,Yarn Quality Inspection
+成分比例JSON,សមាមាត្រសមាសធាតុ (JSON) / 成分比例JSON,Yarn Quality Inspection
+颜色,ពណ៌ / 颜色,Yarn Quality Inspection
+缸号,លេខធុងជ្រលក់ / 缸号,Yarn Quality Inspection
+标称支数,លេខអំបោះតាមស្លាក / 标称支数,Yarn Quality Inspection
+检验日期,កាលបរិច្ឆេទត្រួតពិនិត្យ / 检验日期,Yarn Quality Inspection
+检验状态,ស្ថានភាពត្រួតពិនិត្យ / 检验状态,Yarn Quality Inspection
+草稿,សេចក្តីព្រាង / 草稿,Yarn Quality Inspection
+待QA审核,រង់ចាំ QA ពិនិត្យ / 待QA审核,Yarn Quality Inspection
+合格,ជាប់ / 合格,Yarn Quality Inspection
+不合格,មិនជាប់ / 不合格,Yarn Quality Inspection
+特采放行,អនុញ្ញាតពិសេស / 特采放行,Yarn Quality Inspection
+来料总包数,ចំនួនបាវសរុបដែលចូល / 来料总包数,Yarn Quality Inspection
+来料总重量(KG),ទម្ងន់សរុបដែលចូល (KG) / 来料总重量(KG),Yarn Quality Inspection
+检验水平,កម្រិតត្រួតពិនិត្យ / 检验水平,Yarn Quality Inspection
+AQL 2.5 应抽包数,ចំនួនបាវត្រូវយកគំរូ AQL 2.5 / AQL 2.5 应抽包数,Yarn Quality Inspection
+AQL 2.5 应抽重量(KG),ទម្ងន់ត្រូវយកគំរូ AQL 2.5 (KG) / AQL 2.5 应抽重量(KG),Yarn Quality Inspection
+实际抽检包数,ចំនួនបាវយកគំរូពិនិត្យជាក់ស្តែង / 实际抽检包数,Yarn Quality Inspection
+实际抽检重量(KG),ទម្ងន់យកគំរូពិនិត្យជាក់ស្តែង (KG) / 实际抽检重量(KG),Yarn Quality Inspection
+AQL 2.5 抽样与疵点统计,ការយកគំរូ AQL 2.5 និងស្ថិតិចំណុចខូច / AQL 2.5 抽样与疵点统计,Yarn Quality Inspection
+致命 Critical,ធ្ងន់ធ្ងរ Critical / 致命,Yarn Quality Inspection
+严重 Major,ធ្ងន់ Major / 严重,Yarn Quality Inspection
+轻微 Minor,ស្រាល Minor / 轻微,Yarn Quality Inspection
+疵品总包数,ចំនួនសរុបនៃបាវខូច / 疵品总包数,Yarn Quality Inspection
+疵点总点数,ចំនួនសរុបនៃចំណុចខូច / 疵点总点数,Yarn Quality Inspection
+系统综合判定,ការវិនិច្ឆ័យរួមដោយប្រព័ន្ធ / 系统综合判定,Yarn Quality Inspection
+纱支、灰度色卡、洗水缩率与含水率检验,ត្រួតពិនិត្យលេខអំបោះ ប័ណ្ណពណ៌ប្រផេះ អត្រារួញក្រោយបោកទឹក និងសំណើម / 纱支、灰度色卡、洗水缩率与含水率检验,Yarn Quality Inspection
+标准支数(NM/等效单纱支),លេខអំបោះស្តង់ដារ (NM / សរសៃទោលសមមូល) / 标准支数(NM/等效单纱支),Yarn Quality Inspection
+实测支数(NM),លេខអំបោះវាស់ជាក់ស្តែង (NM) / 实测支数(NM),Yarn Quality Inspection
+支数允差(±%),កម្រិតអនុញ្ញាតលេខអំបោះ (±%) / 支数允差(±%),Yarn Quality Inspection
+支数偏差(%),គម្លាតលេខអំបោះ (%) / 支数偏差(%),Yarn Quality Inspection
+纱支判定,ការវិនិច្ឆ័យលេខអំបោះ / 纱支判定,Yarn Quality Inspection
+对色光源,ពន្លឺសម្រាប់ផ្ទៀងពណ៌ / 对色光源,Yarn Quality Inspection
+灰度色卡等级,កម្រិតប័ណ្ណពណ៌ប្រផេះ / 灰度色卡等级,Yarn Quality Inspection
+颜色合格下限,កម្រិតទាបបំផុតដែលពណ៌ជាប់ / 颜色合格下限,Yarn Quality Inspection
+颜色判定,ការវិនិច្ឆ័យពណ៌ / 颜色判定,Yarn Quality Inspection
+洗前长度(cm),បណ្តោយមុនបោកទឹក (cm) / 洗前长度(cm),Yarn Quality Inspection
+洗后长度(cm),បណ្តោយក្រោយបោកទឹក (cm) / 洗后长度(cm),Yarn Quality Inspection
+长度缩率(%),អត្រារួញបណ្តោយ (%) / 长度缩率(%),Yarn Quality Inspection
+洗前宽度(cm),ទទឹងមុនបោកទឹក (cm) / 洗前宽度(cm),Yarn Quality Inspection
+洗后宽度(cm),ទទឹងក្រោយបោកទឹក (cm) / 洗后宽度(cm),Yarn Quality Inspection
+宽度缩率(%),អត្រារួញទទឹង (%) / 宽度缩率(%),Yarn Quality Inspection
+长度缩率下限(%),អត្រារួញបណ្តោយអប្បបរមា (%) / 长度缩率下限(%),Yarn Quality Inspection
+长度缩率上限(%),អត្រារួញបណ្តោយអតិបរមា (%) / 长度缩率上限(%),Yarn Quality Inspection
+宽度缩率下限(%),អត្រារួញទទឹងអប្បបរមា (%) / 宽度缩率下限(%),Yarn Quality Inspection
+宽度缩率上限(%),អត្រារួញទទឹងអតិបរមា (%) / 宽度缩率上限(%),Yarn Quality Inspection
+缩率判定,ការវិនិច្ឆ័យអត្រារួញ / 缩率判定,Yarn Quality Inspection
+含水率测试口径,វិធីវាស់សំណើម / 含水率测试口径,Yarn Quality Inspection
+含水率 %,អត្រាទឹក % / 含水率 %,Yarn Quality Inspection
+回潮率 %,អត្រាស្រូបសំណើម % / 回潮率 %,Yarn Quality Inspection
+混纺公定回潮率(%),អត្រាស្រូបសំណើមស្តង់ដារ (អំបោះលាយ) (%) / 混纺公定回潮率(%),Yarn Quality Inspection
+混纺公定含水率(%),អត្រាទឹកស្តង់ដារ (អំបោះលាយ) (%) / 混纺公定含水率(%),Yarn Quality Inspection
+水分允差(±%),កម្រិតអនុញ្ញាតសំណើម (±%) / 水分允差(±%),Yarn Quality Inspection
+实测含水/回潮率(%),អត្រាទឹក / ស្រូបសំណើមវាស់ជាក់ស្តែង (%) / 实测含水/回潮率(%),Yarn Quality Inspection
+确认实测含水/回潮率为 0%,បញ្ជាក់ថាអត្រាទឹក / ស្រូបសំណើមវាស់បាន 0% / 确认实测含水/回潮率为 0%,Yarn Quality Inspection
+水分差值(%),គម្លាតសំណើម (%) / 水分差值(%),Yarn Quality Inspection
+含水率判定,ការវិនិច្ឆ័យសំណើម / 含水率判定,Yarn Quality Inspection
+纱线 QC 质检与标准交互面板,ផ្ទាំង QC ត្រួតពិនិត្យអំបោះ និងស្តង់ដារ / 纱线 QC 质检与标准交互面板,Yarn Quality Inspection
+QC交互面板,ផ្ទាំង QC / QC交互面板,Yarn Quality Inspection
+疵品与疵点记录,កំណត់ត្រាដុំខូច និងចំណុចខូច / 疵品与疵点记录,Yarn Quality Inspection
+疵点明细,ព័ត៌មានលម្អិតចំណុចខូច / 疵点明细,Yarn Quality Inspection
+QC 签名与 QA 审核,ហត្ថលេខា QC និងការពិនិត្យរបស់ QA / QC 签名与 QA 审核,Yarn Quality Inspection
+QC 签名,ហត្ថលេខា QC / QC 签名,Yarn Quality Inspection
+QC 账号,គណនី QC / QC 账号,Yarn Quality Inspection
+QC 签名人,អ្នកចុះហត្ថលេខា QC / QC 签名人,Yarn Quality Inspection
+QC 提交时间,ពេល QC ដាក់ស្នើ / QC 提交时间,Yarn Quality Inspection
+QA 审核结论,សេចក្តីសន្និដ្ឋានរបស់ QA / QA 审核结论,Yarn Quality Inspection
+通过,អនុម័ត / 通过,Yarn Quality Inspection
+QA 审核签名,ហត្ថលេខា QA / QA 审核签名,Yarn Quality Inspection
+QA 账号,គណនី QA / QA 账号,Yarn Quality Inspection
+QA 签名人,អ្នកចុះហត្ថលេខា QA / QA 签名人,Yarn Quality Inspection
+QA 审核时间,ពេល QA ពិនិត្យ / QA 审核时间,Yarn Quality Inspection
+QA 审核说明,ការពន្យល់របស់ QA / QA 审核说明,Yarn Quality Inspection
+检验备注,កំណត់សម្គាល់ការត្រួតពិនិត្យ / 检验备注,Yarn Quality Inspection
+包/筒号,លេខបាវ / បំពង់ / 包/筒号,Yarn Defect Log
+同包追加,បន្ថែមលើបាវដដែល / 同包追加,Yarn Defect Log
+疵点代码,លេខកូដចំណុចខូច / 疵点代码,Yarn Defect Log
+疵点描述,ការពិពណ៌នាចំណុចខូច / 疵点描述,Yarn Defect Log
+等级,កម្រិត / 等级,Yarn Defect Log
+疵品数量,ចំនួនដុំខូច / 疵品数量,Yarn Defect Log
+疵点数量,ចំនួនចំណុចខូច / 疵点数量,Yarn Defect Log
+疵点照片,រូបថតចំណុចខូច / 疵点照片,Yarn Defect Log
+备注,កំណត់សម្គាល់ / 备注,Yarn Defect Log
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Special Process Spot Check
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Special Process Spot Check
+QA组 QA Group,ក្រុម QA / QA组,QC Special Process Spot Check
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Special Process Spot Check
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Special Process Spot Check
+客人 Customer,អតិថិជន / 客人,QC Special Process Spot Check
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Special Process Spot Check
+颜色 Colour,ពណ៌ / 颜色,QC Special Process Spot Check
+车间/组别 Workshop,រោងជាង/ក្រុម / 车间/组别,QC Special Process Spot Check
+抽查数 Sample Qty,ចំនួនគំរូបានពិនិត្យ / 抽查数,QC Special Process Spot Check
+疵品数 Defective Qty,ចំនួនអាវខូច / 疵品数,QC Special Process Spot Check
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Special Process Spot Check
+特殊工序 Special Processes,ដំណើរការពិសេស / 特殊工序,QC Special Process Spot Check
+特殊工序说明 Process Hint,ការណែនាំដំណើរការពិសេស / 特殊工序说明,QC Special Process Spot Check
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Special Process Spot Check
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Special Process Spot Check
+结论 Result,លទ្ធផល / 结论,QC Special Process Spot Check
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Special Process Spot Check
+接受 Accept,ទទួលយក / 接受,QC Special Process Spot Check
+不接受 Reject,មិនទទួលយក / 不接受,QC Special Process Spot Check
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Special Process Spot Check
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Special Process Spot Check
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Special Process Spot Check
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Special Process Spot Check
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Special Process Spot Check
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Special Process Spot Check
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Special Process Spot Check
+日期 Date,កាលបរិច្ឆេទ / 日期,QC Special Process Full Inspection
+质检分组 QC Group,ក្រុមត្រួតពិនិត្យគុណភាព / 质检分组,QC Special Process Full Inspection
+QA组 QA Group,ក្រុម QA / QA组,QC Special Process Full Inspection
+生产组 Production Group,ក្រុមផលិតកម្ម / 生产组,QC Special Process Full Inspection
+生产单 Production Order,បញ្ជាផលិតកម្ម / 生产单,QC Special Process Full Inspection
+客人 Customer,អតិថិជន / 客人,QC Special Process Full Inspection
+客人款号 Customer Style,លេខម៉ូតអតិថិជន / 客人款号,QC Special Process Full Inspection
+颜色 Colour,ពណ៌ / 颜色,QC Special Process Full Inspection
+车间/组别 Workshop,រោងជាង/ក្រុម / 车间/组别,QC Special Process Full Inspection
+全检数 Inspected Qty,ចំនួនបានពិនិត្យទាំងអស់ / 全检数,QC Special Process Full Inspection
+疵品数 Defective Qty,ចំនួនអាវខូច / 疵品数,QC Special Process Full Inspection
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Special Process Full Inspection
+特殊工序 Special Processes,ដំណើរការពិសេស / 特殊工序,QC Special Process Full Inspection
+特殊工序说明 Process Hint,ការណែនាំដំណើរការពិសេស / 特殊工序说明,QC Special Process Full Inspection
+疵点记录 Defects,កំណត់ត្រាចំណុចខូច / 疵点记录,QC Special Process Full Inspection
+疵点照片 Defect Photos,រូបថតចំណុចខូច / 疵点照片,QC Special Process Full Inspection
+疵点照片1 Defect Photo 1,រូបថតចំណុចខូច 1 / 疵点照片1,QC Special Process Full Inspection
+疵点照片2 Defect Photo 2,រូបថតចំណុចខូច 2 / 疵点照片2,QC Special Process Full Inspection
+结论 Result,លទ្ធផល / 结论,QC Special Process Full Inspection
+判定 Verdict,ការវិនិច្ឆ័យ / 判定,QC Special Process Full Inspection
+接受 Accept,ទទួលយក / 接受,QC Special Process Full Inspection
+不接受 Reject,មិនទទួលយក / 不接受,QC Special Process Full Inspection
+待复 Recheck,រង់ចាំពិនិត្យឡើងវិញ / 待复,QC Special Process Full Inspection
+备注 Remarks,កំណត់សម្គាល់ / 备注,QC Special Process Full Inspection
+QC签名 QC Signature,ហត្ថលេខា QC / QC签名,QC Special Process Full Inspection
+QC签名人 QC Signed By,អ្នកចុះហត្ថលេខា QC / QC签名人,QC Special Process Full Inspection
+QC签名时间 QC Signed On,ពេលចុះហត្ថលេខា QC / QC签名时间,QC Special Process Full Inspection
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,QC Special Process Full Inspection
+确认时间 Confirmed On,ពេលបញ្ជាក់ / 确认时间,QC Special Process Full Inspection
+特殊工序 Special Process,ដំណើរការពិសេស / 特殊工序,QC Special Process Item
+要求 Requirement,តម្រូវការ / 要求,QC Special Process Item
+结果 Result,លទ្ធផល / 结果,QC Special Process Item
+合格 Pass,ជាប់ / 合格,QC Special Process Item
+不合格 Fail,មិនជាប់ / 不合格,QC Special Process Item
+不适用 N/A,មិនពាក់ព័ន្ធ / 不适用,QC Special Process Item
+疵点数 Defects,ចំនួនចំណុចខូច / 疵点数,QC Special Process Item
+来源 Source,ប្រភព / 来源,QC Special Process Item
+备注 Remark,កំណត់សម្គាល់ / 备注,QC Special Process Item
+疵点 Defect,ចំណុចខូច / 疵点,QC Special Process Defect
+等级 Grade,កម្រិត / 等级,QC Special Process Defect
+疵品 No. Garment No.,លេខអាវខូច / 疵品编号,QC Special Process Defect
+数量 Qty,ចំនួន / 数量,QC Special Process Defect
+疵点数 Defect Qty,ចំនួនចំណុចខូច / 疵点数,QC Special Process Defect
+特殊工序 Special Process,ដំណើរការពិសេស / 特殊工序,QC Special Process Defect
+部位 Location,ទីតាំង / 部位,QC Special Process Defect
+前片,ផ្ទាំងអាវខាងមុខ / 前片,QC Special Process Defect
+后片,ផ្ទាំងអាវខាងក្រោយ / 后片,QC Special Process Defect
+左袖,ដៃអាវខាងឆ្វេង / 左袖,QC Special Process Defect
+右袖,ដៃអាវខាងស្តាំ / 右袖,QC Special Process Defect
+领,កអាវ / 领,QC Special Process Defect
+下摆,ជើងអាវ / 下摆,QC Special Process Defect
+门襟,មាត់អាវ / 门襟,QC Special Process Defect
+口袋,ហោប៉ៅ / 口袋,QC Special Process Defect
+整件,អាវទាំងមូល / 整件,QC Special Process Defect
+包装,ការវេចខ្ចប់ / 包装,QC Special Process Defect
+其他,ផ្សេងៗ / 其他,QC Special Process Defect
+子行 Sub row,ជួររង / 子行,QC Special Process Defect
+照片 Photo,រូបថត / 照片,QC Special Process Defect
+说明 Remark,ការពន្យល់ / 说明,QC Special Process Defect
+抽查样本数 Sample Checked,ចំនួនគំរូបានពិនិត្យ / 抽查样本数,Quality Inspection
+疵品数量 Qty (defective pieces),ចំនួនអាវខូច / 疵品数量,QC Defect Log
+接受 Accept,ទទួលយក / 接受,Quality Inspection Reading
+不接受 Reject,មិនទទួលយក / 不接受,Quality Inspection Reading
+添加疵品,បន្ថែមដុំខូច / 添加疵品,Accessory Quality Inspection
+添加疵品,បន្ថែមបាវខូច / 添加疵品,Yarn Quality Inspection
+结论 Verdict,សេចក្តីសន្និដ្ឋាន / 结论,
+样品 Sample,គំរូ / 样品,
+拉力/字码 Tension / Stitch Length,កម្លាំងទាញ / លេខម្ជុល / 拉力/字码,
+拉长 Stretch,ការលាតសន្ធឹង / 拉长,
+组织与下数 Stitch Structure & Courses,ទម្រង់ក្រឡាត្បាញ និងចំនួនជួរ / 组织与下数,
+转数/支数 Courses / Yarn Count,ចំនួនជួរ / លេខអំបោះ / 转数/支数,
+明收/暗收 Decreases,ការបន្ថយម្ជុល (ចំហ / កំបាំង) / 明收/暗收,
+收加针边留针 Edge Stitches,ម្ជុលគែម (បន្ថយ / បន្ថែម) / 收加针边留针,
+提花/搬针 Jacquard / Transfer,ក្រឡាផ្កា / ផ្ទេរម្ជុល / 提花/搬针,
+配色顺序 Colour Sequence,លំដាប់ពណ៌ / 配色顺序,
+油污/飞花 Oil & Fly,ប្រឡាក់ប្រេង / រោមហើរ / 油污/飞花,
+织片尺寸 Panel Size,ខ្នាតផ្ទាំងអាវ / 织片尺寸,
+漏针/破洞 Holes & Dropped Stitches,របូតម្ជុល / ធ្លុះប្រហោង / 漏针/破洞,
+花型 Pattern,លំនាំក្រឡា / 花型,
+色差 Colour Shading,ខុសពណ៌គ្នា / 色差,
+色差 Shading,ខុសពណ៌គ្នា / 色差,
+污渍 Stain,ប្រឡាក់ស្នាម / 污渍,
+纱线粗细 Yarn Count,ទំហំសរសៃអំបោះ / 纱线粗细,
+布面手感 Hand Feel,អារម្មណ៍ពេលប៉ះសាច់ក្រណាត់ / 布面手感,
+手感 Hand Feel,អារម្មណ៍ពេលប៉ះ / 手感,
+锁眼 Lockstitch,ដេររន្ធឡេវ / 锁眼,
+对膊 Shoulder Match,ផ្គុំស្មា / 对膊,
+上袖 Sleeve Attaching,ដេរភ្ជាប់ដៃអាវ / 上袖,
+埋夹 Side Seam,ដេរថ្នេរចំហៀង / 埋夹,
+上领 Collar Attaching,ដេរភ្ជាប់កអាវ / 上领,
+上胸贴 Chest Facing,ដេរបន្ទះទ្រូង / 上胸贴,
+上夹圈 Armhole Trim,ដេរគែមក្លៀក / 上夹圈,
+上口袋 Pocket Attaching,ដេរភ្ជាប់ហោប៉ៅ / 上口袋,
+缝中骨 Center Back Seam,ដេរថ្នេរកណ្តាលខ្នង / 缝中骨,
+上衫脚 Bottom Hem,ដេរជើងអាវ / 上衫脚,
+上帽 Hood Attaching,ដេរភ្ជាប់មួក / 上帽,
+照灯漏针 Light - Dropped Stitch,បំភ្លឺភ្លើងពិនិត្យរបូតម្ជុល / 照灯漏针,
+破洞 Holes,ធ្លុះ / ប្រហោង / 破洞,
+纱线瑕疵 Yarn Faults,អំបោះខូច / 纱线瑕疵,
+织片分层 Delamination,ផ្ទាំងអាវបែកស្រទាប់ / 织片分层,
+缝合不良 Poor Seam,ដេរភ្ជាប់មិនល្អ / 缝合不良,
+主唛 Main Label,ស្លាកយីហោមេ / 主唛,
+尺码标 Size Label,ស្លាកទំហំ / 尺码标,
+洗水唛 Care Label,ស្លាកទឹក (Care label) / 洗水唛,
+价钱牌 Price Ticket,ស្លាកតម្លៃ / 价钱牌,
+挂牌 Hang Tag,ស្លាកព្យួរ / 挂牌,
+车唛位置 Label Position,ទីតាំងដេរស្លាក / 车唛位置,
+车线 Stitching,ថ្នេរដេរ / 车线,
+缩水率 Shrinkage,អត្រារួញ / 缩水率,
+起球 Pilling,ឡើងព្រុយគ្រាប់ / 起球,
+水痕 Water Mark,ស្នាមទឹក / 水痕,
+柔软度 Softness,ភាពទន់ / 柔软度,
+尺寸 Measurement,ខ្នាត / 尺寸,
+外观 Appearance,រូបរាងខាងក្រៅ / 外观,
+车缝 Seams,ថ្នេរដេរ / 车缝,
+配辅料 Accessories,សម្ភារៈបន្ទាប់បន្សំ / 配辅料,
+线头 Trimming,កាត់ចុងអំបោះ / 线头,
+跳线 Skipped Stitch,លោតថ្នេរ / 跳线,
+油污 Oil Stain,ប្រឡាក់ប្រេង / 油污,
+针孔 Needle Hole,រន្ធម្ជុល / 针孔,
+胸宽 Chest Width,ទទឹងទ្រូង / 胸宽,
+身长 Body Length,បណ្តោយខ្លួនអាវ / 身长,
+袖长 Sleeve Length,បណ្តោយដៃអាវ / 袖长,
+肩宽 Shoulder Width,ទទឹងស្មា / 肩宽,
+下摆 Hem Width,ទទឹងជើងអាវ / 下摆,
+领阔 Collar Width,ទទឹងកអាវ / 领阔,
+尺寸公差 Tolerance,កម្រិតអនុញ្ញាតខ្នាត / 尺寸公差,
+熨烫效果 Pressing,លទ្ធផលអ៊ុត / 熨烫效果,
+包装 Packing,ការវេចខ្ចប់ / 包装,
+整体 Overall,ទាំងមូល / 整体,
+条码 Barcode,បាកូដ / 条码,
+包装方式 Packing Method,របៀបវេចខ្ចប់ / 包装方式,
+胶袋 Polybag,ថង់ប្លាស្ទិក / 胶袋,
+箱唛 Carton Mark,ស្លាកកេស / 箱唛,
+装箱数 Carton Qty,ចំនួនក្នុងកេស / 装箱数,
+检针机灵敏度 Sensitivity,ភាពរសើបម៉ាស៊ីនស្កេនម្ជុល / 检针机灵敏度,
+金属检出 Metal Found,រកឃើញលោហៈ / 金属检出,
+过机数量 Qty Passed,ចំនួនឆ្លងម៉ាស៊ីន / 过机数量,
+检针记录 Needle Record,កំណត់ត្រាស្កេនម្ជុល / 检针记录,
+复检 Re-check,ពិនិត្យឡើងវិញ / 复检,
+1号点 Point 1,ចំណុចទី 1 / 1号点,
+2号点 Point 2,ចំណុចទី 2 / 2号点,
+3号点 Point 3,ចំណុចទី 3 / 3号点,
+4号点 Point 4,ចំណុចទី 4 / 4号点,
+5号点 Point 5,ចំណុចទី 5 / 5号点,
+6号点 Point 6,ចំណុចទី 6 / 6号点,
+7号点 Point 7,ចំណុចទី 7 / 7号点,
+8号点 Point 8,ចំណុចទី 8 / 8号点,
+9号点 Point 9,ចំណុចទី 9 / 9号点,
+湿度 Moisture %,សំណើម % / 湿度,
+烘箱温度 Oven Temp,សីតុណ្ហភាពឡដុត / 烘箱温度,
+测试时间 Duration,រយៈពេលតេស្ត / 测试时间,
+尺寸 Size,ខ្នាត / 尺寸,
+"拉力/字码 ±1/16寸 Tension/Stitch Length ±1/16""",កម្លាំងទាញ / លេខម្ជុល ±1/16 អ៊ីញ / 拉力/字码 ±1/16寸,
+"拉长 ±6/8寸 Stretch ±6/8""",ការលាតសន្ធឹង ±6/8 អ៊ីញ / 拉长 ±6/8寸,
+提花/搬针与确认样一致 Jacquard/Transfer vs Sample,ក្រឡាផ្កា / ផ្ទេរម្ជុល ដូចអាវគំរូបានបញ្ជាក់ / 提花/搬针与确认样一致,
+收加针的边留针 Edge Stitches at Inc/Dec,ម្ជុលគែមពេលបន្ថយ / បន្ថែមម្ជុល / 收加针的边留针,
+明收/暗收次数和转数 Visible/Hidden Decreases,ចំនួនដង និងជួរនៃការបន្ថយម្ជុល (ចំហ / កំបាំង) / 明收/暗收次数和转数,
+款式 Style,ម៉ូត / 款式,
+组织与下数一致 Stitch Structure & Courses,ទម្រង់ក្រឡាត្បាញ និងចំនួនជួរត្រូវគ្នា / 组织与下数一致,
+装箱 Packing List,បញ្ជីវេចខ្ចប់ចូលកេស / 装箱,
+贴纸 Sticker,ស្ទីគ័រ / 贴纸,
+附件放眼大小 Accessory / Eyelet Size,ទំហំសម្ភារៈ / រន្ធ / 附件放眼大小,
+未填,មិនទាន់បំពេញ / 未填,
+系统判定,ការវិនិច្ឆ័យដោយប្រព័ន្ធ / 系统判定,
+AQL 2.5 辅料质检,ត្រួតពិនិត្យគុណភាពសម្ភារៈ AQL 2.5 / AQL 2.5 辅料质检,
+纱线 AQL 2.5 与理化指标检验,ត្រួតពិនិត្យអំបោះ AQL 2.5 និងសូចនាករលក្ខណៈរូបវិទ្យា / 纱线 AQL 2.5 与理化指标检验,
+来料总数,ចំនួនសរុបដែលចូល / 来料总数,
+来料批总量,បរិមាណសរុបនៃឡូត៍ដែលចូល / 来料批总量,
+AQL 2.5 抽检数,ចំនួនយកគំរូ AQL 2.5 / AQL 2.5 抽检数,
+AQL 2.5 应抽检,ត្រូវយកគំរូ AQL 2.5 / AQL 2.5 应抽检,
+允收/拒收(Maj),ទទួលយក / បដិសេធ (Maj) / 允收/拒收(Maj),
+缺陷统计(C/Maj/Min),ស្ថិតិចំណុចខូច (C/Maj/Min) / 缺陷统计(C/Maj/Min),
+含水/回潮标准,ស្តង់ដារសំណើម / 含水/回潮标准,
+含水,ទឹក / 含水,
+包,បាវ / 包,
+回潮,ស្រូបសំណើម / 回潮,
+查看/编辑成分标准,មើល / កែស្តង់ដារសមាសធាតុ / 查看/编辑成分标准,
+纱支检验,ត្រួតពិនិត្យលេខអំបោះ / 纱支检验,
+偏差,គម្លាត / 偏差,
+灰度色卡,ប័ណ្ណពណ៌ប្រផេះ / 灰度色卡,
+洗水缩率,អត្រារួញក្រោយបោកទឹក / 洗水缩率,
+长,បណ្តោយ / 长,
+宽,ទទឹង / 宽,
+含水率,សំណើម / 含水率,
+差值,គម្លាត / 差值,
+同件加疵点,បន្ថែមចំណុចខូចលើដុំដដែល / 同件加疵点,
+同包加疵点,បន្ថែមចំណុចខូចលើបាវដដែល / 同包加疵点,
+QC 签名提交,QC ចុះហត្ថលេខា និងដាក់ស្នើ / QC 签名提交,
+QA 审核通过 (签字),QA អនុម័ត (ចុះហត្ថលេខា) / QA 审核通过 (签字),
+QA 特采放行 (签字),QA អនុញ្ញាតពិសេស (ចុះហត្ថលេខា) / QA 特采放行 (签字),
+QA 判不合格 (签字),QA វិនិច្ឆ័យមិនជាប់ (ចុះហត្ថលេខា) / QA 判不合格 (签字),
+退回重检,បញ្ជូនត្រឡប់ពិនិត្យឡើងវិញ / 退回重检,
+退回重检原因,មូលហេតុបញ្ជូនត្រឡប់ពិនិត្យឡើងវិញ / 退回重检原因,
+前往辅料卡,ទៅកាតសម្ភារៈ / 前往辅料卡,
+QA 审核,QA ពិនិត្យ / QA 审核,
+请先添加疵品，再追加同组疵点,សូមបន្ថែមដុំខូចជាមុនសិន ទើបបន្ថែមចំណុចខូចក្នុងក្រុមដដែល / 请先添加疵品，再追加同组疵点,
+同件追加疵点,បន្ថែមចំណុចខូចលើដុំដដែល / 同件追加疵点,
+同包追加疵点,បន្ថែមចំណុចខូចលើបាវដដែល / 同包追加疵点,
+添加疵品与疵点,បន្ថែមដុំខូច និងចំណុចខូច / 添加疵品与疵点,
+疵品数量(件),ចំនួនដុំខូច / 疵品数量(件),
+疵点数量(点),ចំនួនចំណុចខូច / 疵点数量(点),
+疵品包数,ចំនួនបាវខូច / 疵品包数,
+疵点点数,ចំនួនចំណុចខូច / 疵点点数,
+QC 检验签名提交,QC ចុះហត្ថលេខា និងដាក់ស្នើការត្រួតពិនិត្យ / QC 检验签名提交,
+纱线 QC 检验签名提交,QC ចុះហត្ថលេខា និងដាក់ស្នើការត្រួតពិនិត្យអំបោះ / 纱线 QC 检验签名提交,
+QC 已签名提交，等待 QA 审核,QC បានចុះហត្ថលេខាដាក់ស្នើ កំពុងរង់ចាំ QA ពិនិត្យ / QC 已签名提交，等待 QA 审核,
+QA 审核签名 - {0},ហត្ថលេខា QA - {0} / QA 审核签名 - {0},
+QA 审核意见,មតិរបស់ QA / QA 审核意见,
+QA 审核完成：{0},QA ពិនិត្យរួចរាល់៖ {0} / QA 审核完成：{0},
+已退回 QC 重检,បានបញ្ជូនត្រឡប់ឲ្យ QC ពិនិត្យឡើងវិញ / 已退回 QC 重检,
+已退回重检,បានបញ្ជូនត្រឡប់ពិនិត្យឡើងវិញ / 已退回重检,
+请填写全部四项理化检验结果,សូមបំពេញលទ្ធផលតេស្តរូបវិទ្យាទាំង 4 / 请填写全部四项理化检验结果,
+待完成理化检验,រង់ចាំបញ្ចប់តេស្តរូបវិទ្យា / 待完成理化检验,
+实际抽检包数 ({0}) 不能大于来料总包数 ({1}),ចំនួនបាវយកគំរូជាក់ស្តែង ({0}) មិនអាចលើសចំនួនបាវសរុបដែលចូល ({1}) ទេ / 实际抽检包数 ({0}) 不能大于来料总包数 ({1}),
+从相册选择 / Choose from Album,ជ្រើសពីអាល់ប៊ុម / 从相册选择,
+保存失败: {0},រក្សាទុកមិនបាន៖ {0} / 保存失败: {0},
+全部 All,ទាំងអស់ / 全部,
+加载货架位置失败: {0},ផ្ទុកទីតាំងធ្នើមិនបាន៖ {0} / 加载货架位置失败: {0},
+取消,បោះបង់ / 取消,
+可选说明,ការពន្យល់ (មិនបំពេញក៏បាន) / 可选说明,
+拍照上传并自动保存 / Capture & Save,ថតរូប ផ្ទុកឡើង និងរក្សាទុកស្វ័យប្រវត្តិ / 拍照上传并自动保存,
+拍照记录疵点并自动保存 / Defect Photo,ថតរូបកត់ត្រាចំណុចខូច និងរក្សាទុកស្វ័យប្រវត្តិ / 拍照记录疵点并自动保存,
+正在保存疵点记录...,កំពុងរក្សាទុកកំណត់ត្រាចំណុចខូច... / 正在保存疵点记录...,
+正在压缩并上传照片...,កំពុងបង្រួម និងផ្ទុករូបថតឡើង... / 正在压缩并上传照片...,
+正在处理并上传照片,កំពុងដំណើរការ និងផ្ទុករូបថតឡើង / 正在处理并上传照片,
+清除,សម្អាត / 清除,
+点选货架位置 / Select Shelf Location,ជ្រើសទីតាំងធ្នើ / 点选货架位置,
+点选纱线货架位置 / Select Yarn Shelf,ជ្រើសទីតាំងធ្នើអំបោះ / 点选纱线货架位置,
+照片上传失败: {0},ផ្ទុករូបថតឡើងមិនបាន៖ {0} / 照片上传失败: {0},
+疵品 {0} 件 · 疵点 {1} 点,ដុំខូច {0} · ចំណុចខូច {1} / 疵品 {0} 件 · 疵点 {1} 点,
+疵品数(件),ចំនួនដុំខូច / 疵品数(件),
+疵点数(点),ចំនួនចំណុចខូច / 疵点数(点),
+确认签名,បញ្ជាក់ហត្ថលេខា / 确认签名,
+签名上传失败，请重试,ផ្ទុកហត្ថលេខាឡើងមិនបាន សូមសាកម្តងទៀត / 签名上传失败，请重试,
+签名人姓名（可选/现场交接可填对方姓名）,ឈ្មោះអ្នកចុះហត្ថលេខា (មិនបំពេញក៏បាន / ពេលប្រគល់នៅកន្លែង អាចបំពេញឈ្មោះអ្នកទទួល) / 签名人姓名（可选/现场交接可填对方姓名）,
+签名生成失败，请重试,បង្កើតហត្ថលេខាមិនបាន សូមសាកម្តងទៀត / 签名生成失败，请重试,
+签名确认,បញ្ជាក់ហត្ថលេខា / 签名确认,
+说明 / 备注,ការពន្យល់ / កំណត់សម្គាល់ / 说明 / 备注,
+请使用手指或鼠标签名,សូមចុះហត្ថលេខាដោយម្រាមដៃ ឬកណ្តុរ / 请使用手指或鼠标签名,
+请先手写签名,សូមចុះហត្ថលេខាជាមុនសិន / 请先手写签名,
+请填写原因或说明,សូមបំពេញមូលហេតុ ឬការពន្យល់ / 请填写原因或说明,
+跳过拍照直接保存,រំលងការថតរូប ហើយរក្សាទុកតែម្តង / 跳过拍照直接保存,
+已更新【{0}】标准,បានធ្វើបច្ចុប្បន្នភាពស្តង់ដារ «{0}» / 已更新【{0}】标准,
+纱线成分公定回潮率与洗水缩率标准（可直接修改保存）,ស្តង់ដារអត្រាស្រូបសំណើម និងអត្រារួញក្រោយបោកទឹក តាមសមាសធាតុអំបោះ (អាចកែ និងរក្សាទុកបាន) / 纱线成分公定回潮率与洗水缩率标准（可直接修改保存）,
+选择疵点（三语） / Select Defect,ជ្រើសចំណុចខូច / 选择疵点（三语）,
+拍照组件未加载，请刷新页面,ផ្ទាំងកាមេរ៉ាមិនទាន់ដំណើរការ សូមផ្ទុកទំព័រឡើងវិញ / 拍照组件未加载，请刷新页面,
+拍照,ថតរូប / 拍照,
+选择组别,ជ្រើសក្រុម / 选择组别,
+缝盘后整组别,ក្រុមដេរភ្ជាប់ និងបញ្ចប់ / 缝盘后整组别,
+织机组别,ក្រុមត្បាញ / 织机组别,
+织机专属组别待补充，当前展示基础组别,ក្រុមត្បាញនៅមិនទាន់បំពេញ បច្ចុប្បន្នបង្ហាញក្រុមមូលដ្ឋាន / 织机专属组别待补充，当前展示基础组别,
+点击选择组别,ចុចដើម្បីជ្រើសក្រុម / 点击选择组别,
+-- 选择质检模板 Select Template --,-- ជ្រើសគំរូត្រួតពិនិត្យ -- / -- 选择质检模板 --,
+正在带出生产单信息…,កំពុងទាញព័ត៌មានបញ្ជាផលិតកម្ម… / 正在带出生产单信息…,
+该生产单没有工单，质检单直接挂在生产单上,បញ្ជាផលិតកម្មនេះគ្មាន Work Order ទេ របាយការណ៍ QC ភ្ជាប់ផ្ទាល់ទៅបញ្ជាផលិតកម្ម / 该生产单没有工单，质检单直接挂在生产单上,
+选择疵点,ជ្រើសចំណុចខូច / 选择疵点,
+全部,ទាំងអស់ / 全部,
+大疵点,ចំណុចខូចធ្ងន់ / 大疵点,
+小疵点,ចំណុចខូចស្រាល / 小疵点,
+严重,ធ្ងន់ធ្ងរ / 严重,
+纱线,អំបោះ / 纱线,
+织机,ត្បាញ / 织机,
+缝盘,ដេរភ្ជាប់ / 缝盘,
+洗水,បោកទឹក / 洗水,
+缝合,ដេរ / 缝合,
+后整,បញ្ចប់ / 后整,
+印花,បោះពុម្ព / 印花,
+没有匹配的疵点,រកមិនឃើញចំណុចខូចដែលត្រូវគ្នា / 没有匹配的疵点,
+疵点名称 Defect name,ឈ្មោះចំណុចខូច / 疵点名称,
+其他疵点,ចំណុចខូចផ្សេងៗ / 其他疵点,
+确定,យល់ព្រម / 确定,
+疵品数不能超过抽查样本数,ចំនួនអាវខូចមិនអាចលើសចំនួនគំរូបានពិនិត្យទេ / 疵品数不能超过抽查样本数,
+疵品已满 / Sample full,អាវខូចពេញចំនួនគំរូហើយ / 疵品已满,
+已记录 {0} 件疵品，等于抽查样本数 {1} 件，不能再添加疵品。,បានកត់ត្រាអាវខូច {0} ស្មើនឹងចំនួនគំរូបានពិនិត្យ {1} មិនអាចបន្ថែមអាវខូចទៀតបានទេ។ / 已记录 {0} 件疵品，等于抽查样本数 {1} 件，不能再添加疵品。,
+如需记录更多问题，请在已有疵品上「添加疵点」，或先改大抽查样本数。,បើចង់កត់ត្រាបញ្ហាបន្ថែម សូមចុច «បន្ថែមចំណុចខូច» លើអាវខូចដែលមានស្រាប់ ឬបង្កើនចំនួនគំរូបានពិនិត្យជាមុនសិន។ / 如需记录更多问题，请在已有疵品上「添加疵点」，或先改大抽查样本数。,
+＋ 添加疵点 Add Defect,＋ បន្ថែមចំណុចខូច / ＋ 添加疵点,
+添加疵点,បន្ថែមចំណុចខូច / 添加疵点,
+＋ 添加疵品 Add Garment,＋ បន្ថែមអាវខូច / ＋ 添加疵品,
+添加疵品,បន្ថែមអាវខូច / 添加疵品,
+添加疵点 Add Defect,បន្ថែមចំណុចខូច / 添加疵点,
+大疵,ធ្ងន់ / 大疵,
+小疵,ស្រាល / 小疵,
+请减少疵品或改大抽查样本数，否则不能保存,សូមកាត់បន្ថយអាវខូច ឬបង្កើនចំនួនគំរូបានពិនិត្យ បើមិនដូច្នេះទេ មិនអាចរក្សាទុកបានទេ / 请减少疵品或改大抽查样本数，否则不能保存,
+疵品数超过抽查样本数,ចំនួនអាវខូចលើសចំនួនគំរូបានពិនិត្យ / 疵品数超过抽查样本数,
+疵品数量已改为 {0},ចំនួនអាវខូចបានប្តូរទៅ {0} / 疵品数量已改为 {0},
+疵点数量不能小于疵品数量 / Defect points cannot be less than defective pieces,ចំនួនចំណុចខូចមិនអាចតិចជាងចំនួនអាវខូចទេ / 疵点数量不能小于疵品数量,
+签名组件未加载，请刷新页面 / Please reload the page,ផ្ទាំងហត្ថលេខាមិនទាន់ដំណើរការ សូមផ្ទុកទំព័រឡើងវិញ / 签名组件未加载，请刷新页面,
+请用触屏或鼠标签名 / Please sign,សូមចុះហត្ថលេខាដោយម្រាមដៃ ឬកណ្តុរ / 请用触屏或鼠标签名,
+清除 Clear,សម្អាត / 清除,
+完成 Done,រួចរាល់ / 完成,
+拍照 样衣照片 Sample Photo,ថតរូបអាវគំរូ / 拍照 样衣照片,
+主持人签名 Host Signature,ហត្ថលេខាអ្នកដឹកនាំប្រជុំ / 主持人签名,
+请先添加参会人,សូមបន្ថែមអ្នកចូលរួមប្រជុំជាមុនសិន / 请先添加参会人,
+重签,ចុះហត្ថលេខាម្តងទៀត / 重签,
+签名,ចុះហត្ថលេខា / 签名,
+参会人签名 Attendee Signatures,ហត្ថលេខាអ្នកចូលរួមប្រជុំ / 参会人签名,
+签名 Sign,ចុះហត្ថលេខា / 签名,
+主持人签名 Host Sign,អ្នកដឹកនាំប្រជុំចុះហត្ថលេខា / 主持人签名,
+参会人签名 Attendee Sign,អ្នកចូលរួមប្រជុំចុះហត្ថលេខា / 参会人签名,
+签名 Signature,ហត្ថលេខា / 签名,
+请用触屏或鼠标签名 / Please sign with your finger or mouse,សូមចុះហត្ថលេខាដោយម្រាមដៃ ឬកណ្តុរ / 请用触屏或鼠标签名,
+完成并提交 Sign & Submit,ចុះហត្ថលេខា និងដាក់ស្នើ / 完成并提交,
+提交中… Submitting…,កំពុងដាក់ស្នើ… / 提交中…,
+"组别已保存，请点击提交 / Group saved, please submit",បានរក្សាទុកក្រុម សូមចុចដាក់ស្នើ / 组别已保存，请点击提交,
+请选择组别 Please select group,សូមជ្រើសក្រុម / 请选择组别,
+主管签名 Supervisor Signature,ហត្ថលេខាប្រធាន / 主管签名,
+完成签名 Sign,ចុះហត្ថលេខារួចរាល់ / 完成签名,
+主管签名已保存 / Supervisor signature saved,បានរក្សាទុកហត្ថលេខាប្រធាន / 主管签名已保存,
+重新签名,ចុះហត្ថលេខាម្តងទៀត / 重新签名,
+主管签名,ហត្ថលេខាប្រធាន / 主管签名,
+退回,បញ្ជូនត្រឡប់ / 退回,
+取消 Cancel,បោះបង់ / 取消,
+退回质检单 Return Inspection,បញ្ជូនរបាយការណ៍ QC ត្រឡប់ / 退回质检单,
+退回后质检单变为草稿，QC 修改后需要重新签名提交。,បន្ទាប់ពីបញ្ជូនត្រឡប់ របាយការណ៍ QC នឹងក្លាយជាសេចក្តីព្រាង។ QC ត្រូវកែ ហើយចុះហត្ថលេខាដាក់ស្នើម្តងទៀត។ / 退回后质检单变为草稿，QC 修改后需要重新签名提交。,
+退回原因 Reason（选填 optional）,មូលហេតុបញ្ជូនត្រឡប់ (មិនបំពេញក៏បាន) / 退回原因（选填）,
+确认退回 Return,បញ្ជាក់ការបញ្ជូនត្រឡប់ / 确认退回,
+退回中… Returning…,កំពុងបញ្ជូនត្រឡប់… / 退回中…,
+已退回，质检单变为草稿 / Returned to draft,បានបញ្ជូនត្រឡប់ របាយការណ៍ QC ក្លាយជាសេចក្តីព្រាង / 已退回，质检单变为草稿,
+"请修改后重新提交并签名 / Please fix, then submit and sign again",សូមកែ រួចដាក់ស្នើ និងចុះហត្ថលេខាម្តងទៀត / 请修改后重新提交并签名,
+重新签名 Re-sign,ចុះហត្ថលេខាម្តងទៀត / 重新签名,
+主管签名 Supervisor Sign,ប្រធានចុះហត្ថលេខា / 主管签名,
+退回 Return,បញ្ជូនត្រឡប់ / 退回,
+疵点照片 Defect photo,រូបថតចំណុចខូច / 疵点照片,
+疵点名称加载失败，请重试 / Could not load defect names,ផ្ទុកឈ្មោះចំណុចខូចមិនបាន សូមសាកម្តងទៀត / 疵点名称加载失败，请重试,
+查看照片 View photo,មើលរូបថត / 查看照片,
+疵品编号,លេខអាវខូច / 疵品编号,
+疵品数量,ចំនួនអាវខូច / 疵品数量,
+疵点数量,ចំនួនចំណុចខូច / 疵点数量,
+疵点,ចំណុចខូច / 疵点,
+疵点编号,លេខចំណុចខូច / 疵点编号,
+添加疵品 · 选择疵点,បន្ថែមអាវខូច · ជ្រើសចំណុចខូច / 添加疵品 · 选择疵点,
+添加疵点 · 选择疵点,បន្ថែមចំណុចខូច · ជ្រើសចំណុចខូច / 添加疵点 · 选择疵点,
+特殊工序,ដំណើរការពិសេស / 特殊工序,
+加载中…,កំពុងផ្ទុក… / 加载中…,
+请先选择特殊工序 / Choose the special process first,សូមជ្រើសដំណើរការពិសេសមុនសិន / 请先选择特殊工序,
+最多 2 张照片 / Up to 2 photos,រូបថតច្រើនបំផុត 2 / 最多 2 张照片,
+添加照片 Add Photo,បន្ថែមរូបថត / 添加照片,
+疵点照片,រូបថតចំណុចខូច / 疵点照片,
+删除 Delete,លុប / 删除,
+疵点照片 Defect Photo,រូបថតចំណុចខូច / 疵点照片,
+上一张,មុន / 上一张,
+下一张,បន្ទាប់ / 下一张,
+添加照片,បន្ថែមរូបថត / 添加照片,
+预览照片,មើលរូបថត / 预览照片,
+可拍照或选相册，最多 2 张,អាចថតរូប ឬជ្រើសពីអាល់ប៊ុម ច្រើនបំផុត 2 / 可拍照或选相册，最多 2 张,
+QC 签名 QC Signature,ហត្ថលេខា QC / QC 签名,
+QC 请用触屏或鼠标签名后提交 / QC: please sign with your finger or mouse to submit,QC សូមចុះហត្ថលេខាដោយម្រាមដៃ ឬកណ្តុរ ទើបដាក់ស្នើបាន / QC 请用触屏或鼠标签名后提交,
+QC 签名,ហត្ថលេខា QC / QC 签名,
+添加,បន្ថែម / 添加,
+搜索款号或生产单号,ស្វែងរកលេខម៉ូត ឬលេខបញ្ជាផលិតកម្ម / 搜索款号或生产单号,
+正在读取款号的特殊工序…,កំពុងទាញដំណើរការពិសេសរបស់ម៉ូត… / 正在读取款号的特殊工序…,
+读取生产单失败，请重试,ទាញបញ្ជាផលិតកម្មមិនបាន សូមព្យាយាមម្តងទៀត / 读取生产单失败，请重试,
+已加载 {0} 个特殊工序,បានទាញដំណើរការពិសេស {0} / 已加载 {0} 个特殊工序,
+没有新的特殊工序,គ្មានដំណើរការពិសេសថ្មីទេ / 没有新的特殊工序,
+这个款没有备注特殊工序。可以点「重新加载」，或在下表手动添加要查验的工序。,ម៉ូតនេះគ្មានកំណត់ដំណើរការពិសេសទេ។ អាចចុច «ទាញម្តងទៀត» ឬបន្ថែមដំណើរការដែលត្រូវពិនិត្យនៅក្នុងតារាងខាងក្រោម។ / 这个款没有备注特殊工序。可以点「重新加载」，或在下表手动添加要查验的工序。,
+没有特殊工序,គ្មានដំណើរការពិសេស / 没有特殊工序,
+逐项查验，判定每个工序的结果；疵点会按工序统计。,ពិនិត្យម្តងមួយៗ ហើយកំណត់លទ្ធផលនៃដំណើរការនីមួយៗ។ ចំណុចខូចនឹងរាប់តាមដំណើរការ។ / 逐项查验，判定每个工序的结果；疵点会按工序统计。,
+重新加载特殊工序,ទាញដំណើរការពិសេសម្តងទៀត / 重新加载特殊工序,
+重拍 Retake,ថតម្តងទៀត / 重拍,
+每添加一条疵品/疵点都会打开相机拍照。,រាល់ពេលបន្ថែមអាវខូច/ចំណុចខូច កាមេរ៉ានឹងបើកដើម្បីថតរូប។ / 每添加一条疵品/疵点都会打开相机拍照。,
+疵品,អាវខូច / 疵品,
+未拍照,មិនទាន់ថតរូប / 未拍照,
+添加报告,បន្ថែមរបាយការណ៍ / 添加报告,
+正在读取图片...,កំពុងអានរូបភាព... / 正在读取图片...,
+上传组件未加载，请刷新页面,ផ្ទាំងផ្ទុកឡើងមិនទាន់ដំណើរការ សូមផ្ទុកទំព័រឡើងវិញ / 上传组件未加载，请刷新页面,
+疵点已保存（无照片）,បានរក្សាទុកកំហុស (គ្មានរូបថត) / 疵点已保存（无照片）,
+保存失败，请重试,រក្សាទុកមិនបាន សូមព្យាយាមម្ដងទៀត / 保存失败，请重试,
+备注,កំណត់សម្គាល់ / 备注,
+包/筒号,លេខបាវ / បំពង់ / 包/筒号,
+拍照记录纱线疵点 / Yarn Defect Photo,ថតរូបកត់ត្រាចំណុចខូចអំបោះ / 拍照记录纱线疵点,
+缸号,លេខធុងជ្រលក់ / 缸号,
+系统综合判定,ការវិនិច្ឆ័យរួមដោយប្រព័ន្ធ / 系统综合判定,
+等级,កម្រិត / 等级,
+草稿,សេចក្តីព្រាង / 草稿,
+待QA审核,រង់ចាំ QA ពិនិត្យ / 待QA审核,
+合格,ជាប់ / 合格,
+不合格,មិនជាប់ / 不合格,
+特采放行,អនុញ្ញាតពិសេស / 特采放行,
+通过,អនុម័ត / 通过,
+请先填好必填项再保存,សូមបំពេញប្រអប់ចាំបាច់ជាមុនសិន ទើបរក្សាទុក / 请先填好必填项再保存,
+照片上传中...,កំពុងផ្ទុករូបថតឡើង... / 照片上传中...,
+等待上传...,កំពុងរង់ចាំផ្ទុកឡើង... / 等待上传...,
+正在保存...,កំពុងរក្សាទុក... / 正在保存...,
+上传失败,ផ្ទុកឡើងមិនបាន / 上传失败,
+上传失败，请检查网络,ផ្ទុកឡើងមិនបាន សូមពិនិត្យអ៊ីនធឺណិត / 上传失败，请检查网络,
+重试,ព្យាយាមម្ដងទៀត / 重试,
+放弃,បោះបង់ / 放弃,
+已放弃上传,បានបោះបង់ការផ្ទុកឡើង / 已放弃上传,
+照片已保存,បានរក្សាទុករូបថត / 照片已保存,
+已保存,បានរក្សាទុក / 已保存,
+照片已上传,រូបថតបានផ្ទុកឡើង / 照片已上传,
+照片还在上传，传完自动保存,រូបថតកំពុងផ្ទុកឡើង នឹងរក្សាទុកដោយស្វ័យប្រវត្តិពេលរួច / 照片还在上传，传完自动保存,
+切换镜头,ប្តូរកាមេរ៉ា / 切换镜头,
+从相册选择,ជ្រើសពីអាល់ប៊ុម / 从相册选择,
+旋转后上方 TOP,ខាងលើក្រោយបង្វិល TOP / 旋转后上方,
+当前环境未开启实时摄像头，可使用系统相机或从相册选择图片上传：,កាមេរ៉ាផ្ទាល់មិនទាន់បើក។ អាចប្រើកាមេរ៉ាប្រព័ន្ធ ឬជ្រើសរូបពីអាល់ប៊ុមដើម្បីផ្ទុកឡើង៖ / 当前环境未开启实时摄像头，可使用系统相机或从相册选择图片上传：,
+系统相机,កាមេរ៉ាប្រព័ន្ធ / 系统相机,
+重拍,ថតម្តងទៀត / 重拍,
+完成,រួចរាល់ / 完成,
+切换镜头 ({0}/{1}),ប្តូរកាមេរ៉ា ({0}/{1}) / 切换镜头 ({0}/{1}),
+图片压缩后仍超过 {0} KB，请重新拍摄或选择更小图片,រូបភាពនៅតែធំជាង {0} KB បន្ទាប់ពីបង្រួម។ សូមថតម្តងទៀត ឬជ្រើសរូបតូចជាងនេះ / 图片压缩后仍超过 {0} KB，请重新拍摄或选择更小图片,
+已压缩至 {0} KB，正在上传 0%,បានបង្រួមត្រឹម {0} KB កំពុងផ្ទុកឡើង 0% / 已压缩至 {0} KB，正在上传 0%,
+已压缩至 {0} KB，正在上传 {1}%,បានបង្រួមត្រឹម {0} KB កំពុងផ្ទុកឡើង {1}% / 已压缩至 {0} KB，正在上传 {1}%,
+上传失败，请检查网络或相机权限,ផ្ទុកឡើងមិនបាន សូមពិនិត្យបណ្តាញ ឬសិទ្ធិកាមេរ៉ា / 上传失败，请检查网络或相机权限,
+上传已取消,បានបោះបង់ការផ្ទុកឡើង / 上传已取消,
+上传完成,ផ្ទុកឡើងរួចរាល់ / 上传完成,
+照片已上传并自动保存,រូបថតបានផ្ទុកឡើង និងរក្សាទុកស្វ័យប្រវត្តិ / 照片已上传并自动保存,
+切换镜头失败，正在尝试默认后置镜头,ប្តូរកាមេរ៉ាមិនបាន កំពុងសាកកាមេរ៉ាក្រោយលំនាំដើម / 切换镜头失败，正在尝试默认后置镜头,
+图片压缩失败，请重试,បង្រួមរូបភាពមិនបាន សូមសាកម្តងទៀត / 图片压缩失败，请重试,
+正在压缩图片至 {0} KB 以内...,កំពុងបង្រួមរូបភាពឲ្យតិចជាង {0} KB... / 正在压缩图片至 {0} KB 以内...,
+请先签名,សូមចុះហត្ថលេខាជាមុនសិន / 请先签名,
+上传中 Uploading…,កំពុងផ្ទុកឡើង… / 上传中,
+请先签名 / Please sign first,សូមចុះហត្ថលេខាជាមុនសិន / 请先签名,
+签名保存失败,រក្សាទុកហត្ថលេខាមិនបាន / 签名保存失败,
+签名上传失败,ផ្ទុកហត្ថលេខាឡើងមិនបាន / 签名上传失败,
+签名上传失败，请检查网络,ផ្ទុកហត្ថលេខាឡើងមិនបាន សូមពិនិត្យបណ្តាញ / 签名上传失败，请检查网络,
+照片上传中… Uploading…,កំពុងផ្ទុករូបថតឡើង… / 照片上传中…,
+照片上传失败，请检查网络,ផ្ទុករូបថតឡើងមិនបាន សូមពិនិត្យបណ្តាញ / 照片上传失败，请检查网络,
+触屏签名,ចុះហត្ថលេខាលើអេក្រង់ / 触屏签名,
+QC Signature,ហត្ថលេខា QC,
+图片压缩组件未加载，请刷新页面,ផ្ទាំងបង្រួមរូបភាពមិនទាន់ដំណើរការ សូមផ្ទុកទំព័រឡើងវិញ / 图片压缩组件未加载，请刷新页面,
+上传超时，请重试,ការផ្ទុកឡើងអស់ពេល សូមសាកម្តងទៀត / 上传超时，请重试,

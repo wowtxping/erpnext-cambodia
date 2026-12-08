@@ -1,0 +1,92 @@
+{
+  "doctype": "DocType",
+  "name": "Shipping Export Line",
+  "module": "Knitwear Shipping",
+  "engine": "InnoDB",
+  "field_order": [
+    "category",
+    "description",
+    "quantity",
+    "uom",
+    "net_weight",
+    "net_weight_uom",
+    "amount",
+    "currency",
+    "source_reference",
+    "evidence",
+    "composition_class",
+    "source_composition"
+  ],
+  "fields": [
+    {
+      "fieldname": "category",
+      "fieldtype": "Select",
+      "label": "Category",
+      "options": "\nYarn\nCashmere Yarn\nMachinery\nAccessories\nOPA Panels"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Small Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Float",
+      "label": "Quantity"
+    },
+    {
+      "fieldname": "uom",
+      "fieldtype": "Link",
+      "label": "Uom",
+      "options": "UOM"
+    },
+    {
+      "fieldname": "net_weight",
+      "fieldtype": "Float",
+      "label": "Net Weight"
+    },
+    {
+      "fieldname": "net_weight_uom",
+      "fieldtype": "Link",
+      "label": "Net Weight Uom",
+      "options": "UOM"
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "options": "currency"
+    },
+    {
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "label": "Currency",
+      "options": "Currency"
+    },
+    {
+      "fieldname": "source_reference",
+      "fieldtype": "Data",
+      "label": "Source Reference"
+    },
+    {
+      "fieldname": "evidence",
+      "fieldtype": "Attach",
+      "label": "Evidence"
+    },
+    {
+      "fieldname": "composition_class",
+      "fieldtype": "Select",
+      "label": "Composition Class",
+      "options": "\n100% Cashmere\nOther including blends\nUnresolved"
+    },
+    {
+      "fieldname": "source_composition",
+      "fieldtype": "Small Text",
+      "label": "Source Composition"
+    }
+  ],
+  "istable": 1,
+  "is_submittable": 0,
+  "track_changes": 0,
+  "permissions": []
+}

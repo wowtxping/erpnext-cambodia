@@ -1,0 +1,12 @@
+{
+ "content": null,
+ "doctype": "Page",
+ "module": "QC Dashboards",
+ "name": "worker-quality-dashboard",
+ "page_name": "worker-quality-dashboard",
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "QA品质实时看板 QA Quality Dashboard"
+}

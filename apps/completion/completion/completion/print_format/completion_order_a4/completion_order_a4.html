@@ -1,0 +1,339 @@
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  .co-print-page {
+    font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+    color: #111827;
+    font-size: 11px;
+    line-height: 1.35;
+  }
+  .co-print-header {
+    display: table;
+    width: 100%;
+    border-bottom: 2px solid #111827;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+  }
+  .co-header-cell {
+    display: table-cell;
+    vertical-align: bottom;
+  }
+  .co-print-title {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  .co-print-sub {
+    font-size: 10px;
+    color: #4b5563;
+  }
+  .co-print-meta {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+  }
+  .co-print-meta td {
+    border: 1px solid #cbd5e1;
+    padding: 4px 6px;
+    vertical-align: middle;
+  }
+  .co-print-meta td.lbl {
+    background: #f8fafc;
+    color: #334155;
+    font-weight: 600;
+    width: 12%;
+    white-space: nowrap;
+  }
+  .co-print-meta td.val {
+    width: 21%;
+  }
+  .co-print-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+  }
+  .co-print-table th,
+  .co-print-table td {
+    border: 1px solid #94a3b8;
+    padding: 4px 5px;
+    vertical-align: middle;
+  }
+  .co-print-table th {
+    background: #f1f5f9;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .co-print-table td.num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .co-print-table td.ctr {
+    text-align: center;
+    white-space: nowrap;
+  }
+  .co-shortage {
+    color: #dc2626 !important;
+    font-weight: 700;
+  }
+  .co-surplus {
+    color: #15803d;
+    font-weight: 600;
+  }
+  .co-muted {
+    color: #6b7280;
+  }
+  .co-sig-img {
+    max-width: 82px;
+    max-height: 44px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+  .co-print-footer {
+    border: 1px solid #94a3b8;
+    padding: 8px 10px;
+    display: table;
+    width: 100%;
+    box-sizing: border-box;
+    page-break-inside: avoid;
+  }
+  .co-footer-left {
+    display: table-cell;
+    vertical-align: middle;
+  }
+  .co-footer-right {
+    display: table-cell;
+    width: 190px;
+    vertical-align: middle;
+    text-align: center;
+    border-left: 1px solid #cbd5e1;
+    padding-left: 12px;
+  }
+  .co-mgr-sig {
+    max-width: 150px;
+    max-height: 68px;
+    object-fit: contain;
+    display: block;
+    margin: 4px auto 0;
+  }
+</style>
+
+<div class="co-print-page">
+  <div class="co-print-header">
+    <div class="co-header-cell">
+      <div class="co-print-title">生产完工单 Completion Order</div>
+      <div class="co-print-sub">单号：{{ doc.name | e }} · 当前进度：{{ (doc.progress_label or doc.overall_status) | e }}</div>
+    </div>
+    <div class="co-header-cell co-print-sub" style="text-align:right;">
+      <div>打印日期：{{ frappe.utils.formatdate(frappe.utils.nowdate()) | e }}</div>
+      <div>整单状态：<strong>{{ doc.overall_status | e }}</strong></div>
+    </div>
+  </div>
+
+  <table class="co-print-meta">
+    <tr>
+      <td class="lbl">生产单号</td>
+      <td class="val"><strong>{{ (doc.production_order or "") | e }}</strong></td>
+      <td class="lbl">客人款号</td>
+      <td class="val"><strong>{{ (doc.style_no or "") | e }}</strong></td>
+      <td class="lbl">客户</td>
+      <td class="val">{{ (doc.customer or "") | e }}</td>
+    </tr>
+    <tr>
+      <td class="lbl">款式</td>
+      <td class="val">{{ (doc.styling or "") | e }}</td>
+      <td class="lbl">工序 / 起始</td>
+      <td class="val">{{ (doc.route_process or "") | e }}（{{ (doc.start_department or "") | e }}）</td>
+      <td class="lbl">款号数量</td>
+      <td class="val"><strong>{{ doc.order_qty or 0 }} 件</strong></td>
+    </tr>
+    <tr>
+      <td class="lbl">针种</td>
+      <td class="val">{{ (doc.gauge or "") | e }}</td>
+      <td class="lbl">出货日期</td>
+      <td class="val">{{ (frappe.utils.formatdate(doc.delivery_date) if doc.delivery_date else "") | e }}</td>
+      <td class="lbl">工厂</td>
+      <td class="val">{{ (doc.factory or "") | e }}</td>
+    </tr>
+  </table>
+
+  <table class="co-print-table">
+    <thead>
+      <tr>
+        <th style="width:6%;">部门</th>
+        <th style="width:7%;">状态</th>
+        <th style="width:5%;">组别</th>
+        <th style="width:9%;">完工日期</th>
+        <th style="width:7%;">完工数</th>
+        <th style="width:7%;">出货数</th>
+        <th style="width:7%;">库存数</th>
+        <th style="width:8%;">对比款号</th>
+        <th style="width:11%;">对比上部门</th>
+        <th style="width:20%;">少产/跳过/差异原因</th>
+        <th style="width:13%;">主管签名</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in (doc.stages or [])|sort(attribute='department_order') %}
+      {% set extras = (doc.extra_entries or [])|selectattr('department', 'equalto', row.department)|sort(attribute='entry_no')|list %}
+      {% set issued_label = {'织机': '发织', '缝挑': '发缝'}.get(row.department) %}
+      <tr>
+        <td class="ctr"><strong>{{ row.department | e }}</strong>{% if extras or row.stage_status == '多行中' %}<div style="font-size:9px;" class="co-muted">第1行</div>{% endif %}</td>
+        <td class="ctr">
+          {% if row.stage_status == '不适用' %}
+            <span class="co-muted">不适用</span>
+          {% elif row.stage_status == '已跳过' %}
+            <span class="co-muted">已跳过</span>
+          {% else %}
+            {{ row.stage_status | e }}
+          {% endif %}
+        </td>
+        <td class="ctr">{{ (row.work_group if row.work_group and not row.is_skipped and row.stage_status != '不适用' else "-") | e }}</td>
+        <td class="ctr">{{ (frappe.utils.formatdate(row.completion_date) if row.completion_date and not row.is_skipped else "-") | e }}</td>
+        <td class="num">
+          {% if row.stage_status in ('已完工', '多行中') and row.completed_qty is not none %}
+            <strong>{{ row.completed_qty }}</strong>
+            {% if issued_label and row.issued_qty %}<div style="font-size:9px;" class="co-muted">{{ issued_label }} {{ row.issued_qty }}</div>{% endif %}
+          {% else %}
+            -
+          {% endif %}
+        </td>
+        <td class="num">
+          {% if row.department == '包装' and row.stage_status == '已完工' and (row.shipped_qty or row.stock_qty) %}
+            {{ row.shipped_qty or 0 }}
+          {% else %}
+            -
+          {% endif %}
+        </td>
+        <td class="num">
+          {% if row.department == '包装' and row.stage_status == '已完工' and (row.shipped_qty or row.stock_qty) %}
+            {{ row.stock_qty or 0 }}
+          {% else %}
+            -
+          {% endif %}
+        </td>
+        <td class="num">
+          {% if row.stage_status == '已完工' and row.order_variance is not none and not extras %}
+            {% set ov = row.order_variance|int %}
+            {% if ov < 0 %}
+              <span class="co-shortage">{{ ov }}</span>
+            {% elif ov > 0 %}
+              <span class="co-surplus">+{{ ov }}</span>
+            {% else %}
+              0
+            {% endif %}
+          {% else %}
+            -
+          {% endif %}
+        </td>
+        <td class="num">
+          {% if row.stage_status == '已完工' and row.has_prev_dept and row.prev_variance is not none and not extras %}
+            {% set pv = row.prev_variance|int %}
+            <span class="co-muted" style="font-size:9px;">({{ row.prev_department | e }})</span>
+            {% if pv < 0 %}
+              <span class="co-shortage">{{ pv }}</span>
+            {% elif pv > 0 %}
+              <span class="co-surplus">+{{ pv }}</span>
+            {% else %}
+              0
+            {% endif %}
+          {% else %}
+            -
+          {% endif %}
+        </td>
+        <td>
+          {% if row.is_skipped %}
+            <span class="co-muted">[跳过] {{ (row.skip_reason or "") | e }}</span>
+          {% elif row.variance_reason %}
+            {{ row.variance_reason | e }}
+          {% endif %}
+        </td>
+        <td class="ctr">
+          {% set sup_sig_src = ((sig_map.get(row.supervisor_signature, "") if sig_map is defined else row.supervisor_signature) or "") %}
+          {% if sup_sig_src.startswith("data:image/") %}
+            <img class="co-sig-img" src="{{ sup_sig_src | e }}" alt="主管签名" />
+            <div style="font-size:9px; color:#475569;">{{ (row.signed_by_name or row.signed_by or "") | e }}</div>
+          {% else %}
+            -
+          {% endif %}
+        </td>
+      </tr>
+      {% for e in extras %}
+      {% set is_last = loop.last and row.stage_status == '已完工' %}
+      <tr>
+        <td class="ctr"><span class="co-muted" style="font-size:9px;">{{ row.department | e }} 第{{ e.entry_no }}行</span></td>
+        <td class="ctr">已提交</td>
+        <td class="ctr">{{ (e.work_group or "-") | e }}</td>
+        <td class="ctr">{{ (frappe.utils.formatdate(e.completion_date) if e.completion_date else "-") | e }}</td>
+        <td class="num">
+          <strong>{{ e.completed_qty or 0 }}</strong>
+          {% if issued_label and e.issued_qty %}<div style="font-size:9px;" class="co-muted">{{ issued_label }} {{ e.issued_qty }}</div>{% endif %}
+        </td>
+        <td class="num">-</td>
+        <td class="num">-</td>
+        <td class="num">
+          {% if is_last and e.order_variance is not none %}
+            {% set ov = e.order_variance|int %}
+            {% if ov < 0 %}<span class="co-shortage">{{ ov }}</span>{% elif ov > 0 %}<span class="co-surplus">+{{ ov }}</span>{% else %}0{% endif %}
+          {% else %}-{% endif %}
+        </td>
+        <td class="num">
+          {% if is_last and e.has_prev_dept and e.prev_variance is not none %}
+            {% set pv = e.prev_variance|int %}
+            <span class="co-muted" style="font-size:9px;">({{ e.prev_department | e }})</span>
+            {% if pv < 0 %}<span class="co-shortage">{{ pv }}</span>{% elif pv > 0 %}<span class="co-surplus">+{{ pv }}</span>{% else %}0{% endif %}
+          {% else %}-{% endif %}
+        </td>
+        <td>{{ (e.variance_reason or "") | e }}</td>
+        <td class="ctr">
+          {% set e_sig_src = ((sig_map.get(e.supervisor_signature, "") if sig_map is defined else e.supervisor_signature) or "") %}
+          {% if e_sig_src.startswith("data:image/") %}
+            <img class="co-sig-img" src="{{ e_sig_src | e }}" alt="主管签名" />
+            <div style="font-size:9px; color:#475569;">{{ (e.signed_by_name or e.signed_by or "") | e }}</div>
+          {% else %}-{% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+      {% if extras %}
+      <tr style="background:#eff6ff;">
+        <td class="ctr" colspan="4"><strong>{{ row.department | e }} 合计（{{ extras|length + 1 }} 行）</strong></td>
+        <td class="num"><strong>{{ row.total_completed_qty or 0 }}</strong>
+          {% if issued_label and row.total_issued_qty %}<div style="font-size:9px;" class="co-muted">{{ issued_label }} {{ row.total_issued_qty }}</div>{% endif %}
+        </td>
+        <td colspan="6"></td>
+      </tr>
+      {% endif %}
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <div class="co-print-footer">
+    <div class="co-footer-left">
+      <div><strong>备注：</strong>{{ (doc.remarks or "无") | e }}</div>
+      {% if doc.return_reason %}
+      <div style="margin-top:4px; color:#b91c1c;">
+        <strong>最近退回记录：</strong>[{{ (doc.returned_department or "") | e }}] {{ doc.return_reason | e }}
+      </div>
+      {% endif %}
+      <div style="margin-top:6px; font-size:10px; color:#475569;">
+        审批经理：{{ (doc.approved_by_name or doc.approved_by or "待审批") | e }}
+        {% if doc.approved_on %}
+          · 审批时间：{{ frappe.utils.format_datetime(doc.approved_on) | e }}
+        {% endif %}
+      </div>
+    </div>
+    <div class="co-footer-right">
+      <div style="font-weight:700;">经理审批签字</div>
+      {% set mgr_sig_src = ((sig_map.get(doc.manager_signature, "") if sig_map is defined else doc.manager_signature) or "") %}
+      {% if mgr_sig_src.startswith("data:image/") %}
+        <img class="co-mgr-sig" src="{{ mgr_sig_src | e }}" alt="经理签名" />
+      {% else %}
+        <div class="co-muted" style="padding:18px 0;">（待签字）</div>
+      {% endif %}
+    </div>
+  </div>
+</div>

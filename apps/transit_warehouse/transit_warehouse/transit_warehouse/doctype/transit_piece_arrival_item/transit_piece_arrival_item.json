@@ -1,0 +1,62 @@
+{
+ "actions": [],
+ "creation": "2026-12-06 08:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "work_group",
+  "piece_type",
+  "color_name",
+  "qty"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "work_group",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "组别",
+   "options": "JTL\nCN",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "piece_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "类型",
+   "options": "织片\n成衣",
+   "reqd": 1
+  },
+  {
+   "columns": 3,
+   "fieldname": "color_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "颜色"
+  },
+  {
+   "columns": 2,
+   "fieldname": "qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "件数",
+   "non_negative": 1,
+   "reqd": 1
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-06 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Transit Warehouse",
+ "name": "Transit Piece Arrival Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

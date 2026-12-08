@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "creation": "2026-11-19 13:16:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "unit_price",
+  "sub_process",
+  "is_special",
+  "remarks",
+  "item_code"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "unit_price",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "单价$/打",
+   "options": "currency",
+   "precision": "4",
+   "width": "78px"
+  },
+  {
+   "columns": 1,
+   "fieldname": "sub_process",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "工序",
+   "read_only": 1,
+   "reqd": 1,
+   "width": "92px"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "is_special",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "特殊工序",
+   "read_only": 1,
+   "width": "54px"
+  },
+  {
+   "columns": 3,
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "说明"
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 0,
+   "label": "编码",
+   "read_only": 1,
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-19 13:36:00.000000",
+ "modified_by": "Administrator",
+ "module": "Knitwear Piece Rate",
+ "name": "Style Piece Rate Linking Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

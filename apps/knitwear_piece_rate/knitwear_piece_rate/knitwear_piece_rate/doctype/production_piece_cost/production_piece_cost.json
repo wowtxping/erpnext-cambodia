@@ -1,0 +1,291 @@
+{
+ "actions": [],
+ "autoname": "PPC-.YYYY.-.#####",
+ "creation": "2026-11-19 11:25:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_batch",
+  "production_order",
+  "factory",
+  "customer",
+  "style_no",
+  "po_qty",
+  "cb_batch",
+  "stage_process",
+  "batch_no",
+  "work_mode",
+  "supplier",
+  "pricing_date",
+  "planned_qty",
+  "section_locked",
+  "rate_approval",
+  "rate_version",
+  "locked_effective_date",
+  "rate_uom",
+  "cb_locked",
+  "currency",
+  "locked_unit_price",
+  "estimated_processing_fee",
+  "locked_by",
+  "locked_on",
+  "section_notes",
+  "remarks",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_batch",
+   "fieldtype": "Section Break",
+   "label": "生产批次与取价条件"
+  },
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "生产单",
+   "options": "Production Order",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "production_order.factory",
+   "fieldname": "factory",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "工厂",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.customer",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "客户",
+   "options": "Customer",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.style_no",
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "客人款号",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.qty",
+   "fieldname": "po_qty",
+   "fieldtype": "Int",
+   "label": "生产单数量",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_batch",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "stage_process",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "工序",
+   "options": "\n织机\n缝盘\n后整",
+   "reqd": 1
+  },
+  {
+   "default": "B01",
+   "fieldname": "batch_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "生产批次",
+   "reqd": 1
+  },
+  {
+   "fieldname": "work_mode",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "组别",
+   "reqd": 1
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "供应商",
+   "options": "Supplier"
+  },
+  {
+   "default": "Today",
+   "fieldname": "pricing_date",
+   "fieldtype": "Date",
+   "label": "取价日期",
+   "reqd": 1
+  },
+  {
+   "fieldname": "planned_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "计划计价数量",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_locked",
+   "fieldtype": "Section Break",
+   "label": "锁定单价与预计加工费（系统自动取价并锁版）"
+  },
+  {
+   "fieldname": "rate_approval",
+   "fieldtype": "Link",
+   "label": "锁定单价审批单",
+   "no_copy": 1,
+   "options": "Style Piece Rate Approval",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "rate_version",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "锁定版本号",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "locked_effective_date",
+   "fieldtype": "Date",
+   "label": "锁定单价生效日期",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "rate_uom",
+   "fieldtype": "Select",
+   "label": "计价单位",
+   "no_copy": 1,
+   "options": "\n件\n片\n道\n打（12件）",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_locked",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "USD",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "币种",
+   "no_copy": 1,
+   "options": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "locked_unit_price",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "锁定单价",
+   "no_copy": 1,
+   "options": "currency",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "fieldname": "estimated_processing_fee",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "预计加工费",
+   "no_copy": 1,
+   "options": "currency",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "locked_by",
+   "fieldtype": "Link",
+   "label": "锁价确认人",
+   "no_copy": 1,
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "locked_on",
+   "fieldtype": "Datetime",
+   "label": "锁价时间",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_notes",
+   "fieldtype": "Section Break",
+   "label": "说明"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "备注"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Production Piece Cost",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-11-19 11:25:00.000000",
+ "modified_by": "Administrator",
+ "module": "Knitwear Piece Rate",
+ "name": "Production Piece Cost",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Piece Rate Cost User",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Piece Rate Manager"
+  }
+ ],
+ "search_fields": "production_order,style_no,stage_process,batch_no,work_mode",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "style_no",
+ "track_changes": 1
+}

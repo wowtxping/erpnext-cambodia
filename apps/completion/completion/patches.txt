@@ -1,0 +1,5 @@
+[pre_model_sync]
+
+[post_model_sync]
+completion.patches.v1_0.swap_pressing_mending
+completion.patches.v1_0.normalize_pressing_mending_order

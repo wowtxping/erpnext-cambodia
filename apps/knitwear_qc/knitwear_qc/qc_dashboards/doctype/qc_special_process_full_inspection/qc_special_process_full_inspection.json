@@ -1,0 +1,301 @@
+{
+ "doctype": "DocType",
+ "name": "QC Special Process Full Inspection",
+ "module": "QC Dashboards",
+ "engine": "InnoDB",
+ "creation": "2026-12-06 00:00:00.000000",
+ "modified": "2026-12-07 18:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "field_order": [
+  "report_date",
+  "qc_group",
+  "production_order",
+  "customer",
+  "customer_style",
+  "cb_head",
+  "colour",
+  "workshop",
+  "inspected_qty",
+  "defective_qty",
+  "defect_qty",
+  "process_section",
+  "process_hint",
+  "process_items",
+  "defect_section",
+  "defect_log",
+  "defect_photos",
+  "defect_photo_1",
+  "defect_photo_2",
+  "result_section",
+  "verdict",
+  "remarks",
+  "qc_signature",
+  "qc_signed_by",
+  "qc_signed_on",
+  "supervisor_signature",
+  "signed_on",
+  "amended_from"
+ ],
+ "description": "特殊工序全检报告 Special Process Full Inspection (Production)",
+ "autoname": "QC-TSQ-.YYYY.-.#####",
+ "naming_rule": "Expression (old style)",
+ "is_submittable": 1,
+ "track_changes": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "search_fields": "customer_style,production_order,customer",
+ "title_field": "customer_style",
+ "show_title_field_in_link": 0,
+ "fields": [
+  {
+   "fieldname": "report_date",
+   "fieldtype": "Date",
+   "label": "日期 Date",
+   "reqd": 1,
+   "default": "Today",
+   "in_list_view": 1,
+   "columns": 2,
+   "search_index": 1
+  },
+  {
+   "fieldname": "qc_group",
+   "fieldtype": "Select",
+   "label": "质检分组 QC Group",
+   "options": "QA组 QA Group\n生产组 Production Group",
+   "default": "生产组 Production Group",
+   "read_only": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "label": "生产单 Production Order",
+   "options": "Production Order",
+   "reqd": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Data",
+   "label": "客人 Customer",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer_style",
+   "fieldtype": "Data",
+   "label": "客人款号 Customer Style",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 2,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "cb_head",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "colour",
+   "fieldtype": "Data",
+   "label": "颜色 Colour"
+  },
+  {
+   "fieldname": "workshop",
+   "fieldtype": "Data",
+   "label": "车间/组别 Workshop"
+  },
+  {
+   "fieldname": "inspected_qty",
+   "fieldtype": "Int",
+   "label": "全检数 Inspected Qty",
+   "in_list_view": 1,
+   "columns": 1,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "defective_qty",
+   "fieldtype": "Int",
+   "label": "疵品数 Defective Qty",
+   "read_only": 1,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "defect_qty",
+   "fieldtype": "Int",
+   "label": "疵点数 Defects",
+   "read_only": 1,
+   "in_list_view": 1,
+   "columns": 1,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "process_section",
+   "fieldtype": "Section Break",
+   "label": "特殊工序 Special Processes"
+  },
+  {
+   "fieldname": "process_hint",
+   "fieldtype": "HTML",
+   "label": "特殊工序说明 Process Hint"
+  },
+  {
+   "fieldname": "process_items",
+   "fieldtype": "Table",
+   "label": "特殊工序 Special Processes",
+   "options": "QC Special Process Item"
+  },
+  {
+   "fieldname": "defect_section",
+   "fieldtype": "Section Break",
+   "label": "疵点记录 Defects"
+  },
+  {
+   "fieldname": "defect_log",
+   "fieldtype": "Table",
+   "label": "疵点记录 Defects",
+   "options": "QC Special Process Defect"
+  },
+  {
+   "fieldname": "defect_photos",
+   "fieldtype": "HTML",
+   "label": "疵点照片 Defect Photos"
+  },
+  {
+   "fieldname": "defect_photo_1",
+   "fieldtype": "Attach Image",
+   "label": "疵点照片1 Defect Photo 1",
+   "hidden": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "defect_photo_2",
+   "fieldtype": "Attach Image",
+   "label": "疵点照片2 Defect Photo 2",
+   "hidden": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "result_section",
+   "fieldtype": "Section Break",
+   "label": "结论 Result"
+  },
+  {
+   "fieldname": "verdict",
+   "fieldtype": "Select",
+   "label": "判定 Verdict",
+   "options": "\n接受 Accept\n不接受 Reject\n待复 Recheck",
+   "in_list_view": 1,
+   "columns": 2,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "备注 Remarks"
+  },
+  {
+   "fieldname": "qc_signature",
+   "fieldtype": "Attach Image",
+   "label": "QC签名 QC Signature",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "qc_signed_by",
+   "fieldtype": "Link",
+   "label": "QC签名人 QC Signed By",
+   "options": "User",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "qc_signed_on",
+   "fieldtype": "Datetime",
+   "label": "QC签名时间 QC Signed On",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "supervisor_signature",
+   "fieldtype": "Attach Image",
+   "label": "主管签名 Supervisor Signature",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "signed_on",
+   "fieldtype": "Datetime",
+   "label": "确认时间 Confirmed On",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "options": "QC Special Process Full Inspection",
+   "read_only": 1,
+   "no_copy": 1,
+   "print_hide": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "delete": 1,
+   "print": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "Quality Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "delete": 1,
+   "print": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "QC Inspector",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "submit": 1,
+   "amend": 1,
+   "print": 1,
+   "report": 1
+  },
+  {
+   "role": "General Manager",
+   "read": 1,
+   "print": 1
+  },
+  {
+   "role": "GM Viewer",
+   "read": 1,
+   "print": 1
+  },
+  {
+   "role": "Manufacturing Manager",
+   "read": 1,
+   "print": 1
+  },
+  {
+   "role": "Manufacturing User",
+   "read": 1,
+   "print": 1
+  }
+ ]
+}

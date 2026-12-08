@@ -1,0 +1,122 @@
+/* The launcher and Frappe's native grid share one column layout. */
+body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked {
+	--cx-desktop-columns: repeat(auto-fill, minmax(118px, 1fr));
+	--cx-desktop-gap: 12px 8px;
+	flex-direction: column;
+	justify-content: flex-start;
+}
+body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked > :is(.cx-app-launcher, .cx-native-heading, .icons-container) {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 780px;
+	min-width: 0;
+	margin-inline: auto;
+	padding-inline: 0;
+}
+body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked > .icons-container {
+	margin-top: 0;
+}
+body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked > .cx-app-launcher > .cx-app-grid,
+body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked > .icons-container > .icons {
+	/* Frappe sets the mobile column count inline. */
+	grid-template-columns: var(--cx-desktop-columns) !important;
+	grid-template-rows: none;
+	gap: var(--cx-desktop-gap);
+}
+body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked > .icons-container > .icons > .desktop-icon {
+	box-sizing: border-box;
+	width: min(100%, 127px);
+	min-width: 0;
+}
+body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked > .icons-container > .icons > .desktop-icon > .icon-caption > .icon-title {
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	white-space: normal;
+	overflow-wrap: anywhere;
+}
+@media (min-width: 571px) {
+	body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked {
+		padding-inline: 24px;
+	}
+}
+.cx-desktop-heading {
+	margin-block: 16px 12px;
+	font-size: 15px;
+	font-weight: 650;
+}
+.cx-native-toggle {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	min-height: 44px;
+	padding: 8px 12px;
+	border: 1px solid var(--border-color);
+	border-radius: 8px;
+	background: transparent;
+	color: var(--text-color);
+	font: inherit;
+	text-align: start;
+	cursor: pointer;
+}
+.cx-native-toggle::after {
+	content: "";
+	width: 8px;
+	height: 8px;
+	margin-inline: 2px;
+	border-inline-end: 2px solid currentColor;
+	border-block-end: 2px solid currentColor;
+	transform: rotate(45deg);
+}
+.cx-native-toggle[aria-expanded="true"]::after {
+	transform: rotate(225deg);
+}
+.cx-native-toggle:focus-visible {
+	outline: 2px solid var(--text-color);
+	outline-offset: 2px;
+}
+body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked > .cx-native-heading:has(> .cx-native-toggle[aria-expanded="false"]) + .icons-container {
+	display: none;
+}
+.cx-app-grid {
+	display: grid;
+}
+.cx-app-tile {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 8px 2px;
+	gap: 6px;
+	min-width: 0;
+	color: var(--text-color);
+	border-radius: 12px;
+	text-align: center;
+	text-decoration: none !important;
+}
+.cx-app-tile:hover { background: var(--subtle-fg); }
+.cx-app-tile:focus-visible { outline: 2px solid var(--text-color); outline-offset: 1px; }
+.cx-app-glyph {
+	display: block;
+	flex: none;
+	width: var(--desktop-icon-dimension, 54px);
+	height: var(--desktop-icon-dimension, 54px);
+}
+.cx-app-label { font-size: 12px; overflow-wrap: anywhere; }
+.desktop-container .cx-desktop-duplicate { display: none !important; }
+.desktop-wrapper[data-mode="Edit"] .cx-desktop-duplicate { display: revert !important; }
+.desktop-wrapper[data-mode="Edit"] :is(.cx-app-launcher, .cx-native-heading) { display: none; }
+@media (max-width: 570px) {
+	body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked {
+		--cx-desktop-columns: repeat(3, minmax(0, 1fr));
+	}
+	body.desktop-page :where(.desktop-wrapper:not([data-mode="Edit"])) .desktop-container.cx-desktop-stacked > .icons-container > .icons > .desktop-icon {
+		width: 100%;
+		height: auto;
+		gap: 8px;
+		padding: 8px 4px;
+	}
+}
+.desktop-wrapper[data-mode="Edit"] .cx-more-shortcut {
+	display: none;
+}

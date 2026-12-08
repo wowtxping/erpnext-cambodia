@@ -1,0 +1,38 @@
+[
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Yarn Warehouse Supervisor",
+  "role_name": "Yarn Warehouse Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Yarn QC",
+  "role_name": "Yarn QC"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Yarn QA",
+  "role_name": "Yarn QA"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Yarn Workshop User",
+  "role_name": "Yarn Workshop User"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Yarn Viewer",
+  "role_name": "Yarn Viewer"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Yarn Merchandiser",
+  "role_name": "Yarn Merchandiser"
+ }
+]

@@ -1,0 +1,21 @@
+# Adds Node 24 so Frappe's asset pipeline can run, builds the hrms bundles, and copies the
+# result out of sites/ (a VOLUME in the base image → discarded on commit) into assets/,
+# which the entrypoint copies into the site at startup.
+FROM erpnext-hrms:v16.54.0
+
+USER root
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends curl ca-certificates gnupg \
+ && curl -fsSL https://deb.nodesource.com/setup_24.x | bash - \
+ && apt-get install -y --no-install-recommends nodejs \
+ && npm install -g yarn \
+ && rm -rf /var/lib/apt/lists/*
+
+USER frappe
+WORKDIR /home/frappe/frappe-bench
+RUN node --version && yarn --version \
+ && bench build --app hrms \
+ && mkdir -p assets \
+ && cp -a sites/assets/. assets/ \
+ && ln -sfn /home/frappe/frappe-bench/apps/hrms/hrms/public assets/hrms \
+ && ls -la assets/hrms | head -3

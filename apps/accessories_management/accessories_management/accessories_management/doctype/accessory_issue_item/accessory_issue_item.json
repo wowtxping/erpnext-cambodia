@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "creation": "2026-11-25 11:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "accessory_record",
+  "accessory_type",
+  "shelf_location",
+  "available_qty",
+  "issue_qty",
+  "uom",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "accessory_record",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "辅料记录",
+   "options": "Accessory Record",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "accessory_record.accessory_type",
+   "fieldname": "accessory_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "辅料类型",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "accessory_record.shelf_location",
+   "fieldname": "shelf_location",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "货架位置",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "accessory_record.current_stock_qty",
+   "fieldname": "available_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "当前库存",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "issue_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "出库数量",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "accessory_record.uom",
+   "fieldname": "uom",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "单位",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "label": "备注"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-25 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Accessories Management",
+ "name": "Accessory Issue Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

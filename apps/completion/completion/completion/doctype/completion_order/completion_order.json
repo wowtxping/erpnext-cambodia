@@ -1,0 +1,439 @@
+{
+ "actions": [],
+ "autoname": "CO-.YYYY.-.#####",
+ "creation": "2026-11-24 10:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_basic",
+  "production_order",
+  "factory",
+  "customer",
+  "style_no",
+  "styling",
+  "gauge",
+  "cb_basic",
+  "route_process",
+  "order_qty",
+  "delivery_date",
+  "start_department",
+  "overall_status",
+  "current_department",
+  "current_stage_status",
+  "progress_label",
+  "current_work_group",
+  "completed_stages_count",
+  "applicable_stages_count",
+  "last_completed_department",
+  "last_completed_qty",
+  "last_order_variance",
+  "last_completion_date",
+  "section_workflow_panel",
+  "workflow_panel",
+  "section_stages",
+  "stages",
+  "extra_entries",
+  "section_approval",
+  "manager_signature",
+  "approved_by",
+  "approved_by_name",
+  "approved_on",
+  "cb_approval",
+  "return_reason",
+  "returned_department",
+  "returned_by",
+  "returned_on",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_basic",
+   "fieldtype": "Section Break",
+   "label": "生产单信息"
+  },
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "生产单",
+   "options": "Production Order",
+   "reqd": 1,
+   "set_only_once": 1,
+   "unique": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "production_order.factory",
+   "fieldname": "factory",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "工厂",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.customer",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "客户",
+   "options": "Customer",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.style_no",
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "款号",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.styling",
+   "fieldname": "styling",
+   "fieldtype": "Data",
+   "label": "款式",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.gauge",
+   "fieldname": "gauge",
+   "fieldtype": "Data",
+   "label": "针种",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_basic",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "production_order.process",
+   "fieldname": "route_process",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "工序",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.qty",
+   "fieldname": "order_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "款号数量",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.delivery_date",
+   "fieldname": "delivery_date",
+   "fieldtype": "Date",
+   "label": "出货日期",
+   "read_only": 1
+  },
+  {
+   "fieldname": "start_department",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "起始部门",
+   "read_only": 1,
+   "options": "\n织机\n查片\n缝挑\n洗水\n车唛\n烫衣\n查补\n包装"
+  },
+  {
+   "default": "进行中",
+   "fieldname": "overall_status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "in_standard_filter": 1,
+   "label": "整单状态",
+   "options": "进行中\n待经理审批\n已退回\n已完成",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "current_department",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "in_standard_filter": 1,
+   "label": "当前进度部门",
+   "options": "\n织机\n查片\n缝挑\n洗水\n车唛\n烫衣\n查补\n包装",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "current_stage_status",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "当前部门状态",
+   "read_only": 1
+  },
+  {
+   "fieldname": "progress_label",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "当前进度",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_work_group",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_standard_filter": 1,
+   "label": "当前组别",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "completed_stages_count",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "已完工序数",
+   "read_only": 1
+  },
+  {
+   "default": "8",
+   "fieldname": "applicable_stages_count",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "应完工序数",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_completed_department",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "最新完工部门",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_completed_qty",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "最新完工数",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_order_variance",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "最新对比差值",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_completion_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "最新完工日期",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_workflow_panel",
+   "fieldtype": "Section Break",
+   "label": "分部门完工流转"
+  },
+  {
+   "fieldname": "workflow_panel",
+   "fieldtype": "HTML",
+   "label": "完工进度与录入面板"
+  },
+  {
+   "fieldname": "section_stages",
+   "fieldtype": "Section Break",
+   "label": "各部门完工明细（数据）"
+  },
+  {
+   "fieldname": "stages",
+   "fieldtype": "Table",
+   "label": "部门明细",
+   "options": "Completion Order Stage",
+   "reqd": 1
+  },
+  {
+   "fieldname": "extra_entries",
+   "fieldtype": "Table",
+   "label": "同部门追加行",
+   "options": "Completion Order Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_approval",
+   "fieldtype": "Section Break",
+   "label": "经理审批与退回记录"
+  },
+  {
+   "fieldname": "manager_signature",
+   "fieldtype": "Attach Image",
+   "label": "经理审批签名",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "审批账号",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_by_name",
+   "fieldtype": "Data",
+   "label": "审批经理",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_on",
+   "fieldtype": "Datetime",
+   "label": "审批时间",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_approval",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "return_reason",
+   "fieldtype": "Small Text",
+   "label": "退回原因",
+   "read_only": 1
+  },
+  {
+   "fieldname": "returned_department",
+   "fieldtype": "Data",
+   "label": "退回部门",
+   "read_only": 1
+  },
+  {
+   "fieldname": "returned_by",
+   "fieldtype": "Link",
+   "label": "退回人",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "returned_on",
+   "fieldtype": "Datetime",
+   "label": "退回时间",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "备注"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 0,
+ "links": [],
+ "modified": "2026-12-07 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Completion",
+ "name": "Completion Order",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Completion Knitting Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Completion Panel Check Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Completion Linking Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Completion Washing Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Completion Label Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Completion Mending Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Completion Pressing Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Completion Packing Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Completion Manager",
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Completion Viewer"
+  }
+ ],
+ "search_fields": "production_order,style_no,customer,route_process,progress_label,current_department",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

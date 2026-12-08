@@ -1,0 +1,191 @@
+{
+ "actions": [],
+ "autoname": "SP-.YY.MM.DD.-.###",
+ "creation": "2026-12-06 08:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "production_order",
+  "style_no",
+  "customer",
+  "column_break_head",
+  "arrival_time",
+  "total_qty",
+  "section_items",
+  "items",
+  "remarks",
+  "section_sign",
+  "receiver_signature",
+  "column_break_sign",
+  "signed_by",
+  "signed_at",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "生产单",
+   "options": "Production Order",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "款号",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Data",
+   "label": "客户",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_head",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Now",
+   "fieldname": "arrival_time",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "收片时间",
+   "reqd": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "total_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "合计件数",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_items",
+   "fieldtype": "Section Break",
+   "label": "收片明细（国内来片）"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "明细",
+   "options": "Transit Piece Arrival Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "备注"
+  },
+  {
+   "fieldname": "section_sign",
+   "fieldtype": "Section Break",
+   "label": "签字提交"
+  },
+  {
+   "description": "必须签字才能提交",
+   "fieldname": "receiver_signature",
+   "fieldtype": "Signature",
+   "label": "收片人签名",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_sign",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "signed_by",
+   "fieldtype": "Data",
+   "label": "签字人",
+   "no_copy": 1,
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "signed_at",
+   "fieldtype": "Datetime",
+   "label": "签字时间",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Transit Piece Arrival",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-07 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Transit Warehouse",
+ "name": "Transit Piece Arrival",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "share": 1,
+   "write": 1,
+   "role": "System Manager",
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "share": 1,
+   "write": 1,
+   "role": "Transit Warehouse Manager",
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Transit Warehouse User",
+   "write": 1,
+   "submit": 1,
+   "amend": 1
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing Manager"
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "style_no,production_order",
+ "sort_field": "arrival_time",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "style_no",
+ "track_changes": 1,
+ "is_submittable": 1
+}

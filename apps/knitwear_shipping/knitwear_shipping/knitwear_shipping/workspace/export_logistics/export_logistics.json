@@ -1,0 +1,44 @@
+{
+  "doctype": "Workspace",
+  "name": "Export Logistics",
+  "label": "Export Logistics",
+  "title": "\u51fa\u8d27\u6d3e\u8f66",
+  "module": "Knitwear Shipping",
+  "public": 1,
+  "standard": 1,
+  "icon": "truck",
+  "sequence_id": 50,
+  "roles": [
+    {
+      "role": "Shipping User"
+    },
+    {
+      "role": "Shipping Manager"
+    },
+    {
+      "role": "Export Warehouse"
+    },
+    {
+      "role": "Export Finance"
+    },
+    {
+      "role": "System Manager"
+    }
+  ],
+  "content": "[{\"id\": \"dispatch-board\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\u51fa\u8d27\u6d3e\u8f66\u770b\u677f\", \"col\": 6}}, {\"id\": \"dispatch-list\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\u5361\u8f66\u6d3e\u8f66\u5355\", \"col\": 6}}]",
+  "shortcuts": [
+    {
+      "type": "Page",
+      "label": "\u51fa\u8d27\u6d3e\u8f66\u770b\u677f",
+      "link_to": "export-dispatch",
+      "color": "Blue"
+    },
+    {
+      "type": "DocType",
+      "label": "\u5361\u8f66\u6d3e\u8f66\u5355",
+      "link_to": "Export Truck Dispatch",
+      "doc_view": "List",
+      "color": "Green"
+    }
+  ]
+}

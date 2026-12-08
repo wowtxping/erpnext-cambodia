@@ -1,0 +1,430 @@
+{
+ "actions": [],
+ "autoname": "PRA-.YYYY.-.#####",
+ "creation": "2026-11-19 11:25:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_basic",
+  "production_order",
+  "factory",
+  "customer",
+  "style_no",
+  "sample_photo_panel",
+  "front_photo",
+  "back_photo",
+  "cb_basic",
+  "stage_process",
+  "work_mode",
+  "supplier",
+  "effective_date",
+  "section_rate",
+  "rate_uom",
+  "currency",
+  "linking_premium",
+  "unit_price",
+  "ie_minutes",
+  "cb_rate",
+  "version_no",
+  "workflow_state",
+  "section_linking_rates",
+  "linking_note",
+  "linking_items",
+  "tiaozhuang_items",
+  "section_workflow",
+  "supervisor_signature",
+  "rejection_reason",
+  "submitted_by",
+  "submitted_on",
+  "cb_audit",
+  "manager_signature",
+  "approved_by",
+  "approved_on",
+  "rejected_by",
+  "rejected_on",
+  "amended_from",
+  "section_remarks",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_basic",
+   "fieldtype": "Section Break",
+   "label": "款式与工序信息"
+  },
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "生产单",
+   "options": "Production Order",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "production_order.factory",
+   "fieldname": "factory",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "工厂",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.customer",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "客户",
+   "options": "Customer",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.style_no",
+   "fieldname": "style_no",
+   "search_index": 1,
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "客人款号",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_basic",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "stage_process",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "工序",
+   "options": "\n织机\n缝盘\n后整",
+   "reqd": 1
+  },
+  {
+   "fieldname": "work_mode",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "组别",
+   "reqd": 1
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "供应商",
+   "options": "Supplier"
+  },
+  {
+   "default": "Today",
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "生效日期",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_rate",
+   "fieldtype": "Section Break",
+   "label": "计价明细"
+  },
+  {
+   "fieldname": "rate_uom",
+   "fieldtype": "Select",
+   "label": "计价单位",
+   "options": "\n件\n片\n道\n打（12件）",
+   "reqd": 1
+  },
+  {
+   "default": "USD",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "币种",
+   "options": "Currency",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.stage_process==\"缝盘\"",
+   "description": "选填；填写后自动计入下方缝盘合计单价",
+   "fieldname": "linking_premium",
+   "fieldtype": "Currency",
+   "label": "溢价（美元/打·12件）",
+   "options": "currency",
+   "precision": "4"
+  },
+  {
+   "fieldname": "unit_price",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "单价",
+   "mandatory_depends_on": "eval:doc.stage_process && doc.stage_process!=\"缝盘\"",
+   "options": "currency",
+   "precision": "4"
+  },
+  {
+   "description": "每件衣服本工序的标准工时（分钟）；送审前必填",
+   "fieldname": "ie_minutes",
+   "fieldtype": "Float",
+   "label": "IE时间（标准分钟/件）",
+   "non_negative": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "cb_rate",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "version_no",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "版本号",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "workflow_state",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "审批状态",
+   "no_copy": 1,
+   "options": "Workflow State",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_remarks",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "提报说明"
+  },
+  {
+   "depends_on": "eval:doc.stage_process==\"缝盘\"",
+   "fieldname": "section_linking_rates",
+   "fieldtype": "Section Break",
+   "label": "缝盘与挑撞细项单价（美元 / 打 · 12件）"
+  },
+  {
+   "depends_on": "eval:doc.stage_process==\"缝盘\"",
+   "fieldname": "linking_note",
+   "fieldtype": "HTML",
+   "label": "缝盘报价说明"
+  },
+  {
+   "depends_on": "eval:doc.stage_process==\"缝盘\"",
+   "fieldname": "linking_items",
+   "fieldtype": "Table",
+   "label": "缝盘列表（美元/打·12件）",
+   "options": "Style Piece Rate Linking Item"
+  },
+  {
+   "depends_on": "eval:doc.stage_process==\"缝盘\"",
+   "fieldname": "tiaozhuang_items",
+   "fieldtype": "Table",
+   "label": "挑撞列表（美元/打·12件）",
+   "options": "Style Piece Rate Linking Item"
+  },
+  {
+   "fieldname": "sample_photo_panel",
+   "fieldtype": "HTML",
+   "label": "样衣拍照"
+  },
+  {
+   "fieldname": "front_photo",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "前幅照片",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "back_photo",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "后幅照片",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "section_workflow",
+   "fieldtype": "Section Break",
+   "label": "签字与审批流转记录"
+  },
+  {
+   "depends_on": "eval:doc.workflow_state==\"已提交\" || doc.workflow_state==\"已批准\"",
+   "fieldname": "supervisor_signature",
+   "fieldtype": "Signature",
+   "label": "主管签字",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.workflow_state==\"已提交\" || doc.workflow_state==\"已退回\" || !!doc.rejection_reason",
+   "fieldname": "rejection_reason",
+   "fieldtype": "Small Text",
+   "label": "退回原因",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "submitted_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "送审人",
+   "no_copy": 1,
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "submitted_on",
+   "fieldtype": "Datetime",
+   "label": "送审时间",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_audit",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.workflow_state==\"已批准\"",
+   "fieldname": "manager_signature",
+   "fieldtype": "Signature",
+   "label": "经理签字",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "批准人",
+   "no_copy": 1,
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "approved_on",
+   "fieldtype": "Datetime",
+   "label": "批准时间",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "rejected_by",
+   "fieldtype": "Link",
+   "label": "退回人",
+   "no_copy": 1,
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rejected_on",
+   "fieldtype": "Datetime",
+   "label": "退回时间",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Style Piece Rate Approval",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-07 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Knitwear Piece Rate",
+ "name": "Style Piece Rate Approval",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Piece Rate Knitting Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Piece Rate Linking Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Piece Rate Finishing Supervisor",
+   "write": 1
+  },
+  {
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Piece Rate Manager",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Piece Rate Cost User"
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Piece Rate Requester",
+   "share": 0,
+   "write": 1
+  }
+ ],
+ "search_fields": "style_no,production_order,stage_process,work_mode,supplier",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "style_no",
+ "track_changes": 1
+}

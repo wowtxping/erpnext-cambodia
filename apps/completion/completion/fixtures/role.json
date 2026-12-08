@@ -1,0 +1,62 @@
+[
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Completion Knitting Supervisor",
+  "role_name": "Completion Knitting Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Completion Panel Check Supervisor",
+  "role_name": "Completion Panel Check Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Completion Linking Supervisor",
+  "role_name": "Completion Linking Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Completion Washing Supervisor",
+  "role_name": "Completion Washing Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Completion Label Supervisor",
+  "role_name": "Completion Label Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Completion Mending Supervisor",
+  "role_name": "Completion Mending Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Completion Pressing Supervisor",
+  "role_name": "Completion Pressing Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Completion Packing Supervisor",
+  "role_name": "Completion Packing Supervisor"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Completion Manager",
+  "role_name": "Completion Manager"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Completion Viewer",
+  "role_name": "Completion Viewer"
+ }
+]

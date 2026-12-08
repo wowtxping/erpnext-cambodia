@@ -1,0 +1,20 @@
+{
+ "content": null,
+ "doctype": "Page",
+ "module": "Worker Grievance",
+ "name": "worker-grievance-dashboard",
+ "page_name": "worker-grievance-dashboard",
+ "roles": [
+  {
+   "role": "Compliance Officer"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "匿名举报处理看板"
+}

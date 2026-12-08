@@ -1,0 +1,220 @@
+{
+ "actions": [],
+ "autoname": "AR-.YYYY.-.#####",
+ "creation": "2026-11-25 11:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "production_order",
+  "style_no",
+  "customer",
+  "factory",
+  "col_break_1",
+  "order_qty",
+  "route_process",
+  "delivery_date",
+  "receipt_date",
+  "receipt_status",
+  "panel_section",
+  "receipt_panel_html",
+  "items_section",
+  "items",
+  "confirm_section",
+  "received_by",
+  "received_by_name",
+  "col_break_2",
+  "confirmed_on",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "生产单 / 款号",
+   "options": "Production Order",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "production_order.style_no",
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "客款号",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.customer",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "客户",
+   "options": "Customer",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.factory",
+   "fieldname": "factory",
+   "fieldtype": "Data",
+   "label": "工厂",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "production_order.qty",
+   "fieldname": "order_qty",
+   "fieldtype": "Int",
+   "label": "款号数量",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.process",
+   "fieldname": "route_process",
+   "fieldtype": "Data",
+   "label": "生产工序",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "production_order.delivery_date",
+   "fieldname": "delivery_date",
+   "fieldtype": "Date",
+   "label": "走货期",
+   "read_only": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "接收日期",
+   "reqd": 1
+  },
+  {
+   "default": "草稿",
+   "fieldname": "receipt_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "接收状态",
+   "options": "草稿\n已确认",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "panel_section",
+   "fieldtype": "Section Break",
+   "label": "快速辅料勾选与数量核对"
+  },
+  {
+   "fieldname": "receipt_panel_html",
+   "fieldtype": "HTML",
+   "label": "快速接收操作面板"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "items_section",
+   "fieldtype": "Section Break",
+   "label": "辅料接收明细表"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "辅料明细",
+   "options": "Accessory Receipt Item"
+  },
+  {
+   "fieldname": "confirm_section",
+   "fieldtype": "Section Break",
+   "label": "确认留痕"
+  },
+  {
+   "fieldname": "received_by",
+   "fieldtype": "Link",
+   "label": "确认账号",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "received_by_name",
+   "fieldtype": "Data",
+   "label": "确认人",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "confirmed_on",
+   "fieldtype": "Datetime",
+   "label": "确认时间",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "备注"
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-25 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Accessories Management",
+ "name": "Accessory Receipt",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accessories Warehouse Supervisor",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Accessories QC"
+  },
+  {
+   "read": 1,
+   "role": "Accessories QA"
+  },
+  {
+   "read": 1,
+   "role": "Accessories Workshop User"
+  },
+  {
+   "read": 1,
+   "role": "Accessories Viewer"
+  }
+ ],
+ "search_fields": "production_order,style_no,customer",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "style_no",
+ "track_changes": 1
+}

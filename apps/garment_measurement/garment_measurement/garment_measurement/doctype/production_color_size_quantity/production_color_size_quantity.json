@@ -1,0 +1,52 @@
+{
+ "doctype": "DocType",
+ "name": "Production Color Size Quantity",
+ "module": "Garment Measurement",
+ "engine": "InnoDB",
+ "field_order": [
+  "po_no",
+  "color_name",
+  "size_code",
+  "quantity",
+  "production_quantity"
+ ],
+ "fields": [
+  {
+   "fieldname": "po_no",
+   "fieldtype": "Data",
+   "label": "PO No",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "color_name",
+   "fieldtype": "Data",
+   "label": "Color",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "size_code",
+   "fieldtype": "Autocomplete",
+   "label": "Size",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Int",
+   "label": "Customer Quantity",
+   "non_negative": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "production_quantity",
+   "fieldtype": "Int",
+   "label": "Production Quantity",
+   "non_negative": 1,
+   "in_list_view": 1
+  }
+ ],
+ "permissions": [],
+ "istable": 1,
+ "editable_grid": 1
+}

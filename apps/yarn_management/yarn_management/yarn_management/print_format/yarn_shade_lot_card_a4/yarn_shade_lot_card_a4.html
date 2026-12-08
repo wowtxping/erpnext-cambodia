@@ -1,0 +1,85 @@
+<style>
+@page { size: A4 portrait; margin: 8mm; }
+.ysc-sheet { font-family: "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif; color: #111827; font-size: 11px; line-height: 1.4; }
+.ysc-head { border: 1.5px solid #1e293b; border-radius: 4px; padding: 8px 10px; margin-bottom: 8px; }
+.ysc-title-row { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-bottom: 6px; }
+.ysc-title { font-size: 16px; font-weight: 800; }
+.ysc-meta { width: 100%; border-collapse: collapse; font-size: 10.5px; }
+.ysc-meta td { padding: 2px 6px 2px 0; }
+.ysc-photo-box { border: 1px solid #94a3b8; border-radius: 4px; padding: 8px; text-align: center; margin-bottom: 8px; background: #f8fafc; }
+.ysc-photo-box img { max-width: 100%; max-height: 280px; object-fit: contain; }
+.ysc-lots { width: 100%; border-collapse: collapse; margin-bottom: 8px; font-size: 10.5px; }
+.ysc-lots th, .ysc-lots td { border: 1px solid #94a3b8; padding: 5px 7px; text-align: left; }
+.ysc-lots th { background: #f1f5f9; font-weight: 700; }
+.ysc-sign { width: 100%; border-collapse: collapse; margin-top: 8px; }
+.ysc-sign td { width: 50%; border: 1px solid #94a3b8; padding: 6px 8px; vertical-align: top; }
+.ysc-sign-img { height: 54px; border-bottom: 1px dashed #cbd5e1; margin-bottom: 4px; text-align: center; }
+.ysc-sign-img img { max-height: 52px; max-width: 150px; object-fit: contain; }
+</style>
+<div class="ysc-sheet">
+	<div class="ysc-head">
+		<div class="ysc-title-row">
+			<div class="ysc-title">纱线缸差对色卡 / DYE LOT SHADE CARD</div>
+			<div><strong>{{ doc.name }}</strong> · 状态：{{ doc.card_status or "草稿" }}</div>
+		</div>
+		<table class="ysc-meta">
+			<tr>
+				<td><strong>生产单：</strong>{{ doc.production_order or "-" }}</td>
+				<td><strong>客款号：</strong>{{ doc.style_no or "-" }}</td>
+				<td><strong>客户：</strong>{{ doc.customer or "-" }}</td>
+			</tr>
+			<tr>
+				<td><strong>纱线成分：</strong>{{ doc.composition_summary or "-" }}</td>
+				<td><strong>支数：</strong>{{ doc.yarn_count or "-" }}</td>
+				<td><strong>颜色：</strong>{{ doc.color_name or "-" }}</td>
+			</tr>
+			<tr>
+				<td><strong>对色光源：</strong>{{ doc.light_source or "D65" }}</td>
+				<td><strong>灰度等级：</strong>{{ doc.gray_scale_grade or "-" }}</td>
+				<td><strong>缸差结论：</strong>{{ doc.shade_conclusion or "-" }}</td>
+			</tr>
+			<tr>
+				<td><strong>织片实物留存：</strong>{{ "已留存" if doc.swatch_retained else "未留存" }}</td>
+				<td><strong>留片档案号：</strong>{{ doc.swatch_archive_code or "-" }}</td>
+				<td><strong>留片位置：</strong>{{ doc.swatch_storage_location or "-" }}</td>
+			</tr>
+		</table>
+	</div>
+
+	<div class="ysc-photo-box">
+		<div style="font-weight:700;margin-bottom:5px;">灯箱下合织缸片实拍图 ({{ doc.light_source or "D65" }})</div>
+		{% set photo_src = (img_map.get(doc.lightbox_photo) if img_map else none) or doc.lightbox_photo %}
+		{% if photo_src %}<img src="{{ photo_src }}" alt="Lightbox Swatch">{% else %}<div>暂无照片</div>{% endif %}
+	</div>
+
+	<table class="ysc-lots">
+		<thead><tr><th>#</th><th>纱线记录</th><th>缸号</th><th>实收包数</th><th>实收重量 (KG)</th><th>基准缸</th></tr></thead>
+		<tbody>
+			{% for row in (doc.lots or []) %}
+			<tr>
+				<td>{{ loop.index }}</td>
+				<td>{{ row.yarn_record }}</td>
+				<td><strong>{{ row.dye_lot }}</strong></td>
+				<td>{{ row.received_bags or 0 }}</td>
+				<td>{{ "%.2f"|format(row.received_weight_kg or 0) }}</td>
+				<td>{{ "基准缸" if row.is_reference_lot else "-" }}</td>
+			</tr>
+			{% endfor %}
+		</tbody>
+	</table>
+
+	<table class="ysc-sign">
+		<tr>
+			<td>
+				<div style="font-weight:700;">QC 制卡签名</div>
+				<div class="ysc-sign-img">{% set qs = (img_map.get(doc.qc_signature) if img_map else none) or doc.qc_signature %}{% if qs %}<img src="{{ qs }}">{% endif %}</div>
+				<div>签名人：{{ doc.qc_signed_by_name or "-" }} · {{ doc.qc_signed_on or "-" }}</div>
+			</td>
+			<td>
+				<div style="font-weight:700;">QA 审核签名</div>
+				<div class="ysc-sign-img">{% set asig = (img_map.get(doc.qa_signature) if img_map else none) or doc.qa_signature %}{% if asig %}<img src="{{ asig }}">{% endif %}</div>
+				<div>签名人：{{ doc.qa_signed_by_name or "-" }} · {{ doc.qa_signed_on or "-" }}</div>
+			</td>
+		</tr>
+	</table>
+</div>

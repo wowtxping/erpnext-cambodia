@@ -1,0 +1,229 @@
+{
+  "doctype": "DocType",
+  "name": "Export Truck Dispatch",
+  "module": "Knitwear Shipping",
+  "engine": "InnoDB",
+  "field_order": [
+    "dispatch_date",
+    "truck_count",
+    "carrier_column",
+    "carrier_name",
+    "carrier_email",
+    "status",
+    "voucher_number",
+    "current_revision",
+    "order_section",
+    "lines",
+    "packing_section",
+    "estimated_cbm",
+    "suggested_truck_count",
+    "truck_suggestion",
+    "shipment_section",
+    "shipped_on",
+    "invoice_number",
+    "invoice_received_on",
+    "freight_paid_on",
+    "revision_section",
+    "revisions"
+  ],
+  "fields": [
+    {
+      "fieldname": "dispatch_date",
+      "fieldtype": "Date",
+      "label": "\u7ea6\u8f66\u65e5\u671f",
+      "reqd": 1,
+      "default": "Today",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "truck_count",
+      "fieldtype": "Int",
+      "label": "\u5361\u8f66\u6570\u91cf",
+      "reqd": 1,
+      "default": "1",
+      "non_negative": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "carrier_column",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "carrier_name",
+      "fieldtype": "Data",
+      "label": "\u5361\u8f66\u516c\u53f8",
+      "reqd": 1,
+      "in_standard_filter": 1
+    },
+    {
+      "fieldname": "carrier_email",
+      "fieldtype": "Data",
+      "label": "\u5361\u8f66\u516c\u53f8\u90ae\u7bb1",
+      "options": "Email"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "\u72b6\u6001",
+      "options": "\nDraft\nDispatched\nShipped",
+      "read_only": 1,
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "search_index": 1,
+      "no_copy": 1
+    },
+    {
+      "fieldname": "voucher_number",
+      "fieldtype": "Data",
+      "label": "\u51ed\u636e\u7f16\u53f7",
+      "read_only": 1,
+      "search_index": 1,
+      "no_copy": 1
+    },
+    {
+      "fieldname": "current_revision",
+      "fieldtype": "Int",
+      "label": "\u4fee\u8ba2\u6b21\u6570",
+      "read_only": 1,
+      "non_negative": 1,
+      "no_copy": 1
+    },
+    {
+      "fieldname": "order_section",
+      "fieldtype": "Section Break",
+      "label": "\u6b3e\u53f7\u4e0e\u6570\u91cf"
+    },
+    {
+      "fieldname": "lines",
+      "fieldtype": "Table",
+      "label": "\u51fa\u8d27\u660e\u7ec6",
+      "options": "Export Truck Dispatch Line",
+      "reqd": 1
+    },
+    {
+      "fieldname": "packing_section",
+      "fieldtype": "Section Break",
+      "label": "\u88c5\u7bb1\u4e0e\u8f66\u578b\u5efa\u8bae"
+    },
+    {
+      "fieldname": "estimated_cbm",
+      "fieldtype": "Float",
+      "label": "\u5df2\u5f55\u9884\u8ba1\u4f53\u79ef\uff08m\u00b3\uff09",
+      "precision": "6",
+      "read_only": 1
+    },
+    {
+      "fieldname": "suggested_truck_count",
+      "fieldtype": "Int",
+      "label": "\u5efa\u8bae\u5361\u8f66\u6570",
+      "read_only": 1
+    },
+    {
+      "fieldname": "truck_suggestion",
+      "fieldtype": "Data",
+      "label": "\u5efa\u8bae\u8f66\u578b",
+      "read_only": 1
+    },
+    {
+      "fieldname": "shipment_section",
+      "fieldtype": "Section Break",
+      "label": "\u51fa\u8d27\u4e0e\u8d27\u4ee3\u8d39"
+    },
+    {
+      "fieldname": "shipped_on",
+      "fieldtype": "Date",
+      "label": "\u5b9e\u9645\u51fa\u8d27\u65e5\u671f",
+      "read_only": 1,
+      "search_index": 1,
+      "no_copy": 1
+    },
+    {
+      "fieldname": "invoice_number",
+      "fieldtype": "Data",
+      "label": "\u8d27\u4ee3\u8d39\u53d1\u7968\u53f7",
+      "read_only": 1,
+      "no_copy": 1
+    },
+    {
+      "fieldname": "invoice_received_on",
+      "fieldtype": "Date",
+      "label": "\u53d1\u7968\u6536\u5230\u65e5\u671f",
+      "read_only": 1,
+      "no_copy": 1
+    },
+    {
+      "fieldname": "freight_paid_on",
+      "fieldtype": "Date",
+      "label": "\u8d27\u4ee3\u8d39\u652f\u4ed8\u65e5\u671f",
+      "read_only": 1,
+      "no_copy": 1
+    },
+    {
+      "fieldname": "revision_section",
+      "fieldtype": "Section Break",
+      "label": "\u7b7e\u540d\u4fee\u8ba2\u8bb0\u5f55",
+      "collapsible": 1
+    },
+    {
+      "fieldname": "revisions",
+      "fieldtype": "Table",
+      "label": "\u5386\u53f2\u51ed\u636e",
+      "options": "Export Truck Dispatch Revision",
+      "read_only": 1,
+      "no_copy": 1
+    }
+  ],
+  "autoname": "ETD-.YYYY.-.#####",
+  "naming_rule": "Expression (old style)",
+  "track_changes": 1,
+  "sort_field": "dispatch_date",
+  "sort_order": "DESC",
+  "search_fields": "voucher_number,carrier_name",
+  "permissions": [
+    {
+      "role": "Shipping User",
+      "read": 1,
+      "write": 1,
+      "print": 1,
+      "report": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Shipping Manager",
+      "read": 1,
+      "write": 1,
+      "print": 1,
+      "report": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "print": 1,
+      "report": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Export Warehouse",
+      "read": 1,
+      "write": 1,
+      "print": 1,
+      "report": 1
+    },
+    {
+      "role": "Export Finance",
+      "read": 1,
+      "write": 1,
+      "print": 1,
+      "report": 1
+    }
+  ],
+  "allow_rename": 0
+}

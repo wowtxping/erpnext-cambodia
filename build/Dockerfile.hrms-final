@@ -1,0 +1,7 @@
+FROM erpnext-hrms:v16.54.0-assets2
+USER root
+RUN rm -rf /home/frappe/frappe-bench/assets/hrms \
+ && ln -s /home/frappe/frappe-bench/apps/hrms/hrms/public /home/frappe/frappe-bench/assets/hrms \
+ && ls -la /home/frappe/frappe-bench/assets/hrms \
+ && ls /home/frappe/frappe-bench/assets/hrms/images/frappe-hr-logo.svg
+USER frappe

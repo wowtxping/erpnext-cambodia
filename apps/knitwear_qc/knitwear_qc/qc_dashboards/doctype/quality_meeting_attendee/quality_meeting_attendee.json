@@ -1,0 +1,48 @@
+{
+ "doctype": "DocType",
+ "name": "Quality Meeting Attendee",
+ "module": "QC Dashboards",
+ "engine": "InnoDB",
+ "creation": "2026-12-01 00:00:00.000000",
+ "modified": "2026-12-07 00:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "field_order": [
+  "position",
+  "attendee_name",
+  "signature_image",
+  "signed_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "position",
+   "fieldtype": "Select",
+   "label": "职位",
+   "options": "QA经理\n生产经理\n前整主管\n后整主管\n织机主管\n查片主管\n缝盘/挑撞主管\n洗水主管\n车唛主管\n烫衣主管\n查补主管\n包装主管\n工艺师傅\n业务人员",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attendee_name",
+   "fieldtype": "Data",
+   "label": "姓名",
+   "read_only": 1,
+   "length": 100
+  },
+  {
+   "fieldname": "signature_image",
+   "fieldtype": "Long Text",
+   "label": "签名",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "signed_on",
+   "fieldtype": "Datetime",
+   "label": "签名时间",
+   "read_only": 1
+  }
+ ],
+ "istable": 1,
+ "permissions": []
+}

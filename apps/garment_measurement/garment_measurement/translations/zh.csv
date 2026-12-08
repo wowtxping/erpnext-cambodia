@@ -1,0 +1,240 @@
+Garment Measurement,度尺
+Garment Size Chart,款号尺寸表
+Garment Measurement Report,度尺报告
+Production Size Breakdown,生产单分色分码数量
+Style Number,款号
+Reference Production Order,参考生产单
+Accessory Size Run,辅料分码规则
+Size,尺码
+Measurement Unit,度尺单位
+Measurement Point,尺寸名称
+Measurement Points,尺寸项目
+Standard Value,标准尺寸
+Key Measurement,重点尺寸
+Order Quantity,生产单总件数
+Allocated Quantity,已分配件数
+Unallocated Quantity,未分配件数
+Color and Size Quantities,分色分码数量
+Size Chart,尺寸表
+Measurement Readings,实测记录
+Sample Number,样件序号
+Measured Value,实测值
+Sample Count,抽查件数
+Completed Samples,已查件数
+Key Measurements Only,仅查重点尺寸
+Start Measurement,开始度尺
+Measurement Reports,度尺报告
+Size Charts,款号尺寸表
+New Size Chart,新建尺寸表
+Searching…,正在搜索…
+No matching production orders.,没有匹配的生产单。
+Search failed. Try again.,搜索失败，请重试。
+Loading size charts…,正在加载尺寸表…
+No size chart has been set up for this style.,此款尚未维护尺寸表。
+My Drafts,我的度尺草稿
+Could not load size charts. Search again.,加载尺寸表失败，请重新搜索。
+Saved {0} of {1} samples,已保存 {0} / {1} 件
+Measurement report submitted.,度尺报告已提交。
+Open Report,打开报告
+Submit Report,提交报告
+Sample {0} of {1},第 {0} 件，共 {1} 件
+Standard {0} {1},标准 {0} {1}
+Save Sample,保存本件
+Enter a non-negative measurement with up to four decimal places.,请输入最多四位小数的非负尺寸。
+Saving sample…,正在保存本件…
+Sample was not confirmed. Retry saving this sample.,本件保存未确认，请重试保存。
+Use any production order for this customer and style.,选择该客户此款的任一张生产单。
+The production order needs a style number.,生产单需填写款号。
+Select an active accessory size run.,请选择启用的辅料分码规则。
+Select an accessory size run first.,请先选择辅料分码规则。
+Enter a color and select a size from the accessory size run.,请填写颜色并选择辅料分码规则中的尺码。
+Enter each color and size combination once.,每个颜色和尺码组合只能填写一次。
+Enter a positive quantity for each color and size.,每个颜色和尺码的数量必须大于零。
+Allocated quantity cannot exceed the production order quantity.,已分配件数不能超过生产单总件数。
+Select a size from the accessory size run.,请选择辅料分码规则中的尺码。
+"Create a new size chart when the customer, style, or size changes.",更换客户、款号或尺码时，请新建尺寸表。
+Enter a different name for each measurement point.,每个尺寸项目的名称必须不同。
+The size chart does not belong to this customer and style.,尺寸表与生产单的客户和款号不符。
+No measurement points are available for the selected inspection mode.,当前查验模式没有可用的尺寸项目。
+Enter a valid positive whole number for the sample count.,抽查件数请输入有效的正整数。
+Saved measurements and inspection standards cannot be changed.,已保存的实测值和尺寸标准不能修改。
+Save one complete sample at a time in measurement order.,请按尺寸顺序逐件保存完整的实测值。
+Complete all samples before submitting the report.,请查完所有样件再提交报告。
+This measurement report has already been submitted.,这份度尺报告已经提交。
+Enter every measurement for the sample.,请录入本件的所有尺寸。
+The report has changed. Reopen the draft to continue.,报告已有更新，请重新打开草稿后继续。
+Lower Tolerance,下公差
+Upper Tolerance,上公差
+Enter the allowed decrease as a positive number or zero.,填写允许偏小的数值，用正数或 0。
+Enter the allowed increase as a positive number or zero.,填写允许偏大的数值，用正数或 0。
+"Enter both lower and upper tolerances, or leave both blank.",请同时填写上、下公差，或同时留空。
+Major Defect Deviation,大疵点偏差
+Amount Beyond Tolerance,超出公差量
+Tolerance Configured,已设置公差
+Major Defects,大疵点数
+Defective Samples,疵品件数
+Defect Rate,疵品率
+Inspected Samples,检查件数
+Defective samples divided by inspected samples. Only points with a tolerance are graded.,疵品件数除以检查件数。仅对设置了公差的尺寸项目判定。
+Defective {0} / {1} · Major defects {2} · Defect rate {3}%,疵品 {0} / {1} 件 · 大疵点 {2} 个 · 疵品率 {3}%
+Sample {0}: {1},第 {0} 件：{1}
+Tolerance −{0} / +{1} {2},公差 −{0} / +{1} {2}
+"Major defect: deviation {0} {1}, beyond tolerance {2} {1}",大疵点：偏差 {0} {1}，超出公差 {2} {1}
+No tolerance set,未设公差
+Within tolerance,公差内
+Beyond tolerance {0},超差 {0}
+PO No,PO号
+Color,颜色
+Total,合计
+Grand Total,总计
+Size Order,尺码顺序
+Breakdown Matrix,细数表
+PO / Color / Size Breakdown,分PO颜色尺码细数
+"No PO, color and size quantities yet.",还没有导入分PO、颜色、尺码细数。
+Import from Excel,从Excel导入细数
+Edit Rows,逐行修改
+"Import PO, Color and Size Quantities",导入分PO颜色尺码细数
+"Copy the table from Excel including the header row (PO No, Color, sizes, Total) and paste it below, or upload an .xlsx/.csv file. Total columns and the TOTAL row are only used for checking. Importing replaces the existing breakdown.",在Excel里连表头（PO号、颜色、各尺码、合计）一起复制，粘贴到下面，或上传 .xlsx/.csv 文件。合计列和总计行只用来核对。导入会覆盖原有细数。
+Paste from Excel,粘贴Excel表格
+Or upload Excel/CSV,或上传Excel/CSV
+Import,导入
+Preview,预览
+Breakdown imported.,细数已导入。
+Paste the table or upload a file first.,请先粘贴表格或上传文件。
+Cannot read the table. Check the header row and numbers.,读不出表格，请检查表头和数字。
+matches,一致
+{0} more,多 {0} 件
+{0} short,少 {0} 件
+"Production order quantity {0}, breakdown total {1} ({2}).",生产单总件数 {0}，细数合计 {1}（{2}）。
+Breakdown total {0} does not match the production order quantity {1}.,细数合计 {0} 与生产单总件数 {1} 不一致。
+Enter a color and a size on every row.,每行都要填颜色和尺码。
+"Enter each PO, color and size combination once.",同一PO、颜色、尺码只能填一行。
+Copy the header row too: it needs a 颜色/Color column and size columns.,请连表头一起复制：表头需要有「颜色」列和各尺码列。
+No size columns were found after the 颜色/Color column.,「颜色」列后面没有找到尺码列。
+A size column appears twice in the header.,表头有重复的尺码列。
+No quantities were found under the header row.,表头下面没有找到数量。
+The pasted table is too large.,粘贴的表格太大。
+Upload an .xlsx or .csv file.,请上传 .xlsx 或 .csv 文件。
+You cannot change this production order's breakdown.,你没有权限修改这张生产单的细数。
+"Row {0}, size {1}: enter a whole number.",第 {0} 行尺码 {1}：请填整数。
+Row {0}: enter a color.,第 {0} 行：请填颜色。
+Row {0}: {1} {2} size {3} appears twice.,第 {0} 行：{1} {2} 尺码 {3} 重复。
+"Row {0} ({1} {2}): sheet total {3}, sizes add up to {4}.",第 {0} 行（{1} {2}）：表里合计 {3}，各码相加 {4}。
+"TOTAL row, {0}: sheet says {1}, rows add up to {2}.",总计行 {0}：表里写 {1}，各行相加 {2}。
+grand total,总计
+Garment Production,生产
+Production Size Run,分码规则
+Production Size Run Item,分码规则尺码
+Size Run Name,分码规则名称
+Active,启用
+Customer,客户
+Sizes,尺码
+Sizes (in column order),尺码（按列顺序）
+Remarks,备注
+Size Run,分码规则
+For example 6-24 or XS-XXL,例如 6-24、XS-XXL
+"Optional, for runs that belong to one customer",可选，只给某个客户用的分码规则
+Customer Quantity,客人订单数
+Production Quantity,实际生产数
+Customer Breakdown Total,客人细数合计
+Production Total,实际生产合计
+Customer quantity plus extra for seconds,客人数加上补次品的加数
+Customer PO / Color / Size Breakdown,客人分PO颜色尺码细数
+Edit Breakdown,编辑细数
+Add Breakdown,添加细数
+"Edit PO, Color and Size Breakdown",编辑分PO颜色尺码细数
+Pick the size run first; its sizes become the columns. No suitable run? Type a name and choose Create.,先选分码规则，尺码列会自动加载。没有合适的？输入名称后点「新建」。
+Paste customer breakdown from Excel,从Excel粘贴客人细数
+"Copy the customer's table including the header row (PO No, Color, sizes, Total) and paste it below, or upload an .xlsx/.csv file, then click Read. The size run is picked automatically if none is selected. Total columns and the TOTAL row are only used for checking. Production quantities you adjusted are kept.",在Excel里连表头（PO号、颜色、各尺码、合计）一起复制，粘贴到下面，或上传 .xlsx/.csv，再点「读取」。没选分码规则时会自动匹配。合计列和总计行只用来核对。已经手动改过的实际生产数会保留。
+Read,读取
+Save,保存
+Breakdown saved.,细数已保存。
+Select a size run first.,请先选择分码规则。
+Sizes {0} are not in this run and their quantities will be dropped. Continue?,尺码 {0} 不在这个分码规则里，这些数量会被删掉。继续吗？
+"Read {0} rows. Check, adjust production quantities if needed, then Save.",已读取 {0} 行。请核对，需要加数就切到「实际生产数」修改，然后保存。
+Pick a size run or paste the customer's table to start.,先选分码规则，或粘贴客人的细数表。
+Delete row,删除这行
+Extra for seconds,补次品加数
+Apply to all cells (round up),全部按比例加（向上取整）
+Reset to customer quantity,恢复为客人订单数
+Or type the production quantity in any cell.,也可以直接在格子里改实际生产数。
++ Add row,+ 加一行
+Customer {0},客人数 {0}
+"Production order quantity {0}, customer breakdown {1} ({2}).",生产单总件数 {0}，客人细数合计 {1}（{2}）。
+"Production quantity {0} (extra {1}, {2}%).",实际生产 {0}（加数 {1}，{2}%）。
+Size {0} is not in the selected size run.,尺码 {0} 不在所选分码规则里。
+Size run {0} not found.,找不到分码规则 {0}。
+No size run contains sizes {0}. Create the size run first.,没有包含尺码 {0} 的分码规则，请先新建分码规则。
+Sizes {0} are not in size run {1}.,尺码 {0} 不在分码规则 {1} 里。
+Enter a size on every row.,每行都要填尺码。
+Size {0} appears twice.,尺码 {0} 重复了。
+Add at least one size.,至少加一个尺码。
+Add sizes in bulk,批量添加尺码
+Add,添加
+"Separate with spaces, commas or new lines, for example: 6 8 10 12 14 16 18 20 22 24",用空格、逗号或换行分开，例如：6 8 10 12 14 16 18 20 22 24
+Total quantity = customer breakdown total {0} (automatic).,总数量 = 客人细数合计 {0}（自动）。
+"Total quantity {0} (typed), spare pieces {1}.",总数量 {0}（手填），备用件数 {1}。
+The typed total quantity {0} is {1} less than the customer breakdown total {2}.,手填总数量 {0} 比客人细数合计 {2} 少 {1} 件。
+Automatic: customer breakdown total.,自动取客人分PO颜色尺码细数合计。
+No breakdown yet; type the quantity until one is added.,还没有细数，先手动填写，添加细数后自动计算。
+Size chart available,已有尺寸方案
+Clear {0},清除{0}
+Enter a decimal or an inch fraction such as 30 1/16.,请输入小数或英寸分数，如 30 1/16。
+Sample draft restored.,已恢复本件草稿。
+Saving sample draft…,正在保存本件草稿…
+Sample draft autosaved.,本件草稿已自动保存。
+Draft save could not be confirmed.,草稿保存未确认。
+Retry,重试
+The sample draft changed in another window. Reopen the report to continue.,本件草稿已在其他窗口变更，请重新打开报告后继续。
+This sample is no longer open. Reopen the report to continue.,本件已结束，请重新打开报告后继续。
+The draft must match the measurement points.,草稿必须与尺寸项目一致。
+Add Size Chart,添加尺寸表
+Next: Sizes,下一步：录入尺码
+Numbered Measurement Points,尺寸编号和名称
+Add Measurement Point,添加尺寸项目
+Remove Last Point,删除最后一项
+Points copied from size {0}.,已沿用 {0} 码的尺寸项目。
+Sizes,尺码
+Choose a Size,选择尺码
+Added,已添加
+Back to Measurement Points,返回尺寸项目
+Remove This Size,移除此码
+Tolerance ±,公差 ±
+Enter lower and upper tolerances separately,分开录入负公差和正公差
+Save Size Charts,保存尺寸表
+Saved {0} size charts.,已保存 {0} 个码的尺寸表。
+This run has no sizes without a size chart.,此分码方案中的尺码均已有尺寸表。
+Add at least one measurement point and one size.,请至少添加一个尺寸项目和一个尺码。
+Select a different size from the run for each size chart.,请为每张尺寸表选择分码方案中不同的尺码。
+Enter every measurement for size {0}.,请填写 {0} 码的全部尺寸。
+"Size {0}, {1}: {2}",{0} 码，{1}：{2}
+A size chart already exists for size {0}.,{0} 码已存在尺寸表。
+Add Another Size,添加其他尺码
+The template size chart does not belong to this customer and style.,尺寸表模板与此客户和款号不匹配。
+Existing Size Chart,已有尺寸表
+Save Size,保存当前尺码
+Enter Next Size: {0},录入下一个尺码：{0}
+The template size chart changed. Reopen it before adding another size.,模板尺寸表已变更，请重新打开后再添加尺码。
+Major Defects: {0},大疵点：{0}
+Single-Size Measurement,单码度尺
+All-Size Measurement,齐码度尺
+A 12-piece plan can cover between 1 and 12 sizes.,固定抽查 12 件，每个尺码至少 1 件，因此需要 1 到 12 个已设尺寸表的尺码。
+No key measurements for sizes {0}. Clear Key Measurements Only to continue.,{0} 码未设置重点尺寸。请取消勾选「只量重点尺寸」后继续。
+Invalid all-size measurement request.,齐码度尺请求无效。
+Size charts changed. Reopen the all-size plan to continue.,尺寸表已变更，请重新打开齐码度尺方案。
+All sizes: {0} / {1} pieces saved · Size {2} of {3},齐码已保存 {0} / {1} 件 · 第 {2} / {3} 个尺码
+Continue Size {0},继续度尺 {0} 码
+All-size measurement completed.,齐码度尺已完成。
+(Key Measurements),（主要尺寸）
+"Mark key measurements for sizes {0} before starting.",请先为 {0} 码标记主要尺寸，再开始齐码度尺。
+"For each size with at least two pieces, inspect only key measurements on the second piece.",分配到两件或以上的尺码，第 2 件只检查主要尺寸。
+Style Matrix,款号矩阵
+Size Matrix,尺寸矩阵
+Size Matrix Data,尺寸矩阵数据
+Edit Size {0},编辑 {0} 码
+Open Style Size Chart,查看款号尺寸表
+{0} sizes,{0} 个尺码
+Saved {0} sizes in the style chart.,已在款号尺寸表保存 {0} 个尺码。
+Use the size chart editor to edit the matrix.,请通过尺寸表编辑器修改矩阵。
+Use the style size chart to add or edit sizes.,请在款号尺寸表中添加或修改尺码。
+Select a recorded size from the style size chart.,请选择款号尺寸表中已录入的尺码。

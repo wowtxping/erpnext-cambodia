@@ -1,0 +1,160 @@
+{
+  "doctype": "DocType",
+  "name": "Shipping Import Document",
+  "module": "Knitwear Shipping",
+  "engine": "InnoDB",
+  "field_order": [
+    "company",
+    "brand",
+    "customer",
+    "document_id",
+    "document_date",
+    "source_reference",
+    "source_attachment",
+    "evidence",
+    "raw_ocr_draft",
+    "review_status",
+    "reviewed_by",
+    "reviewed_on",
+    "review_notes",
+    "invoice",
+    "declaration_currency",
+    "declaration_amount_known",
+    "declaration_amount",
+    "lines"
+  ],
+  "fields": [
+    {
+      "fieldname": "company",
+      "fieldtype": "Link",
+      "label": "Company",
+      "options": "Company"
+    },
+    {
+      "fieldname": "brand",
+      "fieldtype": "Link",
+      "label": "Brand",
+      "options": "Shipping Brand"
+    },
+    {
+      "fieldname": "customer",
+      "fieldtype": "Link",
+      "label": "Customer",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "document_id",
+      "fieldtype": "Data",
+      "label": "Document Id"
+    },
+    {
+      "fieldname": "document_date",
+      "fieldtype": "Date",
+      "label": "Document Date"
+    },
+    {
+      "fieldname": "source_reference",
+      "fieldtype": "Data",
+      "label": "Source Reference"
+    },
+    {
+      "fieldname": "source_attachment",
+      "fieldtype": "Attach",
+      "label": "Source Attachment"
+    },
+    {
+      "fieldname": "evidence",
+      "fieldtype": "Attach",
+      "label": "Evidence"
+    },
+    {
+      "fieldname": "raw_ocr_draft",
+      "fieldtype": "Long Text",
+      "label": "Raw Ocr Draft"
+    },
+    {
+      "fieldname": "review_status",
+      "fieldtype": "Select",
+      "label": "Review Status",
+      "options": "\nPending Review\nReviewed\nNeeds Clarification"
+    },
+    {
+      "fieldname": "reviewed_by",
+      "fieldtype": "Link",
+      "label": "Reviewed By",
+      "options": "User"
+    },
+    {
+      "fieldname": "reviewed_on",
+      "fieldtype": "Datetime",
+      "label": "Reviewed On"
+    },
+    {
+      "fieldname": "review_notes",
+      "fieldtype": "Small Text",
+      "label": "Review Notes"
+    },
+    {
+      "fieldname": "invoice",
+      "fieldtype": "Link",
+      "label": "Commercial Invoice (explicit reference)",
+      "options": "Shipping Import Invoice",
+      "description": "Manually recorded reference; no automatic matching. One invoice per declaration is supported."
+    },
+    {
+      "fieldname": "declaration_currency",
+      "fieldtype": "Link",
+      "label": "Declaration Currency",
+      "options": "Currency"
+    },
+    {
+      "fieldname": "declaration_amount_known",
+      "fieldtype": "Check",
+      "label": "Declaration Amount Known",
+      "description": "Unchecked means unknown, including when the amount displays zero."
+    },
+    {
+      "fieldname": "declaration_amount",
+      "fieldtype": "Currency",
+      "label": "Customs Declaration Amount",
+      "options": "declaration_currency"
+    },
+    {
+      "fieldname": "lines",
+      "fieldtype": "Table",
+      "label": "Lines",
+      "options": "Shipping Import Line"
+    }
+  ],
+  "istable": 0,
+  "is_submittable": 1,
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "Shipping User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    },
+    {
+      "role": "Shipping Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "autoname": "hash",
+  "naming_rule": "Random"
+}

@@ -1,0 +1,136 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:defect_code",
+ "creation": "2026-11-25 11:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "defect_code",
+  "defect_name_zh",
+  "defect_name_en",
+  "defect_name_km",
+  "col_break_1",
+  "category",
+  "applicable_category",
+  "sort_order",
+  "is_active"
+ ],
+ "fields": [
+  {
+   "fieldname": "defect_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "疵点编码",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "defect_name_zh",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "疵点名称(中文)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "defect_name_en",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Defect Name (EN)"
+  },
+  {
+   "fieldname": "defect_name_km",
+   "fieldtype": "Data",
+   "label": "Defect Name (KM)"
+  },
+  {
+   "fieldname": "col_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Major",
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "疵点等级",
+   "options": "Critical\nMajor\nMinor",
+   "reqd": 1
+  },
+  {
+   "default": "全部",
+   "fieldname": "applicable_category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "适用辅料分类",
+   "options": "全部\n唛类\n吊牌与标贴\n五金与辅料\n包装辅料\n其他"
+  },
+  {
+   "default": "100",
+   "fieldname": "sort_order",
+   "fieldtype": "Int",
+   "label": "排序"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "启用"
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-30 13:45:00.000000",
+ "modified_by": "Administrator",
+ "module": "Accessories Management",
+ "name": "Accessory Defect",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "Accessories Warehouse Supervisor",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Accessories QC",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Accessories QA",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Accessories Workshop User"
+  },
+  {
+   "read": 1,
+   "role": "Accessories Viewer"
+  }
+ ],
+ "search_fields": "defect_name_zh,defect_name_en,defect_name_km,category",
+ "sort_field": "sort_order",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "defect_name_zh",
+ "track_changes": 1
+}

@@ -1,0 +1,9 @@
+[pre_model_sync]
+
+[post_model_sync]
+accessories_management.patches.v1_0.backfill_default_type_policies
+accessories_management.patches.v1_0.enable_optional_size_split_for_labels
+accessories_management.patches.v1_0.sync_factory_shelf_locations
+accessories_management.patches.v1_0.enable_shared_for_labels
+accessories_management.patches.v1_0.issue_deduct_at_dispatch
+accessories_management.patches.v1_0.enable_shared_for_labels #2026-12-04 add 纽扣

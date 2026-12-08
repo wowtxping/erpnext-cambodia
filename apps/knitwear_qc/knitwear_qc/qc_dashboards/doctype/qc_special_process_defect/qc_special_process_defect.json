@@ -1,0 +1,101 @@
+{
+ "doctype": "DocType",
+ "name": "QC Special Process Defect",
+ "module": "QC Dashboards",
+ "engine": "InnoDB",
+ "creation": "2026-12-06 00:00:00.000000",
+ "modified": "2026-12-06 00:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "field_order": [
+  "defect",
+  "category",
+  "garment_no",
+  "qty",
+  "defect_qty",
+  "special_process",
+  "location",
+  "is_child",
+  "photo",
+  "remark"
+ ],
+ "istable": 1,
+ "editable_grid": 1,
+ "fields": [
+  {
+   "fieldname": "defect",
+   "fieldtype": "Link",
+   "label": "疵点 Defect",
+   "options": "QC Defect",
+   "reqd": 1,
+   "in_list_view": 1,
+   "columns": 3
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "等级 Grade",
+   "options": "\nMajor\nMinor\nCritical",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "garment_no",
+   "fieldtype": "Int",
+   "label": "疵品 No. Garment No.",
+   "in_list_view": 1,
+   "columns": 1,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Int",
+   "label": "数量 Qty",
+   "default": "1",
+   "columns": 1,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "defect_qty",
+   "fieldtype": "Int",
+   "label": "疵点数 Defect Qty",
+   "default": "1",
+   "in_list_view": 1,
+   "columns": 1,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "special_process",
+   "fieldtype": "Data",
+   "label": "特殊工序 Special Process",
+   "in_list_view": 1,
+   "columns": 2,
+   "length": 140
+  },
+  {
+   "fieldname": "location",
+   "fieldtype": "Select",
+   "label": "部位 Location",
+   "options": "\n前片\n后片\n左袖\n右袖\n领\n下摆\n门襟\n口袋\n整件\n包装\n其他",
+   "columns": 2
+  },
+  {
+   "fieldname": "is_child",
+   "fieldtype": "Check",
+   "label": "子行 Sub row",
+   "hidden": 1,
+   "default": "0"
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "照片 Photo"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "说明 Remark"
+  }
+ ],
+ "permissions": []
+}

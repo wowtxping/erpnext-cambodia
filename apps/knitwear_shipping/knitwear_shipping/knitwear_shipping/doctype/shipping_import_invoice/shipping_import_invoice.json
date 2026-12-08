@@ -1,0 +1,145 @@
+{
+  "doctype": "DocType",
+  "module": "Knitwear Shipping",
+  "engine": "InnoDB",
+  "istable": 0,
+  "is_submittable": 1,
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "Shipping User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    },
+    {
+      "role": "Shipping Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "autoname": "hash",
+  "naming_rule": "Random",
+  "name": "Shipping Import Invoice",
+  "field_order": [
+    "company",
+    "brand",
+    "customer",
+    "invoice_number",
+    "invoice_date",
+    "currency",
+    "commercial_total_known",
+    "commercial_total",
+    "source_reference",
+    "source_attachment",
+    "evidence",
+    "raw_ocr_draft",
+    "review_status",
+    "reviewed_by",
+    "reviewed_on",
+    "review_notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "company",
+      "fieldtype": "Link",
+      "label": "Company",
+      "options": "Company"
+    },
+    {
+      "fieldname": "brand",
+      "fieldtype": "Link",
+      "label": "Brand",
+      "options": "Shipping Brand"
+    },
+    {
+      "fieldname": "customer",
+      "fieldtype": "Link",
+      "label": "Customer",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "invoice_number",
+      "fieldtype": "Data",
+      "label": "Invoice Number"
+    },
+    {
+      "fieldname": "invoice_date",
+      "fieldtype": "Date",
+      "label": "Invoice Date"
+    },
+    {
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "label": "Invoice Currency",
+      "options": "Currency"
+    },
+    {
+      "fieldname": "commercial_total_known",
+      "fieldtype": "Check",
+      "label": "Commercial Total Known",
+      "description": "Unchecked means unknown, including when the amount displays zero."
+    },
+    {
+      "fieldname": "commercial_total",
+      "fieldtype": "Currency",
+      "label": "Commercial Invoice Total",
+      "options": "currency"
+    },
+    {
+      "fieldname": "source_reference",
+      "fieldtype": "Data",
+      "label": "Source Reference"
+    },
+    {
+      "fieldname": "source_attachment",
+      "fieldtype": "Attach",
+      "label": "Source Attachment"
+    },
+    {
+      "fieldname": "evidence",
+      "fieldtype": "Attach",
+      "label": "Evidence"
+    },
+    {
+      "fieldname": "raw_ocr_draft",
+      "fieldtype": "Long Text",
+      "label": "Raw Ocr Draft"
+    },
+    {
+      "fieldname": "review_status",
+      "fieldtype": "Select",
+      "label": "Review Status",
+      "options": "\nPending Review\nReviewed\nNeeds Clarification"
+    },
+    {
+      "fieldname": "reviewed_by",
+      "fieldtype": "Link",
+      "label": "Reviewed By",
+      "options": "User"
+    },
+    {
+      "fieldname": "reviewed_on",
+      "fieldtype": "Datetime",
+      "label": "Reviewed On"
+    },
+    {
+      "fieldname": "review_notes",
+      "fieldtype": "Small Text",
+      "label": "Review Notes"
+    }
+  ]
+}

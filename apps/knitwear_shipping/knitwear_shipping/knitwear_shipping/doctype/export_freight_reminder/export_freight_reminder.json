@@ -1,0 +1,51 @@
+{
+  "doctype": "DocType",
+  "name": "Export Freight Reminder",
+  "module": "Knitwear Shipping",
+  "engine": "InnoDB",
+  "autoname": "hash",
+  "editable_grid": 0,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "field_order": [
+    "dispatch",
+    "reminder_kind",
+    "recipient"
+  ],
+  "fields": [
+    {
+      "fieldname": "dispatch",
+      "fieldtype": "Link",
+      "label": "派车单",
+      "options": "Export Truck Dispatch",
+      "reqd": 1,
+      "read_only": 1,
+      "in_list_view": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "reminder_kind",
+      "fieldtype": "Select",
+      "label": "提醒类型",
+      "options": "\nInvoice\nPayment",
+      "reqd": 1,
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "recipient",
+      "fieldtype": "Link",
+      "label": "收件用户",
+      "options": "User",
+      "reqd": 1,
+      "read_only": 1,
+      "in_list_view": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

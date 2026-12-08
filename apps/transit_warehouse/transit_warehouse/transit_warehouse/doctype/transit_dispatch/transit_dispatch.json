@@ -1,0 +1,266 @@
+{
+ "actions": [],
+ "autoname": "WF-.YY.MM.DD.-.###",
+ "creation": "2026-12-04 08:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "production_order",
+  "style_no",
+  "customer",
+  "column_break_head",
+  "stage",
+  "work_group",
+  "work_process",
+  "dispatch_time",
+  "shipment",
+  "sign_status",
+  "source_dispatch",
+  "from_group",
+  "section_qty",
+  "qty",
+  "received_qty",
+  "transferred_qty",
+  "column_break_qty",
+  "owed_qty",
+  "receive_status",
+  "last_receipt_time",
+  "section_items",
+  "colors",
+  "items",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "生产单",
+   "options": "Production Order",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "款号",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Data",
+   "label": "客户",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_head",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "stage",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "区域",
+   "options": "织机\n缝盘\n后整",
+   "reqd": 1
+  },
+  {
+   "fieldname": "work_group",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "组别",
+   "reqd": 1
+  },
+  {
+   "fieldname": "work_process",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "工序",
+   "options": "Transit Process",
+   "reqd": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "dispatch_time",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "发出时间",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "shipment",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "发货单（每车）",
+   "no_copy": 1,
+   "options": "Transit Shipment",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sign_status",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "签收状态",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_dispatch",
+   "fieldtype": "Link",
+   "options": "Transit Dispatch",
+   "label": "转自外发单",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "from_group",
+   "fieldtype": "Data",
+   "label": "转自组别",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_qty",
+   "fieldtype": "Section Break",
+   "label": "数量"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "外发数量",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "received_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "已收回",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "transferred_qty",
+   "fieldtype": "Int",
+   "label": "转给别的组别",
+   "read_only": 1,
+   "description": "欠数 = 外发数量 − 已收回 − 转给别的组别"
+  },
+  {
+   "fieldname": "column_break_qty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "owed_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "欠数",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "default": "未收回",
+   "fieldname": "receive_status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "收回状态",
+   "no_copy": 1,
+   "options": "未收回\n部分收回\n已收齐\n已全部转出",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_receipt_time",
+   "fieldtype": "Datetime",
+   "label": "最近收货时间",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_items",
+   "fieldtype": "Section Break",
+   "label": "分PO分色分码细数（可不填）"
+  },
+  {
+   "fieldname": "colors",
+   "fieldtype": "Table",
+   "label": "分颜色（包数 / 件数）",
+   "options": "Transit Color Line"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "外发细数",
+   "options": "Transit Dispatch Item"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "备注"
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Transit Warehouse",
+ "name": "Transit Dispatch",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Transit Warehouse Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Transit Warehouse User",
+   "write": 0
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing Manager"
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "style_no,work_group,work_process",
+ "sort_field": "dispatch_time",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "style_no",
+ "track_changes": 1
+}

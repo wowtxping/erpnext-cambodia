@@ -1,0 +1,193 @@
+{
+  "doctype": "DocType",
+  "name": "Shipping Permit Usage",
+  "module": "Knitwear Shipping",
+  "engine": "InnoDB",
+  "field_order": [
+    "company",
+    "permit_type",
+    "permit",
+    "usage_scope",
+    "permit_line_reference",
+    "brand",
+    "import_document",
+    "export_document",
+    "source_line_reference",
+    "quantity",
+    "uom",
+    "net_weight",
+    "net_weight_uom",
+    "amount",
+    "currency",
+    "review_status",
+    "reviewed_by",
+    "reviewed_on",
+    "evidence",
+    "source_reference",
+    "source_attachment",
+    "reversal_of",
+    "reversal_reason"
+  ],
+  "fields": [
+    {
+      "fieldname": "company",
+      "fieldtype": "Link",
+      "label": "Company",
+      "options": "Company"
+    },
+    {
+      "fieldname": "permit_type",
+      "fieldtype": "Select",
+      "label": "Permit Type",
+      "options": "\nCDC Permit\nOPA Permit"
+    },
+    {
+      "fieldname": "permit",
+      "fieldtype": "Dynamic Link",
+      "label": "Permit",
+      "options": "permit_type"
+    },
+    {
+      "fieldname": "usage_scope",
+      "fieldtype": "Select",
+      "label": "Usage Scope",
+      "options": "\nCDC Import\nOPA Import\nOPA Export"
+    },
+    {
+      "fieldname": "permit_line_reference",
+      "fieldtype": "Data",
+      "label": "Permit Line Reference"
+    },
+    {
+      "fieldname": "brand",
+      "fieldtype": "Link",
+      "label": "Brand",
+      "options": "Shipping Brand"
+    },
+    {
+      "fieldname": "import_document",
+      "fieldtype": "Link",
+      "label": "Import Document",
+      "options": "Shipping Import Document"
+    },
+    {
+      "fieldname": "export_document",
+      "fieldtype": "Link",
+      "label": "Export Document",
+      "options": "Shipping Export Document"
+    },
+    {
+      "fieldname": "source_line_reference",
+      "fieldtype": "Data",
+      "label": "Source Line Reference"
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Float",
+      "label": "Quantity"
+    },
+    {
+      "fieldname": "uom",
+      "fieldtype": "Link",
+      "label": "Uom",
+      "options": "UOM"
+    },
+    {
+      "fieldname": "net_weight",
+      "fieldtype": "Float",
+      "label": "Net Weight"
+    },
+    {
+      "fieldname": "net_weight_uom",
+      "fieldtype": "Link",
+      "label": "Net Weight Uom",
+      "options": "UOM"
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "options": "currency"
+    },
+    {
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "label": "Currency",
+      "options": "Currency"
+    },
+    {
+      "fieldname": "review_status",
+      "fieldtype": "Select",
+      "label": "Review Status",
+      "options": "\nPending Review\nReviewed\nNeeds Clarification"
+    },
+    {
+      "fieldname": "reviewed_by",
+      "fieldtype": "Link",
+      "label": "Reviewed By",
+      "options": "User"
+    },
+    {
+      "fieldname": "reviewed_on",
+      "fieldtype": "Datetime",
+      "label": "Reviewed On"
+    },
+    {
+      "fieldname": "evidence",
+      "fieldtype": "Attach",
+      "label": "Evidence"
+    },
+    {
+      "fieldname": "source_reference",
+      "fieldtype": "Data",
+      "label": "Source Reference"
+    },
+    {
+      "fieldname": "source_attachment",
+      "fieldtype": "Attach",
+      "label": "Source Attachment"
+    },
+    {
+      "fieldname": "reversal_of",
+      "fieldtype": "Link",
+      "label": "Reversal Of",
+      "options": "Shipping Permit Usage"
+    },
+    {
+      "fieldname": "reversal_reason",
+      "fieldtype": "Small Text",
+      "label": "Reversal Reason"
+    }
+  ],
+  "istable": 0,
+  "is_submittable": 1,
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "Shipping User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    },
+    {
+      "role": "Shipping Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "autoname": "hash",
+  "naming_rule": "Random"
+}

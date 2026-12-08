@@ -1,0 +1,216 @@
+<style>
+@page {
+	size: A4 portrait;
+	margin: 8mm;
+}
+.atc-sheet {
+	font-family: "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+	color: #111827;
+	font-size: 11px;
+	line-height: 1.35;
+}
+.atc-head {
+	border: 1.5px solid #1e293b;
+	border-radius: 4px;
+	padding: 8px 10px;
+	margin-bottom: 8px;
+}
+.atc-title-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-bottom: 1px solid #cbd5e1;
+	padding-bottom: 5px;
+	margin-bottom: 6px;
+}
+.atc-title {
+	font-size: 16px;
+	font-weight: 800;
+	letter-spacing: 0.5px;
+}
+.atc-docno {
+	font-size: 11px;
+	color: #334155;
+	font-weight: 700;
+}
+.atc-meta-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 10.5px;
+}
+.atc-meta-table td {
+	padding: 2px 6px 2px 0;
+}
+.atc-meta-lbl {
+	color: #475569;
+	font-weight: 700;
+}
+.atc-grid {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 6px;
+	margin: 0 -6px;
+}
+.atc-cell {
+	width: 33.33%;
+	vertical-align: top;
+	border: 1px solid #94a3b8;
+	border-radius: 4px;
+	padding: 6px;
+	background: #ffffff;
+}
+.atc-photo-box {
+	width: 100%;
+	height: 122px;
+	border: 1px solid #e2e8f0;
+	background: #f8fafc;
+	text-align: center;
+	overflow: hidden;
+	margin-bottom: 5px;
+}
+.atc-photo-box img {
+	max-width: 100%;
+	max-height: 120px;
+	object-fit: contain;
+}
+.atc-no-photo {
+	line-height: 120px;
+	color: #94a3b8;
+	font-size: 10px;
+}
+.atc-item-title {
+	font-size: 12px;
+	font-weight: 800;
+	color: #0f172a;
+	margin-bottom: 2px;
+}
+.atc-item-sub {
+	font-size: 10px;
+	color: #334155;
+	margin-bottom: 2px;
+}
+.atc-badge {
+	display: inline-block;
+	padding: 1px 5px;
+	border-radius: 3px;
+	font-size: 9.5px;
+	font-weight: 700;
+	border: 1px solid #cbd5e1;
+	background: #f1f5f9;
+}
+.atc-sign-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 8px;
+}
+.atc-sign-table td {
+	width: 50%;
+	border: 1px solid #94a3b8;
+	padding: 6px 8px;
+	vertical-align: top;
+}
+.atc-sign-title {
+	font-weight: 700;
+	font-size: 11px;
+	color: #1e293b;
+	margin-bottom: 4px;
+}
+.atc-sign-img {
+	height: 54px;
+	border-bottom: 1px dashed #cbd5e1;
+	margin-bottom: 4px;
+	text-align: center;
+}
+.atc-sign-img img {
+	max-height: 52px;
+	max-width: 150px;
+	object-fit: contain;
+}
+.atc-sign-meta {
+	font-size: 9.5px;
+	color: #475569;
+}
+</style>
+
+{% set items = doc.items or [] %}
+<div class="atc-sheet">
+	<div class="atc-head">
+		<div class="atc-title-row">
+			<div class="atc-title">辅料确认卡 / ACCESSORY TRIM CARD</div>
+			<div class="atc-docno">{{ doc.name | e }} · 版本 V{{ doc.card_version or 1 }} · 状态：{{ (doc.card_status or "草稿") | e }}</div>
+		</div>
+		<table class="atc-meta-table">
+			<tr>
+				<td><span class="atc-meta-lbl">生产单：</span>{{ (doc.production_order or "-") | e }}</td>
+				<td><span class="atc-meta-lbl">客款号：</span>{{ (doc.style_no or "-") | e }}</td>
+				<td><span class="atc-meta-lbl">客户：</span>{{ (doc.customer or "-") | e }}</td>
+				<td><span class="atc-meta-lbl">款号数：</span>{{ (doc.order_qty or 0) | e }} 件</td>
+			</tr>
+			<tr>
+				<td><span class="atc-meta-lbl">工厂：</span>{{ (doc.factory or "-") | e }}</td>
+				<td><span class="atc-meta-lbl">工序：</span>{{ (doc.route_process or "-") | e }}</td>
+				<td><span class="atc-meta-lbl">走货期：</span>{{ (doc.delivery_date or "-") | e }}</td>
+				<td><span class="atc-meta-lbl">辅料项数：</span>{{ items | length }} 项</td>
+			</tr>
+		</table>
+	</div>
+
+	<table class="atc-grid">
+		{% for row in items %}
+			{% if loop.index0 % 3 == 0 %}<tr>{% endif %}
+			<td class="atc-cell">
+				<div class="atc-photo-box">
+					{% set img_src = (img_map.get(row.photo) if (img_map and row.photo) else "") %}
+					{% if img_src %}
+						<img src="{{ img_src | e }}" alt="{{ (row.accessory_type or "") | e }}">
+					{% else %}
+						<div class="atc-no-photo">暂无照片</div>
+					{% endif %}
+				</div>
+				<div class="atc-item-title">{{ loop.index }}. {{ (row.accessory_type or "-") | e }}</div>
+				<div class="atc-item-sub">规格：{{ (row.spec_note or "标准") | e }}</div>
+				<div class="atc-item-sub"><strong>实收数量：{{ (row.received_qty or 0) | e }} {{ (row.uom or "PCS") | e }}</strong></div>
+				<div class="atc-item-sub">
+					<span class="atc-badge">质检：{{ (row.qc_status or "待检验") | e }}</span>
+				</div>
+			</td>
+			{% if loop.last %}
+				{% set rem = (3 - (loop.index % 3)) % 3 %}
+				{% for _pad in range(rem) %}
+					<td class="atc-cell" style="border-color:transparent;"></td>
+				{% endfor %}
+				</tr>
+			{% elif loop.index % 3 == 0 %}
+				</tr>
+			{% endif %}
+		{% endfor %}
+	</table>
+
+	<table class="atc-sign-table">
+		<tr>
+			<td>
+				<div class="atc-sign-title">辅料仓主管签字提交 / Warehouse Supervisor</div>
+				<div class="atc-sign-img">
+					{% set sup_src = (img_map.get(doc.supervisor_signature) if (img_map and doc.supervisor_signature) else "") %}
+					{% if sup_src %}<img src="{{ sup_src | e }}" alt="Supervisor Signature">{% endif %}
+				</div>
+				<div class="atc-sign-meta">
+					签名人：{{ (doc.supervisor_signed_by_name or "-") | e }} &nbsp;|&nbsp;
+					时间：{{ (doc.supervisor_signed_on or "-") | e }}
+				</div>
+			</td>
+			<td>
+				<div class="atc-sign-title">QA 核对签字确认 / QA Confirmation</div>
+				<div class="atc-sign-img">
+					{% set qa_src = (img_map.get(doc.qa_signature) if (img_map and doc.qa_signature) else "") %}
+					{% if qa_src %}<img src="{{ qa_src | e }}" alt="QA Signature">{% endif %}
+				</div>
+				<div class="atc-sign-meta">
+					签名人：{{ (doc.qa_signed_by_name or "-") | e }} &nbsp;|&nbsp;
+					时间：{{ (doc.qa_signed_on or "-") | e }}
+					{% if doc.qa_remarks %}<br>备注：{{ doc.qa_remarks | e }}{% endif %}
+				</div>
+			</td>
+		</tr>
+	</table>
+</div>

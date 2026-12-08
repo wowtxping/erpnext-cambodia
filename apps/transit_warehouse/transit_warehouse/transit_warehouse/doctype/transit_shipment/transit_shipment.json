@@ -1,0 +1,365 @@
+{
+ "actions": [],
+ "autoname": "FH-.YY.MM.DD.-.###",
+ "creation": "2026-12-04 08:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "stage",
+  "work_group",
+  "is_transfer",
+  "from_group",
+  "from_factory",
+  "dispatch_time",
+  "column_break_head",
+  "shipment_status",
+  "total_qty",
+  "section_items",
+  "items",
+  "package_count",
+  "column_break_pack",
+  "plate_no",
+  "section_photos",
+  "photo_1",
+  "column_break_photos",
+  "photo_2",
+  "section_remarks",
+  "remarks",
+  "section_send",
+  "sender_name",
+  "shipped_at",
+  "column_break_send",
+  "sender_signature",
+  "section_recv",
+  "factory",
+  "receiver_name",
+  "received_at",
+  "sign_method",
+  "received_by",
+  "sign_expires",
+  "column_break_recv",
+  "receiver_signature",
+  "sign_token_hash",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "stage",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "类别",
+   "options": "织机\n缝盘\n后整",
+   "reqd": 1
+  },
+  {
+   "fieldname": "work_group",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "组别",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_transfer",
+   "fieldtype": "Check",
+   "label": "组别转发",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "depends_on": "is_transfer",
+   "fieldname": "from_group",
+   "fieldtype": "Data",
+   "label": "转自组别",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_transfer",
+   "fieldname": "from_factory",
+   "fieldtype": "Link",
+   "options": "Transit Factory",
+   "label": "转出分厂",
+   "read_only": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "dispatch_time",
+   "fieldtype": "Datetime",
+   "label": "发出时间",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_head",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "草稿",
+   "fieldname": "shipment_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "状态",
+   "no_copy": 1,
+   "options": "草稿\n在途\n已签收\n已取消",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "外发合计",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_items",
+   "fieldtype": "Section Break",
+   "label": "外发列表"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "外发列表",
+   "options": "Transit Shipment Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "package_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "包数",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_pack",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "plate_no",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "车牌号"
+  },
+  {
+   "fieldname": "section_photos",
+   "fieldtype": "Section Break",
+   "label": "照片（最多两张，可不填）"
+  },
+  {
+   "fieldname": "photo_1",
+   "fieldtype": "Attach Image",
+   "label": "照片 1"
+  },
+  {
+   "fieldname": "column_break_photos",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "photo_2",
+   "fieldtype": "Attach Image",
+   "label": "照片 2"
+  },
+  {
+   "fieldname": "section_remarks",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "备注"
+  },
+  {
+   "fieldname": "section_send",
+   "fieldtype": "Section Break",
+   "label": "发货签名"
+  },
+  {
+   "fieldname": "sender_name",
+   "fieldtype": "Data",
+   "label": "发货人",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipped_at",
+   "fieldtype": "Datetime",
+   "label": "确认发货时间",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_send",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sender_signature",
+   "fieldtype": "Signature",
+   "label": "发货人签名",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_recv",
+   "fieldtype": "Section Break",
+   "label": "收货人签收"
+  },
+  {
+   "allow_on_submit": 1,
+   "description": "按组别自动带出，分厂收货员只能签自己分厂的发货单",
+   "fieldname": "factory",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "分厂",
+   "no_copy": 1,
+   "options": "Transit Factory",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "receiver_name",
+   "fieldtype": "Data",
+   "label": "签收人",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "received_at",
+   "fieldtype": "Datetime",
+   "label": "签收时间",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "sign_method",
+   "fieldtype": "Data",
+   "label": "签收方式",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "received_by",
+   "fieldtype": "Link",
+   "label": "签收账号",
+   "no_copy": 1,
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "sign_expires",
+   "fieldtype": "Datetime",
+   "hidden": 1,
+   "label": "签收链接有效期至（已停用）",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_recv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "receiver_signature",
+   "fieldtype": "Signature",
+   "label": "签收人签名",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "sign_token_hash",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "签收令牌摘要",
+   "no_copy": 1,
+   "print_hide": 1,
+   "read_only": 1,
+   "report_hide": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Transit Shipment",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-07 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Transit Warehouse",
+ "name": "Transit Shipment",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Transit Warehouse Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Transit Warehouse User",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing Manager"
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "role": "Transit Factory Receiver"
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "stage,work_group,shipment_status",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "work_group",
+ "track_changes": 1
+}

@@ -1,0 +1,33 @@
+<resources>
+    <string name="retry">Try again</string>
+    <string name="connection_error">Couldn’t open Knitwear ERP. Check your connection and try again.</string>
+    <string name="webview_error">Android System WebView is unavailable. Update it and reopen Knitwear ERP.</string>
+    <string name="unsafe_link">This link can’t be opened in Knitwear ERP.</string>
+    <string name="external_link_title">Open in browser?</string>
+    <string name="external_link_message">This link goes to %1$s.</string>
+    <string name="open_browser">Open browser</string>
+    <string name="cancel">Cancel</string>
+    <string name="no_file_picker">No compatible file picker was found.</string>
+    <string name="download_failed">Couldn’t save this attachment. Check your session and try again.</string>
+    <string name="download_saved">Attachment saved.</string>
+    <string name="download_busy">An attachment is already being saved.</string>
+    <string name="download_name">ERP attachment</string>
+    <string name="servers">Servers</string>
+    <string name="add_server">Add server</string>
+    <string name="connect_server">Connect</string>
+    <string name="invalid_server">Enter an HTTPS server address, such as https://erp.example.com.</string>
+    <string name="server_profiles_unavailable">Update Android System WebView to use a custom server.</string>
+    <string name="camera_server_prompt">Allow %1$s to use the camera?</string>
+    <string name="pdf_failed">Couldn’t download the PDF. Open the report preview and use Print to save a copy.</string>
+    <string name="print_failed">Android couldn’t start printing.</string>
+    <string name="print_preview_unavailable">Couldn’t read the current report preview. Open the report again and retry.</string>
+    <string name="print_busy">A print job is already open.</string>
+    <string name="version_label" translatable="false">v%1$s</string>
+    <string name="release_heading" translatable="false">v%1$s · %2$s</string>
+    <string name="version_content_description">Version %1$s, release notes</string>
+    <string name="release_notes">Release notes</string>
+    <string name="release_1_1_4">New snow crystal icon and simpler server and version controls on sign-in.</string>
+    <string name="release_1_1_3">Export PDFs from the report already displayed on screen.</string>
+    <string name="release_1_1_5">Temporarily disabled screenshot and screen recording restrictions.</string>
+    <string name="release_1_1_6">Image uploads now open the photo gallery by default instead of Downloads.</string>
+</resources>

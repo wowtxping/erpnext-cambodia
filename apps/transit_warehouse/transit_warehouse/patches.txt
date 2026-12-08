@@ -1,0 +1,8 @@
+[pre_model_sync]
+
+[post_model_sync]
+transit_warehouse.patches.v1_3.compact_shipment_signatures
+transit_warehouse.patches.v1_3.revoke_sign_links
+transit_warehouse.patches.v1_3.compact_signatures_v2
+transit_warehouse.patches.v1_3.finishing_processes_v2
+transit_warehouse.patches.v1_3.linking_processes_v1

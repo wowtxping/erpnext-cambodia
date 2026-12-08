@@ -1,0 +1,52 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:location_code",
+ "creation": "2026-11-26 18:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "location_code",
+  "zone",
+  "rack",
+  "shelf_level",
+  "col_break_1",
+  "row_index",
+  "col_index",
+  "display_label",
+  "capacity_note",
+  "is_active"
+ ],
+ "fields": [
+  {"fieldname": "location_code", "fieldtype": "Data", "in_list_view": 1, "label": "货架编号", "reqd": 1, "unique": 1},
+  {"fieldname": "zone", "fieldtype": "Data", "in_list_view": 1, "in_standard_filter": 1, "label": "区域", "reqd": 1},
+  {"fieldname": "rack", "fieldtype": "Data", "in_list_view": 1, "label": "排/货架号"},
+  {"fieldname": "shelf_level", "fieldtype": "Data", "in_list_view": 1, "label": "层/格位"},
+  {"fieldname": "col_break_1", "fieldtype": "Column Break"},
+  {"default": "1", "fieldname": "row_index", "fieldtype": "Int", "in_list_view": 1, "label": "2D行坐标"},
+  {"default": "1", "fieldname": "col_index", "fieldtype": "Int", "in_list_view": 1, "label": "2D列坐标"},
+  {"fieldname": "display_label", "fieldtype": "Data", "label": "显示标签"},
+  {"fieldname": "capacity_note", "fieldtype": "Data", "label": "容量/说明"},
+  {"default": "1", "fieldname": "is_active", "fieldtype": "Check", "in_list_view": 1, "label": "启用"}
+ ],
+ "links": [],
+ "modified": "2026-11-26 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Yarn Management",
+ "name": "Yarn Shelf Location",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 1, "export": 1, "read": 1, "report": 1, "role": "Yarn Warehouse Supervisor", "write": 1},
+  {"read": 1, "role": "Yarn QC"},
+  {"read": 1, "role": "Yarn QA"},
+  {"read": 1, "role": "Yarn Workshop User"},
+  {"read": 1, "role": "Yarn Viewer"}
+ ],
+ "search_fields": "zone,rack,display_label",
+ "sort_field": "location_code",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1
+}

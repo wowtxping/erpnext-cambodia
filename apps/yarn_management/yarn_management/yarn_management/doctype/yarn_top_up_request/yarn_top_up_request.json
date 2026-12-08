@@ -1,0 +1,330 @@
+{
+ "actions": [],
+ "autoname": "YBS-.YYYY.-.#####",
+ "creation": "2026-12-06 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "yarn_issue",
+  "production_order",
+  "style_no",
+  "customer",
+  "col_break_1",
+  "work_group",
+  "issue_date",
+  "request_date",
+  "topup_status",
+  "total_topup_weight_kg",
+  "reason",
+  "panel_section",
+  "topup_panel_html",
+  "items_section",
+  "items",
+  "sign_section",
+  "requester_signature",
+  "requester_signed_by",
+  "requester_name",
+  "requester_signed_on",
+  "col_break_2",
+  "manager_signature",
+  "manager_signed_by",
+  "manager_name",
+  "manager_signed_on",
+  "col_break_3",
+  "receiver_signature",
+  "receiver_signed_by",
+  "receiver_name",
+  "receiver_signed_on",
+  "cancel_section",
+  "cancelled_by",
+  "cancel_reason"
+ ],
+ "fields": [
+  {
+   "fieldname": "yarn_issue",
+   "fieldtype": "Link",
+   "label": "纱线出库单",
+   "options": "Yarn Issue",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "label": "生产单 / 款号",
+   "options": "Production Order",
+   "read_only": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "label": "客款号",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "客户",
+   "options": "Customer",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "col_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "work_group",
+   "fieldtype": "Data",
+   "label": "领纱组别",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "issue_date",
+   "fieldtype": "Date",
+   "label": "原出库日期",
+   "read_only": 1
+  },
+  {
+   "fieldname": "request_date",
+   "fieldtype": "Date",
+   "label": "申请日期",
+   "default": "Today",
+   "reqd": 1
+  },
+  {
+   "fieldname": "topup_status",
+   "fieldtype": "Select",
+   "label": "补纱状态",
+   "options": "草稿\n待生产经理签字\n在途\n已签收\n已取消",
+   "default": "草稿",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "total_topup_weight_kg",
+   "fieldtype": "Float",
+   "label": "补纱总重量(KG)",
+   "precision": "2",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Small Text",
+   "label": "补纱原因"
+  },
+  {
+   "fieldname": "panel_section",
+   "fieldtype": "Section Break",
+   "label": "补纱申请面板"
+  },
+  {
+   "fieldname": "topup_panel_html",
+   "fieldtype": "HTML",
+   "label": "补纱交互面板"
+  },
+  {
+   "fieldname": "items_section",
+   "fieldtype": "Section Break",
+   "label": "补纱明细",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "补纱明细",
+   "options": "Yarn Top-up Request Item"
+  },
+  {
+   "fieldname": "sign_section",
+   "fieldtype": "Section Break",
+   "label": "签字记录",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "requester_signature",
+   "fieldtype": "Attach Image",
+   "label": "业务跟单签名",
+   "read_only": 1
+  },
+  {
+   "fieldname": "requester_signed_by",
+   "fieldtype": "Link",
+   "label": "业务跟单账号",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "requester_name",
+   "fieldtype": "Data",
+   "label": "业务跟单",
+   "read_only": 1
+  },
+  {
+   "fieldname": "requester_signed_on",
+   "fieldtype": "Datetime",
+   "label": "申请签字时间",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "manager_signature",
+   "fieldtype": "Attach Image",
+   "label": "生产经理签名",
+   "read_only": 1
+  },
+  {
+   "fieldname": "manager_signed_by",
+   "fieldtype": "Link",
+   "label": "生产经理账号",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "manager_name",
+   "fieldtype": "Data",
+   "label": "生产经理",
+   "read_only": 1
+  },
+  {
+   "fieldname": "manager_signed_on",
+   "fieldtype": "Datetime",
+   "label": "生产经理签字时间",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receiver_signature",
+   "fieldtype": "Attach Image",
+   "label": "收货人签名",
+   "read_only": 1
+  },
+  {
+   "fieldname": "receiver_signed_by",
+   "fieldtype": "Link",
+   "label": "签收账号",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "receiver_name",
+   "fieldtype": "Data",
+   "label": "收货人",
+   "read_only": 1
+  },
+  {
+   "fieldname": "receiver_signed_on",
+   "fieldtype": "Datetime",
+   "label": "签收时间",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cancel_section",
+   "fieldtype": "Section Break",
+   "label": "取消",
+   "collapsible": 1,
+   "depends_on": "eval:doc.topup_status=='已取消'"
+  },
+  {
+   "fieldname": "cancelled_by",
+   "fieldtype": "Link",
+   "label": "取消账号",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cancel_reason",
+   "fieldtype": "Small Text",
+   "label": "取消原因",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-06 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Yarn Management",
+ "name": "Yarn Top-up Request",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "create": 1,
+   "write": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1,
+   "share": 1,
+   "email": 1
+  },
+  {
+   "role": "Yarn Merchandiser",
+   "read": 1,
+   "create": 1,
+   "write": 1,
+   "delete": 1,
+   "print": 1,
+   "report": 1
+  },
+  {
+   "role": "Yarn Warehouse Supervisor",
+   "read": 1,
+   "create": 1,
+   "write": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  },
+  {
+   "role": "Manufacturing Manager",
+   "read": 1,
+   "write": 1,
+   "print": 1,
+   "report": 1
+  },
+  {
+   "role": "Yarn Workshop User",
+   "read": 1,
+   "write": 1,
+   "print": 1,
+   "report": 1
+  },
+  {
+   "role": "Yarn QC",
+   "read": 1
+  },
+  {
+   "role": "Yarn QA",
+   "read": 1
+  },
+  {
+   "role": "Yarn Viewer",
+   "read": 1
+  }
+ ],
+ "search_fields": "yarn_issue,production_order,style_no,work_group",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "style_no",
+ "track_changes": 1
+}

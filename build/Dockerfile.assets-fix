@@ -1,0 +1,4 @@
+FROM erpnext-hrms:v16.54.0-final
+USER root
+RUN python3 -c "import json,glob; p='/home/frappe/frappe-bench/assets/assets.json'; d=json.load(open(p)); f=sorted(glob.glob('/home/frappe/frappe-bench/assets/hrms/dist/css/hrms.bundle.*.css'))[-1]; d['hrms.bundle.css']='/assets/hrms/dist/css/'+f.rsplit('/',1)[-1]; json.dump(d,open(p,'w')); print('css ->', d['hrms.bundle.css'])"
+USER frappe

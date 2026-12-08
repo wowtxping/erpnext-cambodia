@@ -1,0 +1,8 @@
+FROM erpnext-hrms:v16.54.0-final
+USER root
+COPY apps/knitwear_qc /home/frappe/frappe-bench/apps/knitwear_qc
+RUN mkdir -p /home/frappe/frappe-bench/assets/knitwear_qc/js \
+ && cp /home/frappe/frappe-bench/apps/knitwear_qc/knitwear_qc/public/js/worker_quality_dashboard.js /home/frappe/frappe-bench/assets/knitwear_qc/js/ \
+ && chown -R frappe:root /home/frappe/frappe-bench/apps/knitwear_qc /home/frappe/frappe-bench/assets/knitwear_qc
+USER frappe
+RUN cd /home/frappe/frappe-bench && ./env/bin/pip install -e apps/knitwear_qc --no-deps 2>&1 | tail -3

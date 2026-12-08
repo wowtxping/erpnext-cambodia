@@ -1,0 +1,182 @@
+{
+  "doctype": "DocType",
+  "name": "OPA Permit",
+  "module": "Knitwear Shipping",
+  "engine": "InnoDB",
+  "field_order": [
+    "company",
+    "brand",
+    "customer",
+    "document_id",
+    "document_date",
+    "source_reference",
+    "source_attachment",
+    "evidence",
+    "raw_ocr_draft",
+    "review_status",
+    "reviewed_by",
+    "reviewed_on",
+    "review_notes",
+    "permit_number",
+    "original_date",
+    "original_date_text",
+    "corrected_date",
+    "date_discrepancy_notes",
+    "cif_subtotal",
+    "currency",
+    "import_panels",
+    "export_garment_lines"
+  ],
+  "fields": [
+    {
+      "fieldname": "company",
+      "fieldtype": "Link",
+      "label": "Company",
+      "options": "Company"
+    },
+    {
+      "fieldname": "brand",
+      "fieldtype": "Link",
+      "label": "Source Brand (not a quota)",
+      "options": "Shipping Brand"
+    },
+    {
+      "fieldname": "customer",
+      "fieldtype": "Link",
+      "label": "Customer",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "document_id",
+      "fieldtype": "Data",
+      "label": "Document Id"
+    },
+    {
+      "fieldname": "document_date",
+      "fieldtype": "Date",
+      "label": "Document Date"
+    },
+    {
+      "fieldname": "source_reference",
+      "fieldtype": "Data",
+      "label": "Source Reference"
+    },
+    {
+      "fieldname": "source_attachment",
+      "fieldtype": "Attach",
+      "label": "Source Attachment"
+    },
+    {
+      "fieldname": "evidence",
+      "fieldtype": "Attach",
+      "label": "Evidence"
+    },
+    {
+      "fieldname": "raw_ocr_draft",
+      "fieldtype": "Long Text",
+      "label": "Raw Ocr Draft"
+    },
+    {
+      "fieldname": "review_status",
+      "fieldtype": "Select",
+      "label": "Review Status",
+      "options": "\nPending Review\nReviewed\nNeeds Clarification"
+    },
+    {
+      "fieldname": "reviewed_by",
+      "fieldtype": "Link",
+      "label": "Reviewed By",
+      "options": "User"
+    },
+    {
+      "fieldname": "reviewed_on",
+      "fieldtype": "Datetime",
+      "label": "Reviewed On"
+    },
+    {
+      "fieldname": "review_notes",
+      "fieldtype": "Small Text",
+      "label": "Review Notes"
+    },
+    {
+      "fieldname": "permit_number",
+      "fieldtype": "Data",
+      "label": "Permit Number"
+    },
+    {
+      "fieldname": "original_date",
+      "fieldtype": "Date",
+      "label": "Original Date"
+    },
+    {
+      "fieldname": "original_date_text",
+      "fieldtype": "Data",
+      "label": "Original Date Text"
+    },
+    {
+      "fieldname": "corrected_date",
+      "fieldtype": "Date",
+      "label": "Corrected Date"
+    },
+    {
+      "fieldname": "date_discrepancy_notes",
+      "fieldtype": "Small Text",
+      "label": "Date Discrepancy Notes"
+    },
+    {
+      "fieldname": "cif_subtotal",
+      "fieldtype": "Currency",
+      "label": "Cif Subtotal",
+      "options": "currency"
+    },
+    {
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "label": "Currency",
+      "options": "Currency"
+    },
+    {
+      "fieldname": "import_panels",
+      "fieldtype": "Table",
+      "label": "Import Panels",
+      "options": "OPA Import Panel"
+    },
+    {
+      "fieldname": "export_garment_lines",
+      "fieldtype": "Table",
+      "label": "Export Garment Lines",
+      "options": "OPA Export Garment Line"
+    }
+  ],
+  "istable": 0,
+  "is_submittable": 1,
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "Shipping User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    },
+    {
+      "role": "Shipping Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "autoname": "hash",
+  "naming_rule": "Random"
+}

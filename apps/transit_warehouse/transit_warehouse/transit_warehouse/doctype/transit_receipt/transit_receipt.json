@@ -1,0 +1,230 @@
+{
+ "actions": [],
+ "autoname": "SH-.YY.MM.DD.-.###",
+ "creation": "2026-12-04 08:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "dispatch",
+  "production_order",
+  "style_no",
+  "customer",
+  "column_break_head",
+  "stage",
+  "work_group",
+  "work_process",
+  "receipt_time",
+  "section_qty",
+  "qty",
+  "section_items",
+  "colors",
+  "items",
+  "remarks",
+  "section_sign",
+  "receiver_signature",
+  "column_break_sign",
+  "signed_by",
+  "signed_at"
+ ],
+ "fields": [
+  {
+   "fieldname": "dispatch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "外发单（每条）",
+   "options": "Transit Dispatch",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "生产单",
+   "options": "Production Order",
+   "read_only": 1,
+   "reqd": 0,
+   "search_index": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "款号",
+   "read_only": 1,
+   "reqd": 0
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Data",
+   "label": "客户",
+   "read_only": 1,
+   "reqd": 0
+  },
+  {
+   "fieldname": "column_break_head",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "stage",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "区域",
+   "options": "织机\n缝盘\n后整",
+   "read_only": 1,
+   "reqd": 0
+  },
+  {
+   "fieldname": "work_group",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "组别",
+   "read_only": 1,
+   "reqd": 0
+  },
+  {
+   "fieldname": "work_process",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "工序",
+   "options": "Transit Process",
+   "read_only": 1,
+   "reqd": 0
+  },
+  {
+   "default": "Now",
+   "fieldname": "receipt_time",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "收货时间",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_qty",
+   "fieldtype": "Section Break",
+   "label": "数量"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "收货数量",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_items",
+   "fieldtype": "Section Break",
+   "label": "分PO分色分码细数（可不填）"
+  },
+  {
+   "fieldname": "colors",
+   "fieldtype": "Table",
+   "label": "分颜色收回",
+   "options": "Transit Color Line"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "收货细数",
+   "options": "Transit Receipt Item"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "备注"
+  },
+  {
+   "fieldname": "section_sign",
+   "fieldtype": "Section Break",
+   "label": "签字收货"
+  },
+  {
+   "description": "必须签字才能收货",
+   "fieldname": "receiver_signature",
+   "fieldtype": "Signature",
+   "label": "收货人签名",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_sign",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "signed_by",
+   "fieldtype": "Data",
+   "label": "签字人",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "signed_at",
+   "fieldtype": "Datetime",
+   "label": "签字时间",
+   "no_copy": 1,
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Transit Warehouse",
+ "name": "Transit Receipt",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Transit Warehouse Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Transit Warehouse User",
+   "write": 0
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing Manager"
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "style_no,work_group,dispatch",
+ "sort_field": "receipt_time",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "style_no",
+ "track_changes": 1
+}

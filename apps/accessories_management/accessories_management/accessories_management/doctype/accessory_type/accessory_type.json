@@ -1,0 +1,136 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:type_name",
+ "creation": "2026-11-25 11:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "type_name",
+  "type_code",
+  "category",
+  "col_break_1",
+  "default_uom",
+  "sort_order",
+  "is_active",
+  "size_split_policy",
+  "is_shared"
+ ],
+ "fields": [
+  {
+   "fieldname": "type_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "辅料类型名称",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "type_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "类型编码"
+  },
+  {
+   "default": "唛类",
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "辅料分类",
+   "options": "唛类\n吊牌与标贴\n五金与辅料\n包装辅料\n其他",
+   "reqd": 1
+  },
+  {
+   "fieldname": "col_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "PCS",
+   "fieldname": "default_uom",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "默认单位",
+   "options": "PCS\nSET\nYDS\nM\nROLL\nKG\nBOX",
+   "reqd": 1
+  },
+  {
+   "default": "100",
+   "fieldname": "sort_order",
+   "fieldtype": "Int",
+   "label": "排序"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "启用"
+  },
+  {
+   "fieldname": "size_split_policy",
+   "fieldtype": "Select",
+   "label": "分码要求",
+   "options": "不分码\n可选分码\n必须分码",
+   "default": "不分码",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "is_shared",
+   "fieldtype": "Check",
+   "label": "多款共用",
+   "default": "0",
+   "in_list_view": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-29 09:10:00.000000",
+ "modified_by": "Administrator",
+ "module": "Accessories Management",
+ "name": "Accessory Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accessories Warehouse Supervisor",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Accessories QC"
+  },
+  {
+   "read": 1,
+   "role": "Accessories QA"
+  },
+  {
+   "read": 1,
+   "role": "Accessories Workshop User"
+  },
+  {
+   "read": 1,
+   "role": "Accessories Viewer"
+  }
+ ],
+ "sort_field": "sort_order",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1
+}

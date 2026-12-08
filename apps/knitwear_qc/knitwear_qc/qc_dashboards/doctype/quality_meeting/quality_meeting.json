@@ -1,0 +1,242 @@
+{
+ "doctype": "DocType",
+ "name": "Quality Meeting",
+ "module": "QC Dashboards",
+ "engine": "InnoDB",
+ "creation": "2026-12-01 00:00:00.000000",
+ "modified": "2026-12-07 18:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "field_order": [
+  "overview",
+  "production_order",
+  "meeting_type",
+  "meeting_datetime",
+  "customer",
+  "style_no",
+  "style_description",
+  "colours",
+  "gauge",
+  "sizes",
+  "order_qty",
+  "material",
+  "minutes_section",
+  "special_requirements",
+  "knitting_notes",
+  "linking_notes",
+  "finishing_notes",
+  "packing_notes",
+  "remarks",
+  "attendee_section",
+  "attendee_panel",
+  "attendees"
+ ],
+ "fields": [
+  {
+   "fieldname": "overview",
+   "fieldtype": "HTML",
+   "label": "基本信息"
+  },
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "label": "生产单",
+   "options": "Production Order",
+   "reqd": 1,
+   "hidden": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "meeting_type",
+   "fieldtype": "Select",
+   "label": "会议类型",
+   "options": "产前会议",
+   "default": "产前会议",
+   "hidden": 1,
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "meeting_datetime",
+   "fieldtype": "Datetime",
+   "label": "开会日期时间",
+   "hidden": 1,
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Data",
+   "label": "客户",
+   "hidden": 1,
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "label": "款号",
+   "hidden": 1,
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "style_description",
+   "fieldtype": "Small Text",
+   "label": "款式描述",
+   "hidden": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "colours",
+   "fieldtype": "Small Text",
+   "label": "颜色",
+   "hidden": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "gauge",
+   "fieldtype": "Data",
+   "label": "针型",
+   "hidden": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "sizes",
+   "fieldtype": "Small Text",
+   "label": "码数",
+   "hidden": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "order_qty",
+   "fieldtype": "Int",
+   "label": "数量",
+   "hidden": 1,
+   "read_only": 1,
+   "non_negative": 1
+  },
+  {
+   "fieldname": "material",
+   "fieldtype": "Small Text",
+   "label": "原料"
+  },
+  {
+   "fieldname": "minutes_section",
+   "fieldtype": "Section Break",
+   "label": "会议内容"
+  },
+  {
+   "fieldname": "special_requirements",
+   "fieldtype": "Small Text",
+   "label": "特殊要求"
+  },
+  {
+   "fieldname": "knitting_notes",
+   "fieldtype": "Small Text",
+   "label": "织片（毛料）"
+  },
+  {
+   "fieldname": "linking_notes",
+   "fieldtype": "Small Text",
+   "label": "缝盘/挑撞"
+  },
+  {
+   "fieldname": "finishing_notes",
+   "fieldtype": "Small Text",
+   "label": "后整"
+  },
+  {
+   "fieldname": "packing_notes",
+   "fieldtype": "Small Text",
+   "label": "包装"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "备注"
+  },
+  {
+   "fieldname": "attendee_section",
+   "fieldtype": "Section Break",
+   "label": "参会人员及签名"
+  },
+  {
+   "fieldname": "attendee_panel",
+   "fieldtype": "HTML",
+   "label": "参会人员"
+  },
+  {
+   "fieldname": "attendees",
+   "fieldtype": "Table",
+   "label": "参会名单",
+   "hidden": 1,
+   "options": "Quality Meeting Attendee",
+   "no_copy": 1
+  }
+ ],
+ "autoname": "QMT-.YYYY.-.#####",
+ "naming_rule": "Expression",
+ "is_submittable": 1,
+ "allow_copy": 0,
+ "sort_field": "meeting_datetime",
+ "sort_order": "DESC",
+ "search_fields": "style_no,customer,production_order",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "create": 1,
+   "write": 1,
+   "submit": 1,
+   "delete": 1,
+   "cancel": 1,
+   "print": 1
+  },
+  {
+   "role": "Quality Manager",
+   "read": 1,
+   "create": 1,
+   "write": 1,
+   "submit": 1,
+   "delete": 1,
+   "cancel": 1,
+   "print": 1
+  },
+  {
+   "role": "QC Inspector",
+   "read": 1,
+   "create": 1,
+   "print": 1
+  },
+  {
+   "role": "QC Inspector",
+   "if_owner": 1,
+   "read": 1,
+   "write": 1,
+   "submit": 1
+  },
+  {
+   "role": "General Manager",
+   "read": 1,
+   "print": 1
+  },
+  {
+   "role": "GM Viewer",
+   "read": 1,
+   "print": 1
+  },
+  {
+   "role": "Manufacturing Manager",
+   "read": 1,
+   "print": 1
+  },
+  {
+   "role": "Manufacturing User",
+   "read": 1,
+   "print": 1
+  }
+ ]
+}

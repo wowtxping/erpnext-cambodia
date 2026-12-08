@@ -1,0 +1,173 @@
+x-local-image: &local-image
+  image: knitwear-erpnext-local:${LOCAL_IMAGE_TAG:-v16.62.0}
+  pull_policy: never
+  restart: unless-stopped
+  platform: linux/amd64
+
+x-depends-on-configurator: &depends-on-configurator
+  depends_on:
+    configurator:
+      condition: service_completed_successfully
+
+x-app-mounts: &app-mounts
+  - sites:/home/frappe/frappe-bench/sites
+  - ../apps/knitwear_qc:/home/frappe/frappe-bench/apps/knitwear_qc
+  - ../apps/knitwear_shipping:/home/frappe/frappe-bench/apps/knitwear_shipping
+  - ../apps/knitwear_piece_rate:/home/frappe/frappe-bench/apps/knitwear_piece_rate
+  - ../apps/completion:/home/frappe/frappe-bench/apps/completion
+  - ../apps/accessories_management:/home/frappe/frappe-bench/apps/accessories_management
+  - ../apps/yarn_management:/home/frappe/frappe-bench/apps/yarn_management
+  - ../apps/worker_grievance:/home/frappe/frappe-bench/apps/worker_grievance
+  - ../apps/garment_measurement:/home/frappe/frappe-bench/apps/garment_measurement
+  - ../apps/transit_warehouse:/home/frappe/frappe-bench/apps/transit_warehouse
+
+services:
+  # Total runtime memory cap across the 9 long-running ERPNext services: 8192m (8 GiB).
+  db:
+    image: mariadb:11.8
+    restart: unless-stopped
+    mem_limit: 2048m
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      start_period: 5s
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --skip-character-set-client-handshake
+      - --innodb-snapshot-isolation=OFF
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:-admin}
+      MARIADB_AUTO_UPGRADE: "1"
+    volumes:
+      - db-data:/var/lib/mysql
+
+  redis-cache:
+    image: redis:8.6-alpine
+    restart: unless-stopped
+    mem_limit: 512m
+
+  redis-queue:
+    image: redis:8.6-alpine
+    restart: unless-stopped
+    mem_limit: 384m
+    volumes:
+      - redis-queue-data:/data
+
+  configurator:
+    <<: *local-image
+    mem_limit: 1024m
+    build:
+      context: ..
+      dockerfile: local/Dockerfile
+      args:
+        ERPNEXT_VERSION: ${ERPNEXT_VERSION:-v16.62.0}
+        HRMS_VERSION: ${HRMS_VERSION:-v16.60.2}
+    restart: on-failure
+    entrypoint:
+      - bash
+      - -c
+    command:
+      - |
+        python3 -c 'import os; apps=sorted(d for d in os.listdir("apps") if os.path.isdir(os.path.join("apps", d))); ordered=[a for a in ("frappe","erpnext","hrms","knitwear_qc","knitwear_shipping","knitwear_piece_rate","completion","accessories_management","yarn_management","worker_grievance","garment_measurement","transit_warehouse") if a in apps] + [a for a in apps if a not in ("frappe","erpnext","hrms","knitwear_qc","knitwear_shipping","knitwear_piece_rate","completion","accessories_management","yarn_management","worker_grievance","garment_measurement","transit_warehouse")]; open("sites/apps.txt","w").write("\n".join(ordered)+"\n")'
+        bench set-config -g db_host db
+        bench set-config -gp db_port 3306
+        bench set-config -g redis_cache "redis://redis-cache:6379"
+        bench set-config -g redis_queue "redis://redis-queue:6379"
+        bench set-config -g redis_socketio "redis://redis-queue:6379"
+        bench set-config -gp socketio_port 9000
+        bench set-config -g webserver_host frontend
+        bench set-config -gp webserver_port 8080
+        bench set-config -g default_site "$$SITE_NAME"
+        bench set-config -gp developer_mode "$${DEVELOPER_MODE:-1}"
+        bench set-config -gp server_script_enabled 1
+        bench set-config -g chromium_path /usr/lib/chromium/chromium-headless-shell
+    environment:
+      SITE_NAME: ${SITE_NAME:-localhost}
+      DEVELOPER_MODE: ${DEVELOPER_MODE:-1}
+    volumes: *app-mounts
+    depends_on:
+      db:
+        condition: service_healthy
+      redis-cache:
+        condition: service_started
+      redis-queue:
+        condition: service_started
+
+  backend:
+    <<: [*local-image, *depends-on-configurator]
+    mem_limit: 2560m
+    environment:
+      GUNICORN_THREADS: ${GUNICORN_THREADS:-4}
+      GUNICORN_WORKERS: ${GUNICORN_WORKERS:-2}
+      GUNICORN_TIMEOUT: ${GUNICORN_TIMEOUT:-120}
+    volumes:
+      - sites:/home/frappe/frappe-bench/sites
+      - ../apps/knitwear_qc:/home/frappe/frappe-bench/apps/knitwear_qc
+      - ../apps/knitwear_shipping:/home/frappe/frappe-bench/apps/knitwear_shipping
+      - ../apps/knitwear_piece_rate:/home/frappe/frappe-bench/apps/knitwear_piece_rate
+      - ../apps/completion:/home/frappe/frappe-bench/apps/completion
+      - ../apps/accessories_management:/home/frappe/frappe-bench/apps/accessories_management
+      - ../apps/yarn_management:/home/frappe/frappe-bench/apps/yarn_management
+      - ../apps/worker_grievance:/home/frappe/frappe-bench/apps/worker_grievance
+      - ../apps/garment_measurement:/home/frappe/frappe-bench/apps/garment_measurement
+      - ../apps/transit_warehouse:/home/frappe/frappe-bench/apps/transit_warehouse
+      - ../fixtures:/workspace/fixtures:ro
+      - ../scripts:/workspace/scripts:ro
+      - ../site:/workspace/site:ro
+      - ./backups:/backups:ro
+
+  frontend:
+    <<: *local-image
+    mem_limit: 256m
+    command:
+      - nginx-entrypoint.sh
+    environment:
+      BACKEND: backend:8000
+      SOCKETIO: websocket:9000
+      NGINX_LISTEN_PORT: "8080"
+      FRAPPE_SITE_NAME_HEADER: ${SITE_NAME:-localhost}
+      UPSTREAM_REAL_IP_ADDRESS: 127.0.0.1
+      UPSTREAM_REAL_IP_HEADER: X-Forwarded-For
+      UPSTREAM_REAL_IP_RECURSIVE: "off"
+      PROXY_READ_TIMEOUT: "120"
+      CLIENT_MAX_BODY_SIZE: 50m
+    ports:
+      - "127.0.0.1:${HTTP_PORT:-8080}:8080"
+    volumes: *app-mounts
+    depends_on:
+      - backend
+      - websocket
+
+  websocket:
+    <<: [*local-image, *depends-on-configurator]
+    mem_limit: 256m
+    command:
+      - node
+      - /home/frappe/frappe-bench/apps/frappe/socketio.js
+    volumes: *app-mounts
+
+  queue-short:
+    <<: [*local-image, *depends-on-configurator]
+    mem_limit: 768m
+    command: bench worker --queue short,default
+    volumes: *app-mounts
+
+  queue-long:
+    <<: [*local-image, *depends-on-configurator]
+    mem_limit: 1024m
+    command: bench worker --queue long
+    volumes: *app-mounts
+
+  scheduler:
+    <<: [*local-image, *depends-on-configurator]
+    mem_limit: 384m
+    command: bench schedule
+    volumes: *app-mounts
+
+volumes:
+  sites:
+  db-data:
+  redis-queue-data:

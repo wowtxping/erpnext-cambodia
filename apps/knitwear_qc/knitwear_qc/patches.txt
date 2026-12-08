@@ -1,0 +1,10 @@
+[pre_model_sync]
+
+[post_model_sync]
+knitwear_qc.patches.restore_quality_meeting_submit
+knitwear_qc.patches.raise_session_expiry_for_remember_me
+knitwear_qc.patches.enable_khmer_language
+knitwear_qc.patches.backfill_qc_group
+knitwear_qc.patches.add_report_production_order_index
+knitwear_qc.patches.make_old_files_private
+knitwear_qc.patches.set_default_desktop_icon_style

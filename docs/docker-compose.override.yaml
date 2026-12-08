@@ -1,0 +1,68 @@
+# Local overrides for the ERPNext stack in /opt/erpnext.
+#
+# Loaded on top of the pinned frappe_docker checkout:
+#   frappe_docker/compose.yaml
+#   frappe_docker/overrides/compose.mariadb.yaml
+#   frappe_docker/overrides/compose.redis.yaml
+#
+# Deliberate deviations from upstream defaults, each with its reason:
+#
+#  1. frontend is published on 127.0.0.1:8080 (loopback only). This REPLACES
+#     overrides/compose.noproxy.yaml, whose default is "8080:8080" and would
+#     bind 0.0.0.0. Public access goes through the Cloudflare Tunnel.
+#  2. queue-long is trimmed from "--queue long,default,short" to "--queue long".
+#     Upstream ships queue-short as "--queue short,default", so with the default
+#     command "default" and "short" are each consumed by TWO containers. On a
+#     2 vCPU host that is two wasted worker processes.
+#  3. mem_limit on every service, so a runaway ERPNext container cannot exhaust
+#     the host and OOM the another app stack that shares this machine.
+
+services:
+  configurator:
+    mem_limit: 512m
+
+  db:
+    mem_limit: 1024m
+
+  redis-cache:
+    mem_limit: 128m
+
+  redis-queue:
+    mem_limit: 192m
+
+  backend:
+    mem_limit: 1024m
+    # CJK fonts for server-side PDF (print / email attachments). The image ships
+    # only 8 latin fonts, so Chinese came out as tofu boxes. Mounted from the host
+    # (fonts-noto-cjk) so it survives container recreation without a custom image.
+    volumes:
+      - /usr/share/fonts/opentype/noto:/usr/share/fonts/opentype/noto:ro
+
+  websocket:
+    mem_limit: 384m
+
+  queue-short:
+    mem_limit: 384m
+    volumes:
+      - /usr/share/fonts/opentype/noto:/usr/share/fonts/opentype/noto:ro
+
+  queue-long:
+    command: bench worker --queue long
+    mem_limit: 320m
+    volumes:
+      - /usr/share/fonts/opentype/noto:/usr/share/fonts/opentype/noto:ro
+
+  scheduler:
+    mem_limit: 384m
+
+  frontend:
+    ports:
+      - "127.0.0.1:8080:8080"
+    mem_limit: 128m
+    # The websocket service validates each session by calling the site back.
+    # Point that loopback at the frontend container by name instead of the
+    # public hostname (which leaves the machine via Cloudflare).
+    networks:
+      default:
+        aliases:
+          - erp.example.com

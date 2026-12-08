@@ -1,0 +1,107 @@
+{
+ "doctype": "DocType",
+ "name": "Production Size Breakdown",
+ "module": "Garment Measurement",
+ "engine": "InnoDB",
+ "field_order": [
+  "production_order",
+  "style_no",
+  "size_run",
+  "order_quantity",
+  "allocated_quantity",
+  "unallocated_quantity",
+  "production_total",
+  "size_order",
+  "matrix_html",
+  "quantities"
+ ],
+ "fields": [
+  {
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "label": "Production Order",
+   "options": "Production Order",
+   "reqd": 1,
+   "in_list_view": 1,
+   "set_only_once": 1,
+   "unique": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "label": "Style Number",
+   "read_only": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "size_run",
+   "fieldtype": "Link",
+   "label": "Size Run",
+   "options": "Production Size Run",
+   "link_filters": "[[\"Production Size Run\",\"is_active\",\"=\",1]]"
+  },
+  {
+   "fieldname": "order_quantity",
+   "fieldtype": "Int",
+   "label": "Order Quantity",
+   "read_only": 1
+  },
+  {
+   "fieldname": "allocated_quantity",
+   "fieldtype": "Int",
+   "label": "Customer Breakdown Total",
+   "read_only": 1
+  },
+  {
+   "fieldname": "unallocated_quantity",
+   "fieldtype": "Int",
+   "label": "Unallocated Quantity",
+   "read_only": 1
+  },
+  {
+   "fieldname": "production_total",
+   "fieldtype": "Int",
+   "label": "Production Total",
+   "read_only": 1,
+   "description": "Customer quantity plus extra for seconds"
+  },
+  {
+   "fieldname": "size_order",
+   "fieldtype": "Small Text",
+   "label": "Size Order",
+   "hidden": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "matrix_html",
+   "fieldtype": "HTML",
+   "label": "Breakdown Matrix"
+  },
+  {
+   "fieldname": "quantities",
+   "fieldtype": "Table",
+   "label": "Color and Size Quantities",
+   "options": "Production Color Size Quantity"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "create": 1,
+   "write": 1,
+   "delete": 1
+  },
+  {
+   "role": "Measurement Manager",
+   "read": 1,
+   "create": 1,
+   "write": 1
+  }
+ ],
+ "autoname": "field:production_order",
+ "track_changes": 1,
+ "modified": "2026-12-07 18:00:00.000000"
+}

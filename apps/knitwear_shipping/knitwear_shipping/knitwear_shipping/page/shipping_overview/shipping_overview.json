@@ -1,0 +1,13 @@
+{
+  "doctype": "Page",
+  "name": "shipping-overview",
+  "page_name": "shipping-overview",
+  "title": "船务总览",
+  "module": "Knitwear Shipping",
+  "standard": "Yes",
+  "system_page": 0,
+  "roles": [
+    {"role": "Shipping User"},
+    {"role": "Shipping Manager"}
+  ]
+}

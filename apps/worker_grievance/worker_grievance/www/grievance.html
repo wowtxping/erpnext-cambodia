@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+	<meta name="referrer" content="no-referrer">
+	<meta name="theme-color" content="#0f3d3e">
+	<meta name="csrf-token" content="{{ csrf_token|e }}">
+	<title>ការរាយការណ៍អនាមិក | Anonymous Reporting</title>
+	<link rel="stylesheet" href="/assets/worker_grievance/css/grievance.css?v=1">
+</head>
+<body
+	data-config="{{ config_json|e }}"
+	data-max-mb="{{ max_attachment_mb }}"
+	data-max-files="{{ max_attachments }}"
+>
+	<div class="wg-shell">
+		<header class="wg-header">
+			<div class="wg-brand">
+				<span class="wg-logo" aria-hidden="true">
+					<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M12 3l7 3v5c0 4.4-2.9 8.4-7 9.6C7.9 19.4 5 15.4 5 11V6l7-3z"></path>
+						<path d="M9 12l2 2 4-4"></path>
+					</svg>
+				</span>
+				<div>
+					<div class="wg-brand-title" data-i18n="brand">ការរាយការណ៍អនាមិក</div>
+					<div class="wg-brand-sub" data-i18n="brandSub">សម្រាប់កម្មករ · Worker Reporting</div>
+				</div>
+			</div>
+			<div class="wg-lang" role="group" aria-label="Language">
+				<button type="button" data-set-lang="km" class="is-active">ខ្មែរ</button>
+				<button type="button" data-set-lang="en">EN</button>
+			</div>
+		</header>
+
+		<main class="wg-main">
+			<div id="wg-disabled" class="wg-banner wg-banner-warn" hidden data-i18n="disabled">
+				សេវានេះមិនអាចប្រើប្រាស់បានជាបច្ចុប្បន្នទេ។ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ។
+			</div>
+
+			<section class="wg-view" data-view="home">
+				<h1 data-i18n="homeTitle">សូមស្វាគមន៍</h1>
+				<p class="wg-lead" data-i18n="homeLead">
+					អ្នកអាចរាយការណ៍បញ្ហាការងារដោយសុវត្ថិភាព និងអនាមិក។ មិនត្រូវការចុះឈ្មោះ ឬផ្តល់ព័ត៌មានផ្ទាល់ខ្លួនទេ។
+				</p>
+
+				<div class="wg-actions">
+					<button type="button" class="wg-action wg-action-primary" data-go="submit">
+						<span class="wg-action-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M12 5v14M5 12h14"></path>
+							</svg>
+						</span>
+						<span class="wg-action-text">
+							<strong data-i18n="submitTitle">ដាក់ពាក្យបណ្ដឹងថ្មី</strong>
+							<small data-i18n="submitSub">រាយការណ៍ដោយមិនបង្ហាញឈ្មោះ</small>
+						</span>
+						<span class="wg-arrow" aria-hidden="true">→</span>
+					</button>
+
+					<button type="button" class="wg-action" data-go="track">
+						<span class="wg-action-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+								<circle cx="11" cy="11" r="7"></circle>
+								<path d="M20 20l-3.5-3.5"></path>
+							</svg>
+						</span>
+						<span class="wg-action-text">
+							<strong data-i18n="trackTitle">ពិនិត្យបណ្ដឹង</strong>
+							<small data-i18n="trackSub">មើលស្ថានភាព និងសារតប</small>
+						</span>
+						<span class="wg-arrow" aria-hidden="true">→</span>
+					</button>
+				</div>
+
+				<div class="wg-policy">
+					<h2 data-i18n="policyTitle">ការការពារអនាមិក និងការហាមឃាត់ការសងសឹក</h2>
+					<ul>
+						<li data-i18n="policy1">យើងមិនប្រមូលឈ្មោះ លេខកម្មករ លេខទូរស័ព្ទ អ៊ីមែល ទីតាំង ឬព័ត៌មានឧបករណ៍របស់អ្នកទេ។</li>
+						<li data-i18n="policy2">ការសងសឹក ការគំរាមកំហែង ឬការរើសអើងប្រឆាំងអ្នករាយការណ៍ ត្រូវបានហាមឃាត់យ៉ាងតឹងរ៉ឹង។</li>
+						<li data-i18n="policy3">ព័ត៌មានរបស់អ្នកត្រូវបានរក្សាជាការសម្ងាត់ និងអាចមើលឃើញតែដោយក្រុមការងារអនុលោមភាពប៉ុណ្ណោះ។</li>
+						<li data-i18n="policy4">លេខកូដសម្ងាត់របស់អ្នកនឹងបង្ហាញតែម្តងគត់។ សូមរក្សាទុកវាឱ្យបានល្អ។</li>
+					</ul>
+				</div>
+			</section>
+
+			<section class="wg-view" data-view="submit" hidden>
+				<button type="button" class="wg-back" data-go="home">← <span data-i18n="back">ត្រឡប់ក្រោយ</span></button>
+				<h1 data-i18n="submitTitle">ដាក់ពាក្យបណ្ដឹងថ្មី</h1>
+				<p class="wg-lead" data-i18n="submitLead">
+					សូមពិពណ៌នាអំពីអ្វីដែលបានកើតឡើង។ សូមកុំសរសេរឈ្មោះ ឬព័ត៌មានផ្ទាល់ខ្លួនរបស់អ្នក។
+				</p>
+
+				<form id="wg-submit-form" novalidate>
+					<label class="wg-field">
+						<span class="wg-label" data-i18n="category">ប្រភេទបណ្ដឹង</span>
+						<select id="wg-category"></select>
+					</label>
+
+					<label class="wg-field">
+						<span class="wg-label"><span data-i18n="content">ខ្លឹមសារបណ្ដឹង</span> <em class="wg-req">*</em></span>
+						<textarea id="wg-content" rows="6" maxlength="20000" required data-i18n-placeholder="contentPlaceholder" placeholder="សូមពិពណ៌នាអំពីអ្វីដែលបានកើតឡើង ពេលណា និងកន្លែងណា…"></textarea>
+						<small class="wg-hint"><span id="wg-count">0</span>/20000</small>
+					</label>
+
+					<div class="wg-field">
+						<span class="wg-label" data-i18n="photos">រូបភាពភស្តុតាង (មិនចាំបាច់)</span>
+						<label class="wg-file">
+							<input type="file" id="wg-files" accept="image/jpeg,image/png,image/webp" multiple hidden>
+							<span class="wg-file-btn" data-i18n="addPhoto">បន្ថែមរូបភាព</span>
+						</label>
+						<small class="wg-hint" id="wg-file-hint"></small>
+						<div id="wg-previews" class="wg-previews"></div>
+					</div>
+
+					<div class="wg-policy wg-policy-compact">
+						<ul>
+							<li data-i18n="policy1">យើងមិនប្រមូលឈ្មោះ លេខកម្មករ លេខទូរស័ព្ទ អ៊ីមែល ទីតាំង ឬព័ត៌មានឧបករណ៍របស់អ្នកទេ។</li>
+							<li data-i18n="policy2">ការសងសឹក ការគំរាមកំហែង ឬការរើសអើងប្រឆាំងអ្នករាយការណ៍ ត្រូវបានហាមឃាត់យ៉ាងតឹងរ៉ឹង។</li>
+						</ul>
+					</div>
+
+					<p class="wg-error" id="wg-submit-error" role="alert" hidden></p>
+					<button type="submit" class="wg-submit" id="wg-submit-btn">
+						<span data-i18n="submit">ផ្ញើពាក្យបណ្ដឹង</span>
+					</button>
+					<p class="wg-hint wg-center" data-i18n="submitHint">ព័ត៌មានត្រូវបានផ្ញើដោយសម្ងាត់។ មានតែក្រុមការងារអនុលោមភាពទេដែលអាចមើលឃើញ។</p>
+				</form>
+			</section>
+
+			<section class="wg-view" data-view="success" hidden>
+				<div class="wg-success-icon" aria-hidden="true">✓</div>
+				<h1 data-i18n="successTitle">បានផ្ញើដោយជោគជ័យ</h1>
+				<p class="wg-lead" data-i18n="successLead">សូមរក្សាទុកលេខកូដខាងក្រោម។ អ្នកត្រូវការវាដើម្បីពិនិត្យបណ្ដឹង និងមើលសារតប។</p>
+
+				<div class="wg-code-card">
+					<div class="wg-code-label" data-i18n="grievanceNo">លេខបណ្ដឹង</div>
+					<div class="wg-mono" id="wg-grievance-id"></div>
+					<div class="wg-code-label" data-i18n="queryCode">លេខកូដសម្ងាត់សម្រាប់ពិនិត្យ</div>
+					<div class="wg-mono wg-code" id="wg-query-code"></div>
+					<button type="button" class="wg-copy" id="wg-copy">
+						<span data-i18n="copy">ចម្លងលេខកូដ</span>
+					</button>
+				</div>
+
+				<p class="wg-warn" data-i18n="codeWarn">
+					លេខកូដនេះបង្ហាញតែម្តងគត់។ ប្រសិនបើបាត់ អ្នកមិនអាចរកមកវិញបានទេ។ សូមចម្លង ឬសរសេរទុកឥឡូវនេះ។
+				</p>
+
+				<label class="wg-check">
+					<input type="checkbox" id="wg-saved">
+					<span data-i18n="savedConfirm">ខ្ញុំបានរក្សាទុកលេខកូដនេះហើយ</span>
+				</label>
+
+				<p class="wg-error" id="wg-success-error" role="alert" hidden></p>
+				<button type="button" class="wg-submit" id="wg-go-track" disabled data-i18n="checkMine">ពិនិត្យបណ្ដឹងរបស់ខ្ញុំ</button>
+				<button type="button" class="wg-back" data-go="home" data-i18n="done">រួចរាល់</button>
+			</section>
+
+			<section class="wg-view" data-view="track" hidden>
+				<button type="button" class="wg-back" data-go="home">← <span data-i18n="back">ត្រឡប់ក្រោយ</span></button>
+				<h1 data-i18n="trackTitle">ពិនិត្យបណ្ដឹង</h1>
+				<p class="wg-lead" data-i18n="trackLead">បញ្ចូលលេខកូដសម្ងាត់ដែលអ្នកបានទទួលនៅពេលផ្ញើបណ្ដឹង។</p>
+
+				<form id="wg-track-form" novalidate>
+					<label class="wg-field">
+						<span class="wg-label" data-i18n="queryCode">លេខកូដសម្ងាត់</span>
+						<input type="text" id="wg-code-input" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" maxlength="20" placeholder="ABCD-EFGH-JKLM">
+					</label>
+					<p class="wg-error" id="wg-track-error" role="alert" hidden></p>
+					<button type="submit" class="wg-submit" id="wg-track-btn">
+						<span data-i18n="search">ស្វែងរក</span>
+					</button>
+				</form>
+
+				<div class="wg-policy wg-policy-compact">
+					<ul>
+						<li data-i18n="trackPolicy">លេខកូដមិនអាចរកមកវិញបានទេ។ សូមរក្សាទុកវាដោយសុវត្ថិភាព។</li>
+					</ul>
+				</div>
+			</section>
+
+			<section class="wg-view" data-view="detail" hidden>
+				<button type="button" class="wg-back" data-go="track">← <span data-i18n="backToTrack">ត្រឡប់ទៅការពិនិត្យ</span></button>
+
+				<div class="wg-detail-head">
+					<div>
+						<div class="wg-code-label" data-i18n="grievanceNo">លេខបណ្ដឹង</div>
+						<div class="wg-mono" id="wg-d-id"></div>
+					</div>
+					<span class="wg-status" id="wg-d-status"></span>
+				</div>
+
+				<div class="wg-timeline" id="wg-timeline"></div>
+
+				<div class="wg-card">
+					<div class="wg-meta">
+						<span><span data-i18n="category">ប្រភេទបណ្ដឹង</span>: <strong id="wg-d-category"></strong></span>
+						<span><span data-i18n="received">បានទទួល</span>: <strong id="wg-d-received"></strong></span>
+						<span id="wg-d-closed-wrap" hidden><span data-i18n="closed">បានបិទ</span>: <strong id="wg-d-closed"></strong></span>
+					</div>
+					<h2 data-i18n="content">ខ្លឹមសារបណ្ដឹង</h2>
+					<p class="wg-pre" id="wg-d-content"></p>
+				</div>
+
+				<div class="wg-card">
+					<h2 data-i18n="evidence">រូបភាពភស្តុតាង</h2>
+					<div class="wg-evidence" id="wg-d-evidence"></div>
+				</div>
+
+				<div class="wg-card">
+					<h2 data-i18n="replies">ការឆ្លើយតប</h2>
+					<div class="wg-messages" id="wg-d-messages"></div>
+
+					<form id="wg-reply-form" class="wg-reply-form" novalidate>
+						<label class="wg-field">
+							<span class="wg-label" data-i18n="replyLabel">សរសេរសារតប</span>
+							<textarea id="wg-reply-content" rows="3" maxlength="20000" data-i18n-placeholder="replyPlaceholder" placeholder="បន្ថែមព័ត៌មាន ឬឆ្លើយតប…"></textarea>
+						</label>
+						<div class="wg-field">
+							<label class="wg-file">
+								<input type="file" id="wg-reply-files" accept="image/jpeg,image/png,image/webp" multiple hidden>
+								<span class="wg-file-btn" data-i18n="addPhoto">បន្ថែមរូបភាព</span>
+							</label>
+							<small class="wg-hint" id="wg-reply-file-hint"></small>
+							<div id="wg-reply-previews" class="wg-previews"></div>
+						</div>
+						<p class="wg-error" id="wg-reply-error" role="alert" hidden></p>
+						<button type="submit" class="wg-submit" id="wg-reply-btn">
+							<span data-i18n="send">ផ្ញើសារ</span>
+						</button>
+					</form>
+					<p class="wg-hint" id="wg-d-closed-note" hidden></p>
+				</div>
+			</section>
+		</main>
+
+		<footer class="wg-footer">
+			<p data-i18n="footerNote">ព័ត៌មានរបស់អ្នកត្រូវបានរក្សាជាការសម្ងាត់ និងប្រើប្រាស់សម្រាប់ការស៊ើបអង្កេតប៉ុណ្ណោះ។</p>
+			<p class="wg-footer-small" data-i18n="footerSub">ប្រព័ន្ធនេះមិនប្រើឧបករណ៍តាមដានភាគីទីបីទេ។</p>
+		</footer>
+	</div>
+
+	<script src="/assets/worker_grievance/js/grievance.js?v=2" defer></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "creation": "2026-12-04 08:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "production_order",
+  "style_no",
+  "work_process",
+  "order_qty",
+  "qty",
+  "color_summary",
+  "color_lines",
+  "dispatch",
+  "source_dispatch"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "production_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "生产单",
+   "options": "Production Order",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "style_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "款号",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "work_process",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "工序",
+   "options": "Transit Process",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "order_qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "订单数",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "外发数量",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "color_summary",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "分颜色",
+   "read_only": 1
+  },
+  {
+   "fieldname": "color_lines",
+   "fieldtype": "JSON",
+   "hidden": 1,
+   "label": "分颜色明细",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "dispatch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "外发单（每条）",
+   "no_copy": 1,
+   "options": "Transit Dispatch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_dispatch",
+   "fieldtype": "Link",
+   "options": "Transit Dispatch",
+   "label": "转自外发单",
+   "read_only": 1
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Transit Warehouse",
+ "name": "Transit Shipment Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "doctype": "Role",
+    "name": "Shipping User",
+    "role_name": "Shipping User",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "name": "Shipping Manager",
+    "role_name": "Shipping Manager",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "name": "Export Warehouse",
+    "role_name": "Export Warehouse",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "name": "Export Finance",
+    "role_name": "Export Finance",
+    "desk_access": 1
+  }
+]
